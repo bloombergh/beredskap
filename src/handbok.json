@@ -1,0 +1,2837 @@
+{
+ "A": [
+  {
+   "id": "hlr",
+   "k": "Första hjälpen",
+   "t": "Hjärt-lungräddning, vuxen",
+   "s": "Medvetslös utan normal andning: 30 tryck, 2 inblåsningar",
+   "q": "hlr svimmat svimmar svimma hjärtstopp medvetslös livlös andas inte hjärta kompressioner hjärtstartare",
+   "w": "Reagerar inte och andas inte normalt? Utgå från hjärtstopp. Ring 112 med högtalaren på.",
+   "ol": [
+    "Ropa och skaka i axlarna.",
+    "Ingen reaktion? Ring 112 med högtalaren på. Är ni två hämtar den ena en hjärtstartare om det finns någon.",
+    "Lyft hakan och böj huvudet bakåt. Se, lyssna och känn efter normal andning i högst 10 sekunder.",
+    "Andas personen normalt? Gör inte hjärt-lungräddning. <a href=\"#rad-sida\">Lägg i stabilt sidoläge</a>.",
+    "Lägg personen på rygg. Handloven mitt på bröstkorgen, andra handen ovanpå.",
+    "Tryck 30 gånger, 5 till 6 cm djupt, 100 till 120 tryck i minuten. Släpp upp helt mellan trycken.",
+    "Kläm ihop näsan och blås in 2 gånger, ungefär 1 sekund var, så att bröstkorgen höjs.",
+    "Fortsätt 30 tryck och 2 inblåsningar utan avbrott. Byt av varandra ungefär varannan minut.",
+    "Använd hjärtstartare så fort den finns på plats och följ rösten."
+   ],
+   "ul": [
+    "Glesa, djupa och suckande andetag är inte normal andning. Börja trycka.",
+    "Kan du inte göra inblåsningar? Tryck ändå. Det är bättre än att inte göra något.",
+    "Sluta först när ambulansen tar över eller personen tydligt vaknar och andas normalt."
+   ],
+   "src": "1177",
+   "ok": 1,
+   "g": "Livräddning",
+   "rel": [
+    "sida",
+    "hals",
+    "drunk"
+   ]
+  },
+  {
+   "id": "hlrb",
+   "k": "Första hjälpen",
+   "t": "Hjärt-lungräddning, barn över 1 år",
+   "s": "5 inblåsningar först, sedan 15 och 2",
+   "q": "hlr barn dotter hjärtstopp medvetslös andas inte flicka",
+   "w": "Reagerar barnet inte? Ring 112 med högtalaren på. Andas barnet inte normalt: börja direkt med inblåsningar.",
+   "ol": [
+    "Prata med barnet och skaka försiktigt i axlarna.",
+    "Ingen reaktion? Ring 112 med högtalaren på och ropa på hjälp.",
+    "Lägg barnet på rygg. Öppna luftvägen: hand på pannan, lyft hakan med en eller två fingrar.",
+    "Kontrollera andningen: titta om bröst och mage rör sig, lyssna vid mun och näsa och känn efter luft mot kinden.",
+    "Andas barnet normalt? <a href=\"#rad-sida\">Lägg i stabilt sidoläge</a> och fortsätt kontrollera andningen.",
+    "Andas barnet inte normalt? Kläm ihop näsan och ge 5 inblåsningar, ungefär 1 sekund var, så att bröstkorgen höjs.",
+    "Handloven på nedre halvan av bröstbenet, den andra handen ovanpå om det behövs. Tryck 15 gånger, 5 till 6 cm, 100 till 120 i minuten.",
+    "Ge 2 inblåsningar.",
+    "Fortsätt 15 tryck och 2 inblåsningar tills ambulansen kommer eller barnet vaknar."
+   ],
+   "ul": [
+    "Enstaka, oregelbundna andetag som låter som suckar är inte normal andning.",
+    "Använd hjärtstartare om det finns, men vänta inte på den. Börja direkt.",
+    "Ser barnet vuxet ut går det bra att använda samma teknik som för vuxna.",
+    "Osäker? HLR som för vuxna är bättre än ingenting."
+   ],
+   "src": "1177",
+   "ok": 1,
+   "g": "Livräddning",
+   "rel": [
+    "hals",
+    "feberb",
+    "kramp"
+   ]
+  },
+  {
+   "id": "sida",
+   "k": "Första hjälpen",
+   "t": "Stabilt sidoläge",
+   "s": "Medvetslös men andas normalt",
+   "q": "stabilt sidoläge medvetslös svimmat svimma avsvimmad andas kräks framstupa sidoläge",
+   "w": "Ring 112 med högtalaren på. Andas personen inte normalt? Börja med hjärt-lungräddning direkt.",
+   "ol": [
+    "Kontrollera först att personen andas normalt: böj huvudet lätt bakåt, lyft hakan, titta, lyssna och känn.",
+    "Personen ligger på rygg. Lägg armen närmast dig rakt ut.",
+    "Lägg den bortre armen tvärs över bröstet med handryggen mot kinden. Håll kvar handen där.",
+    "Vinkla upp det bortre knät med din andra hand.",
+    "Tryck på knät och rulla personen försiktigt mot dig.",
+    "Dra ut det övre benet och vinkla höft och knä, så att kroppen ligger stadigt.",
+    "Lägg handen till rätta under kinden så att luftvägen hålls öppen. Huvudet får inte falla framåt.",
+    "Stanna kvar och kontrollera andningen ofta tills ambulansen kommer."
+   ],
+   "ul": [
+    "Slutar personen andas normalt? Lägg tillbaka på rygg och börja med <a href=\"#rad-hlr\">hjärt-lungräddning</a>. Gör <a href=\"#rad-hlrb\">så här för barn</a>.",
+    "Sidoläget minskar risken att tungan eller kräkning stoppar andningen."
+   ],
+   "src": "1177",
+   "ok": 1,
+   "g": "Livräddning",
+   "rel": [
+    "hlr",
+    "kramp"
+   ]
+  },
+  {
+   "id": "hals",
+   "k": "Första hjälpen",
+   "t": "Satt i halsen",
+   "s": "5 ryggslag, 5 buktryck",
+   "q": "sätter i halsen kvävs kvävning fastnat mat andas hosta",
+   "w": "Ring 112 om personen inte kan andas eller blir medvetslös.",
+   "ol": [
+    "Kan personen hosta? Uppmuntra till att fortsätta hosta.",
+    "Luta personen framåt, huvudet lägre än bröstet. Ge 5 kraftiga slag med handloven mellan skulderbladen.",
+    "Ställ dig bakom och ge 5 tryck snett inåt och uppåt mot magen, ovanför naveln.",
+    "Växla mellan 5 ryggslag och 5 buktryck tills det lossnar.",
+    "Medvetslös: börja med hjärt-lungräddning."
+   ],
+   "ul": [
+    "Gäller vuxna och barn över 1 år. Barn under 1 år ska ha brösttryck, inte buktryck."
+   ],
+   "src": "1177",
+   "ok": 1,
+   "g": "Livräddning",
+   "rel": [
+    "hlr",
+    "hlrb"
+   ]
+  },
+  {
+   "id": "blod",
+   "k": "Första hjälpen",
+   "t": "Stor blödning",
+   "s": "Tryck direkt och hårt",
+   "q": "blöder blödning sår skära yxa kniv tourniquet förband blod",
+   "w": "Ring 112 vid kraftig eller pulserande blödning. Det kan gå på några minuter.",
+   "ol": [
+    "Tryck direkt på såret med tyg eller händerna. Luta dig över med raka armar.",
+    "Låt personen ligga ner och håll hen varm.",
+    "Sitter något fast i såret? Låt det sitta och tryck bredvid.",
+    "Fortsätt trycka tills vården säger att du kan släppa.",
+    "Slutar det inte blöda från en arm eller ett ben trots att ni trycker? Använd tourniquet om du har en och vet hur. Dra åt mycket hårt, tills blödningen stoppar, och låt den sitta."
+   ],
+   "src": "1177",
+   "ok": 1,
+   "g": "Livräddning",
+   "rel": [
+    "chock",
+    "sar",
+    "hlr"
+   ]
+  },
+  {
+   "id": "chock",
+   "k": "Första hjälpen",
+   "t": "Chock",
+   "s": "Blek, kallsvettig och snabb puls",
+   "q": "chock cirkulationssvikt blek kallsvettig svag puls blodtryck stor blödning",
+   "w": "Ring 112 genast. Medicinsk chock är livshotande.",
+   "ol": [
+    "Kontrollera andning och medvetande. Andas personen inte normalt? Börja med <a href=\"#rad-hlr\">hjärt-lungräddning</a>.",
+    "<a href=\"#rad-blod\">Stoppa blödningar</a> genom att trycka hårt.",
+    "Vaken: lägg personen på rygg med benen högt.",
+    "Medvetslös men andas: lägg i <a href=\"#rad-sida\">stabilt sidoläge</a>.",
+    "Lägg en filt över och håll det lugnt.",
+    "Ge inget att äta eller dricka. Stanna kvar."
+   ],
+   "ul": [
+    "Tecken: snabb och svag puls, gråblek och kallsvettig hud, blå läppar och naglar, snabb och ytlig andning, oro och törst.",
+    "Orsaken kan vara stor blödning, svår infektion, allergisk reaktion eller stor vätskeförlust."
+   ],
+   "i": [],
+   "src": "1177 och Krisinformation.se",
+   "ok": 1,
+   "g": "Livräddning",
+   "rel": [
+    "blod",
+    "allergi",
+    "sepsis"
+   ]
+  },
+  {
+   "id": "infarkt",
+   "k": "Första hjälpen",
+   "t": "Hjärtinfarkt",
+   "s": "Tryck eller smärta i bröstet",
+   "q": "hjärtinfarkt infarkt hjärta bröstsmärta ont i bröstet kärlkramp tryck arm käke",
+   "w": "Ring 112 genast vid misstanke om hjärtinfarkt.",
+   "ol": [
+    "Ring 112 och följ råden i telefonen.",
+    "Lämna inte personen ensam.",
+    "Blir personen medvetslös och inte andas normalt? Börja med <a href=\"#rad-hlr\">hjärt-lungräddning</a>."
+   ],
+   "ul": [
+    "Det kan kännas i bröstet, i ryggen mellan skulderbladen, mot hals och käke eller i armarna.",
+    "Det kan göra ont, svida, bränna, trycka eller bara kännas obehagligt.",
+    "Andra tecken: andfådd, kallsvettig, illamående, trött eller hjärtklappning.",
+    "Tecknen kan komma snabbt eller smyga sig på under några timmar. De kan vara otydliga, till exempel vid diabetes.",
+    "Har personen kärlkramp som inte släpper inom 15 minuter efter nitroglycerin? Ring 112."
+   ],
+   "i": [],
+   "src": "1177",
+   "ok": 1,
+   "g": "Livräddning",
+   "rel": [
+    "hlr",
+    "stroke"
+   ]
+  },
+  {
+   "id": "stroke",
+   "k": "Första hjälpen",
+   "t": "Stroke",
+   "s": "Ansikte, kroppsdel, uttal, tid",
+   "q": "stroke slaganfall hjärnblödning blodpropp propp hängande mungipa sluddrar förlamad domning akut testet",
+   "w": "Ring 112 direkt om något av tecknen stämmer, även om det är milt eller har gått över.",
+   "ol": [
+    "Ansikte: be personen le och visa tänderna. Hänger ena mungipan?",
+    "Kroppsdel: be personen lyfta båda armarna och hålla kvar i 10 sekunder. Faller en arm?",
+    "Uttal: be personen säga en enkel mening, till exempel \"Solen skiner i dag\". Sluddrar personen eller hittar inte orden?",
+    "Tid: ring 112 med en gång. Ju snabbare vård, desto mindre skador."
+   ],
+   "ul": [
+    "Andra plötsliga tecken: domningar i ena kroppshalvan, förvirring, synstörning, yrsel, dålig balans eller kraftig huvudvärk utan orsak.",
+    "Skriv upp när det började. Vården behöver veta det.",
+    "Den som har symtom ska aldrig köra bil."
+   ],
+   "src": "1177",
+   "ok": 1,
+   "g": "Livräddning",
+   "rel": [
+    "infarkt",
+    "sida"
+   ]
+  },
+  {
+   "id": "allergi",
+   "k": "Första hjälpen",
+   "t": "Allergisk chock",
+   "s": "Klåda, svullnad och svårt att andas",
+   "q": "allergi allergisk reaktion anafylaxi adrenalin epipen getingstick svårt jordnöt geting bi svullen klåda andas",
+   "w": "Ring 112 genast. Tillståndet kan bli värre på kort tid.",
+   "ol": [
+    "Ge adrenalinpennan direkt om personen har en: i muskeln på lårets yttersida, även genom tunna kläder.",
+    "Ring 112.",
+    "Ingen förbättring efter 10 till 15 minuter? Ge en penna till om den finns.",
+    "Har personen astma: 1 till 2 doser av den egna luftrörsvidgande medicinen.",
+    "Ge antihistamin och kortison om de är utskrivna. Adrenalinet kommer alltid först.",
+    "Slutar personen andas? Börja med <a href=\"#rad-hlr\">hjärt-lungräddning</a>."
+   ],
+   "ul": [
+    "Tecken: klåda i hårbotten, händer och fötter, nässelutslag, svullna läppar och tunga, svårt att andas, kräkning, yrsel och kallsvett."
+   ],
+   "i": [],
+   "src": "1177",
+   "ok": 1,
+   "g": "Livräddning",
+   "rel": [
+    "hlr",
+    "chock"
+   ]
+  },
+  {
+   "id": "drunk",
+   "k": "Första hjälpen",
+   "t": "Drunkning",
+   "s": "Börja med 5 inblåsningar",
+   "q": "drunkning drunknar vatten bad sjö pool isen livboj inblåsningar",
+   "w": "Ring 112. En person i panik kan dra ner dig, även ett litet barn.",
+   "ol": [
+    "Ropa på hjälp och ring 112.",
+    "Rädda från land om det går: kasta en livboj, lina eller något annat som flyter.",
+    "Måste du simma ut? Ha alltid något flytande mellan dig och personen.",
+    "Andas personen inte? Börja med 5 inblåsningar så snart det går. Fortsätt sedan med <a href=\"#rad-hlr\">hjärt-lungräddning</a>, eller <a href=\"#rad-hlrb\">så här för barn</a>.",
+    "Andas personen? Lägg i <a href=\"#rad-sida\">stabilt sidoläge</a>, håll torr och varm och stanna kvar."
+   ],
+   "ul": [
+    "Den som drunknar kan oftast inte ropa. Det kan ske på grunt vatten, särskilt med barn.",
+    "Börja med hjärt-lungräddning även om personen är kall och ser livlös ut.",
+    "Alla som har varit nära att drunkna ska till sjukhus, även om de verkar må bra."
+   ],
+   "i": [],
+   "src": "1177 och Krisinformation.se",
+   "ok": 1,
+   "g": "Livräddning",
+   "rel": [
+    "hlr",
+    "hlrb",
+    "ned"
+   ]
+  },
+  {
+   "id": "brann",
+   "k": "Första hjälpen",
+   "t": "Brännskada",
+   "s": "Svalt vatten direkt",
+   "q": "bränna bränd brännsår skålla kamin gasol eld hud bränt bränner brännskada",
+   "w": "Ring 112 om brännskadan är stor eller personen har andats in rök och mår dåligt.",
+   "ol": [
+    "Få bort personen från värmen och släck elden.",
+    "Spola direkt med svalt, rent vatten, högst 15 minuter så att personen inte blir nedkyld.",
+    "Ta av smycken och klocka nära skadan.",
+    "Låt fastbrända kläder sitta."
+   ],
+   "ul": [
+    "Kyl aldrig med is eller snö. Det skadar mer än det hjälper.",
+    "Kontakta vården genast om skadan är vit, gråbrun eller svart, om den har blåsor och är större än handen, vid skador i ansikte, händer, fötter, underliv eller över stora leder, eller av kemikalier, el eller rök.",
+    "Använd dricksvatten till såret, inte tank- eller poolvatten."
+   ],
+   "src": "1177",
+   "ok": 1,
+   "g": "Olyckor",
+   "rel": [
+    "rokgas",
+    "elskada",
+    "brand"
+   ]
+  },
+  {
+   "id": "sar",
+   "k": "Första hjälpen",
+   "t": "Mindre sår",
+   "s": "Tvätta, torka och täck",
+   "q": "sår skrubbsår skärsår plåster tvätta infektion stelkramp var förband",
+   "w": null,
+   "ol": [
+    "Tvätta händerna.",
+    "Tvätta huden runt såret och sedan såret, med mild tvål och ljummet rinnande vatten.",
+    "Ta bort smuts med fuktig kompress eller pincett. Låt blåsor vara hela.",
+    "Låt torka och sätt på plåster eller kompress."
+   ],
+   "ul": [
+    "Kontakta vården genast om sårkanterna inte går ihop, om det blöder efter 30 minuters tryck eller om såret inte går att få rent.",
+    "Sår som ska sys, tejpas eller limmas bör tas om hand inom 12 timmar.",
+    "Kontakta vården om såret blir rödare, svullnar, gör mer ont, varar eller om du får feber.",
+    "Jord och djurbett kan ge stelkramp. Ha koll på när ni senast vaccinerades.",
+    "Blöder det kraftigt? Läs <a href=\"#rad-blod\">Stor blödning</a>.",
+    "Använd rent dricksvatten, aldrig pool- eller tankvatten som inte är renat."
+   ],
+   "i": [],
+   "src": "1177",
+   "ok": 1,
+   "g": "Olyckor",
+   "rel": [
+    "blod",
+    "sepsis"
+   ]
+  },
+  {
+   "id": "skalle",
+   "k": "Första hjälpen",
+   "t": "Slag mot huvudet",
+   "s": "Håll koll de första timmarna",
+   "q": "hjärnskakning slagit huvudet skalle svimmat kräks yrsel ramlat",
+   "w": "Ring 112 om någon är avsvimmad mer än en minut, får kramper eller är förvirrad, sömnig och återhämtar sig långsamt.",
+   "ol": [
+    "Ring 1177 för råd vid misstänkt hjärnskakning.",
+    "Stanna hos personen. Tecknen kan komma först efter flera timmar.",
+    "Ta det lugnt i ett till två dygn. Undvik skärm, läsning och träning om det gör besvären värre.",
+    "Öka sedan lite i taget. Backa om besvären blir tydligt värre."
+   ],
+   "ul": [
+    "Tecken: huvudvärk, yrsel, illamående, kräkningar, minnesförlust, förvirring och ovanlig trötthet.",
+    "Kontakta vårdcentral om det blir sämre eller inte är bättre inom två veckor."
+   ],
+   "i": [],
+   "src": "1177",
+   "ok": 1,
+   "g": "Olyckor",
+   "rel": [
+    "sida",
+    "kramp"
+   ]
+  },
+  {
+   "id": "fraktur",
+   "k": "Första hjälpen",
+   "t": "Brutet ben eller arm",
+   "s": "Håll stilla och stöd",
+   "q": "fraktur brutit bryta armen benet foten brutet ben arm bruten benbrott handled fot fallit ramlat svullen stukad",
+   "w": "Ring 112 om skadan är öppen, tydligt felställd eller gör väldigt ont.",
+   "ol": [
+    "Håll den skadade kroppsdelen stilla. Stöd med händer, kudde, filt eller kläder.",
+    "Öppet brott: stoppa blödningen och täck med ett rent förband.",
+    "Slutet brott: kyl högst 15 minuter åt gången, med tyg emellan. Kyl aldrig ett öppet brott.",
+    "Håll personen varm med något både under och över.",
+    "Kontakta vården genast om personen inte kan använda armen eller stödja på benet."
+   ],
+   "ul": [
+    "Tecken: smärta, svullnad, fel läge eller onormal rörlighet.",
+    "Vid lårbensbrott är benet ofta kortare och vridet utåt."
+   ],
+   "i": [],
+   "src": "Krisinformation.se och 1177",
+   "ok": 1,
+   "g": "Olyckor",
+   "rel": [
+    "blod",
+    "chock"
+   ]
+  },
+  {
+   "id": "gift",
+   "k": "Första hjälpen",
+   "t": "Förgiftning",
+   "s": "Ring innan symtomen kommer",
+   "q": "gift förgiftning förgiftad svamp tabletter läkemedel barn barnet ätit svalt något kol giftinformation",
+   "w": "Ring 112 och begär Giftinformationscentralen. Vänta inte på symtom.",
+   "ol": [
+    "Medvetslös, slö, kramper eller svårt att andas? Ring 112 direkt.",
+    "Mindre bråttom: ring Giftinformationscentralen, <a href=\"tel:0104566700\">010-456 67 00</a>, dygnet runt.",
+    "Framkalla inte kräkning. Det kan göra skadan värre.",
+    "Ha förpackningen, växten eller svampen till hands när du ringer.",
+    "Medvetslös men andas: <a href=\"#rad-sida\">stabilt sidoläge</a>."
+   ],
+   "ul": [
+    "Ha medicinskt kol hemma, men ge det bara om Giftinformationscentralen säger det.",
+    "Häll aldrig över giftiga vätskor i läsk- eller saftflaskor.",
+    "Förvara mediciner i originalförpackning i ett låst skåp."
+   ],
+   "i": [],
+   "src": "1177 och Krisinformation.se",
+   "ok": 1,
+   "g": "Olyckor",
+   "rel": [
+    "kem",
+    "sida"
+   ]
+  },
+  {
+   "id": "kem",
+   "k": "Första hjälpen",
+   "t": "Kemikalier i ögon eller på hud",
+   "s": "Skölj direkt och länge",
+   "q": "kemikalie öga ögon stänk frätande syra propplösare klor tändvätska svalt hud lut",
+   "w": "Ring 112 vid svårt att andas eller om någon blir slö.",
+   "ol": [
+    "Ögon: skölj direkt med rinnande vatten i minst 5 minuter. Håll isär ögonlocken.",
+    "Frätande i ögat: skölj minst 15 minuter och åk till sjukhus. Fortsätt skölja på vägen.",
+    "Huden: ta av kläderna, spola länge och tvätta med tvål.",
+    "Svalt något frätande: skölj munnen och ge lite att dricka, om personen är helt vaken. Framkalla inte kräkning.",
+    "Svalt tändvätska eller liknande: ge lite grädde. Framkalla inte kräkning. Åk till sjukhus vid hosta, andningsbesvär, kräkning eller slöhet.",
+    "Ring <a href=\"tel:0104566700\">010-456 67 00</a> för råd."
+   ],
+   "ul": [
+    "Blanda aldrig rengöringsmedel. Det kan bildas farliga gaser.",
+    "Låt kemikalier stå kvar i sin egen förpackning."
+   ],
+   "i": [],
+   "src": "Krisinformation.se och Giftinformationscentralen",
+   "ok": 1,
+   "g": "Olyckor",
+   "rel": [
+    "gift",
+    "rokgas"
+   ]
+  },
+  {
+   "id": "rokgas",
+   "k": "Första hjälpen",
+   "t": "Andats in rök eller gas",
+   "s": "Ut i frisk luft",
+   "q": "rök gas brandrök klorgas andats in hosta kolmonoxid giftig luft",
+   "w": "Ring 112 om någon har mycket svårt att andas eller är medvetslös.",
+   "ol": [
+    "Ta er ut i frisk luft och vila.",
+    "Utomhus i ett rök- eller gasmoln: gå rakt åt sidan från vindens riktning, varken med eller mot vinden.",
+    "Kontakta vården genast vid huvudvärk, illamående, hosta, heshet eller tryck över bröstet."
+   ],
+   "ul": [
+    "Besvären kan dröja några timmar.",
+    "Kontakta vården igen om det blir värre.",
+    "Kolmonoxid varken syns eller luktar. Läs mer i <a href=\"#rad-co\">Kolmonoxid</a>."
+   ],
+   "i": [],
+   "src": "1177 och Krisinformation.se",
+   "ok": 1,
+   "g": "Olyckor",
+   "rel": [
+    "co",
+    "karn",
+    "brand"
+   ]
+  },
+  {
+   "id": "elskada",
+   "k": "Första hjälpen",
+   "t": "Elolycka",
+   "s": "Bryt strömmen innan du rör personen",
+   "q": "ström el elolycka elektrisk stöt kabel uttag elskada kraftledning",
+   "w": "Rör inte personen förrän strömmen är bruten.",
+   "ol": [
+    "Bryt strömmen med huvudströmbrytaren, eller dra ut kontakten om det kan göras säkert.",
+    "Ring 112.",
+    "Kontrollera medvetande och andning. Andas personen inte normalt? Börja med <a href=\"#rad-hlr\">hjärt-lungräddning</a> och använd hjärtstartare om det finns.",
+    "Medvetslös men andas: <a href=\"#rad-sida\">stabilt sidoläge</a>."
+   ],
+   "ul": [
+    "Sök alltid vård efter en elolycka, även om personen mår bra. Det kan finnas inre skador.",
+    "Tecken på allvarlig skada: kramp, svårt att andas, oregelbunden puls, brännmärken, nedsatt känsel, illamående och yrsel.",
+    "Håll er långt borta från nedfallna ledningar utomhus."
+   ],
+   "i": [],
+   "src": "1177 och Krisinformation.se",
+   "ok": 1,
+   "g": "Olyckor",
+   "rel": [
+    "hlr",
+    "brann"
+   ]
+  },
+  {
+   "id": "kold",
+   "k": "Första hjälpen",
+   "t": "Förfrysning",
+   "s": "Värm hud mot hud",
+   "q": "förfrysning köldskada kalla fingrar tår vit hud frostskada",
+   "ol": [
+    "Gå in i värmen om det går.",
+    "Byt till torra kläder och ta av ringar. Fingrarna kan svullna.",
+    "Värm hud mot hud: fingrar i armhålan, tår mot någons mage.",
+    "Fortsätt tills färg och känsel är tillbaka, även om det gör ont."
+   ],
+   "ul": [
+    "Massera inte och använd inte hett vatten.",
+    "Känns huden hård, eller kommer färg och känsel inte tillbaka? Kontakta vården genast. Tina inte en djup skada om den kan frysa igen."
+   ],
+   "src": "1177",
+   "ok": 1,
+   "g": "Olyckor",
+   "rel": [
+    "ned"
+   ]
+  },
+  {
+   "id": "ned",
+   "k": "Första hjälpen",
+   "t": "Nedkyld person",
+   "s": "Skakningar, sluddrigt tal, förvirring",
+   "q": "nedkyld nedkylning hypotermi fryser skakar kall kropp",
+   "w": "Ring 112 om personen är kraftigt nedkyld: förvirrad, sluddrar, är svår att väcka eller har slutat skaka.",
+   "ol": [
+    "Ta personen inomhus eller i skydd från vind och väta.",
+    "Byt blöta kläder mot torra.",
+    "Svep in personen i filtar eller en sovsäck.",
+    "Ge något varmt och gärna sött att dricka om personen är helt vaken. Ingen alkohol.",
+    "Stanna kvar och kontrollera andningen ofta."
+   ],
+   "src": "1177 och Krisinformation.se. Tecknen på kraftig nedkylning kommer från danska sundhed.dk",
+   "ok": 1,
+   "ul": [
+    "Under 35 grader i kroppen kallas hypotermi. Kraftig nedkylning kräver sjukhusvård så fort som möjligt.",
+    "En nedkyld person kan verka död men ändå leva. Andas personen inte normalt? Börja med <a href=\"#rad-hlr\">hjärt-lungräddning</a>, även om kroppen är kall.",
+    "Små barn blir lättare nedkylda. De kan inte huttra eller röra sig varma som vuxna."
+   ],
+   "g": "Olyckor",
+   "rel": [
+    "kold",
+    "sova",
+    "hlr"
+   ]
+  },
+  {
+   "id": "hettaslag",
+   "k": "Första hjälpen",
+   "t": "Värmeslag",
+   "s": "Kyl ner och ring vid förvirring",
+   "q": "värmeslag överhettad solsting värme hetta het hud förvirrad kräks",
+   "w": "Ring 112 om någon med värmeslag är mycket sjuk. Det kan vara livshotande.",
+   "ol": [
+    "Lägg personen i skugga eller ett svalt rum.",
+    "Ta av kläder.",
+    "Badda eller spreja huden med svalt vatten, 15 till 18 grader. Kallare vatten håller kvar värmen i kroppen.",
+    "Rikta fläktar mot personen.",
+    "Ge något svalt att dricka om personen är vaken och kan svälja."
+   ],
+   "ul": [
+    "Tecken: över 40 graders kroppstemperatur, svaghet, huvudvärk, illamående, yrsel, förvirring, snabb puls och röd, torr hud.",
+    "Små barn och personer över 65 år är mest utsatta.",
+    "Tror ni att det är värmeslag? Kontakta vården genast, även om personen inte är mycket sjuk."
+   ],
+   "i": [],
+   "src": "1177",
+   "ok": 1,
+   "g": "Olyckor",
+   "rel": [
+    "varmeb",
+    "vatskeb"
+   ]
+  },
+  {
+   "id": "orm",
+   "k": "Första hjälpen",
+   "t": "Huggormsbett",
+   "s": "Håll stilla och ring 112",
+   "q": "huggorm orm ormbett bett biten svullnad",
+   "w": "Ring 112 genast vid misstänkt huggormsbett.",
+   "ol": [
+    "Var stilla. Giftet sprids fortare vid ansträngning.",
+    "Håll den bitna kroppsdelen stilla.",
+    "Ta av skor, ringar och klocka. Det svullnar ofta.",
+    "Ring 112 och följ råden. Åk till sjukhus om de säger det."
+   ],
+   "ul": [
+    "Sug inte ut giftet. Kyl inte, värm inte och dra inte åt något runt bettet.",
+    "Barn, äldre och gravida är extra känsliga."
+   ],
+   "i": [],
+   "src": "1177",
+   "ok": 1,
+   "g": "Olyckor",
+   "rel": [
+    "allergi",
+    "chock"
+   ]
+  },
+  {
+   "id": "fasting",
+   "k": "Första hjälpen",
+   "t": "Fästingbett",
+   "s": "Dra rakt ut så snart som möjligt",
+   "q": "fästing fästingbett borrelia tbe rodnad bett",
+   "w": "Ring 112 vid huvudvärk med stel nacke och svår sjukdomskänsla, eller vid förlamning.",
+   "ol": [
+    "Ta tag så nära huden som möjligt med pincett eller fästingborttagare.",
+    "Dra långsamt rakt ut. Smörj inte på något först.",
+    "Blir en liten del kvar kan den sitta.",
+    "Tvätta med tvål och vatten."
+   ],
+   "ul": [
+    "Kontrollera huden i några veckor. En rodnad som växer kan vara borrelia. Kontakta då vårdcentral.",
+    "Feber, huvudvärk, trötthet eller värk i leder efter ett bett? Kontakta vården."
+   ],
+   "i": [],
+   "src": "1177",
+   "ok": 1,
+   "g": "Olyckor",
+   "rel": [
+    "sar"
+   ]
+  },
+  {
+   "id": "feber",
+   "k": "Första hjälpen",
+   "t": "Feber hos vuxna",
+   "s": "Drick mycket och vila",
+   "q": "feber temperatur tempen frossa förkylning influensa infektion sjuk paracetamol",
+   "w": null,
+   "ol": [
+    "Drick mer än vanligt. Det är viktigare än att äta.",
+    "Vila, men ligg inte still hela tiden. Träna inte.",
+    "Ha det svalt i sovrummet. Ta på extra kläder när ni fryser och klä av när febern är uppe.",
+    "Har ni mycket besvär kan receptfri febernedsättande medicin hjälpa. Följ bipacksedeln."
+   ],
+   "ul": [
+    "38,0 grader eller mer räknas som feber. Hur personen mår är viktigare än siffran.",
+    "Kontakta vården vid feber i mer än fyra dygn, eller feber efter en operation eller resa till tropikerna.",
+    "Kontakta vården genast om personen är mycket sjuk eller har nedsatt immunförsvar.",
+    "Förvirrad, svårt att andas eller kan inte stå? Läs <a href=\"#rad-sepsis\">Sepsis</a> och ring 112."
+   ],
+   "i": [],
+   "src": "1177",
+   "ok": 1,
+   "g": "Sjukdom",
+   "rel": [
+    "feberb",
+    "sepsis",
+    "vatskeb"
+   ]
+  },
+  {
+   "id": "feberb",
+   "k": "Första hjälpen",
+   "t": "Feber hos barn",
+   "s": "Se till att barnet dricker",
+   "q": "barn feber febrig bebis spädbarn tempen alvedon sjukt barn",
+   "w": "Kontakta vården genast om barnet är under 3 månader, har 41 grader eller mer, verkar mycket sjukt, inte vill dricka eller kissar mindre än vanligt.",
+   "ol": [
+    "Ge att dricka ofta. Det gör inget om barnet äter mindre några dagar.",
+    "Klä av om barnet är varmt. Lägg på en filt om barnet fryser.",
+    "Låt barnet vila så mycket det själv vill.",
+    "Ge febernedsättande bara om barnet mår dåligt. Följ bipacksedeln."
+   ],
+   "ul": [
+    "Ring 1177 innan ni ger medicin till barn under 6 månader.",
+    "Ge aldrig läkemedel med acetylsalicylsyra till någon under 18 år.",
+    "Barn under 6 månader med feber men utan förkylning: kontakta vården genast.",
+    "Kontakta vården om febern varar mer än fyra dagar.",
+    "Får barnet kramper? Läs <a href=\"#rad-kramp\">Kramper</a>."
+   ],
+   "i": [],
+   "src": "1177",
+   "ok": 1,
+   "g": "Sjukdom",
+   "rel": [
+    "kramp",
+    "vatskeb",
+    "feber"
+   ]
+  },
+  {
+   "id": "kramp",
+   "k": "Första hjälpen",
+   "t": "Kramper",
+   "s": "Skydda huvudet och ta tid",
+   "q": "kramp kramper epilepsi feberkramp anfall rycker skakar medvetslös",
+   "w": "Ring 112 om det är första gången, om anfallet varar 5 minuter eller mer, kommer tillbaka samma dygn eller om personen inte vaknar till efteråt.",
+   "ol": [
+    "Titta på klockan när anfallet börjar.",
+    "Lägg något mjukt under huvudet och lossa kläder som sitter åt.",
+    "Håll inte fast armar och ben.",
+    "Stoppa aldrig in något i munnen.",
+    "När krampen är över: lägg i <a href=\"#rad-sida\">stabilt sidoläge</a>.",
+    "Stanna kvar tills personen är helt vaken."
+   ],
+   "ul": [
+    "De flesta anfall går över på en till två minuter.",
+    "Barn kan få feberkramp i början av en infektion. Det ser dramatiskt ut men är oftast inte farligt.",
+    "Febernedsättande medicin hindrar inte feberkramp."
+   ],
+   "i": [],
+   "src": "1177",
+   "ok": 1,
+   "g": "Sjukdom",
+   "rel": [
+    "sida",
+    "insulin"
+   ]
+  },
+  {
+   "id": "sepsis",
+   "k": "Första hjälpen",
+   "t": "Sepsis, blodförgiftning",
+   "s": "Infektion som snabbt blir farlig",
+   "q": "sepsis blodförgiftning infektion feber förvirrad frossa",
+   "w": "Ring 112 vid infektion och något av detta: förvirrad, svårt att andas, svårt att stå eller gå.",
+   "ol": [
+    "Ring 112, eller kontakta vården genast vid andra tecken på sepsis.",
+    "Berätta vilka tecken ni ser och när de började.",
+    "Stanna hos personen."
+   ],
+   "ul": [
+    "Vanliga tecken: frossa, feber, svårt att andas, förvirring, kräkningar eller diarré, svår smärta och stark muskelsvaghet.",
+    "Man kan ha sepsis utan feber.",
+    "Tecknen kommer ofta plötsligt, ibland på några timmar.",
+    "Röda strimmor från ett sår är inte sepsis om personen mår bra, men sök vård samma dag."
+   ],
+   "i": [],
+   "src": "1177",
+   "ok": 1,
+   "g": "Sjukdom",
+   "rel": [
+    "chock",
+    "feber"
+   ]
+  },
+  {
+   "id": "insulin",
+   "k": "Första hjälpen",
+   "t": "Lågt blodsocker",
+   "s": "Ge socker direkt",
+   "q": "diabetes insulin insulinkänning lågt blodsocker socker darrig svettig druvsocker",
+   "w": "Ring 112 om en person med diabetes blir medvetslös eller om blodsockret inte går att få upp.",
+   "ol": [
+    "Vaken: ge druvsocker, 1 till 2 tabletter per 20 kilo kroppsvikt. Barn får 1 tablett per 10 kilo.",
+    "Vila och mät blodsockret efter 10 till 15 minuter.",
+    "Är värdet bra igen: ät en smörgås eller en frukt.",
+    "Går det inte att äta eller dricka? Ge glukagon om personen har det utskrivet.",
+    "Medvetslös men andas: <a href=\"#rad-sida\">stabilt sidoläge</a>. Ge inget i munnen."
+   ],
+   "ul": [
+    "Tecken: svettig, hungrig, darrig, orolig, irriterad, yr eller förvirrad.",
+    "Är ni osäkra på om blodsockret är högt eller lågt? Utgå från att det är lågt.",
+    "Lightprodukter höjer inte blodsockret."
+   ],
+   "i": [],
+   "src": "1177",
+   "ok": 1,
+   "g": "Sjukdom",
+   "rel": [
+    "sida",
+    "med"
+   ]
+  },
+  {
+   "id": "vecka",
+   "k": "Planera",
+   "t": "Klara en vecka",
+   "s": "Det viktigaste att ha hemma",
+   "q": "hemberedskap checklista vecka vad behöver vi grunder preppa lista börja",
+   "w": null,
+   "ol": [],
+   "ul": [
+    "<b>Vatten:</b> <a href=\"#rad-lagra\">3 till 5 liter per person och dygn</a>, rena dunkar och något att koka i.",
+    "<b>Mat:</b> <a href=\"#rad-forrad\">mat för en vecka</a> som håller utan kyl, och ett sätt att laga den.",
+    "<b>Värme:</b> <a href=\"#rad-varme\">varma kläder, filtar, sovsäckar</a> och ljus.",
+    "<b>Information:</b> radio som går på batteri, sol eller vev, laddad powerbank och <a href=\"#rad-nummer\">nummer på papper</a>.",
+    "<b>Toalett och hygien:</b> <a href=\"#rad-toa\">påsar, strö, hink med lock</a>, våtservetter och handsprit.",
+    "<b>Hälsa:</b> <a href=\"#rad-med\">mediciner</a> och första hjälpen-låda.",
+    "<b>Pengar:</b> <a href=\"#rad-kontant\">kontanter</a> och flera sätt att betala.",
+    "<b>Brand:</b> <a href=\"#rad-brandkoll\">brandvarnare, brandsläckare och brandfilt</a>.",
+    "Prova hur länge ni klarar er under <a href=\"#sim\">Testa en kris</a>."
+   ],
+   "i": [],
+   "src": "Myndigheten för civilt försvar, Livsmedelsverket och Krisinformation.se",
+   "ok": 1,
+   "g": "Grunden",
+   "rel": [
+    "forrad",
+    "lagra",
+    "kontant",
+    "trygg"
+   ]
+  },
+  {
+   "id": "plan",
+   "k": "Planera",
+   "t": "Er plan för en lång kris",
+   "s": "Det ni har och hur det används",
+   "q": "plan lång kris översikt vad har vi resurser idéer prioritera",
+   "ul": [
+    [
+     "bil",
+     "El: bilen är er största tillgång. Använd den till kyl, frys, ljus, laddning och matlagning, och spara alltid batteri till en körning."
+    ],
+    [
+     "kamin",
+     "Värme: kaminen är er enda värme utan el. Ha torr ved för minst en vecka inomhus."
+    ],
+    [
+     "!kamin",
+     "Värme: utan kamin blir huset kallt efter några dygn på vintern. Planera för ett varmt rum, sovsäckar och vart ni kan ta er."
+    ],
+    "Vatten: drick först ur dunkarna, sedan från kommunens tappställen.",
+    [
+     "tank",
+     "Därefter regnvattentanken, filtrerad och kokad."
+    ],
+    [
+     "pool",
+     "Använd poolen till toalett och tvätt, så räcker dricksvattnet längre."
+    ],
+    [
+     "filter",
+     "Ha ett extra vattenfilter och förvara filtren frostfritt."
+    ],
+    [
+     "gasol",
+     "Mat utan el: gasol och sprit är reserven. Ha en extra gasoltub."
+    ],
+    [
+     "kamado",
+     "Grillarna och pizzaugnen klarar större matlagning, men bara utomhus."
+    ],
+    [
+     "vp",
+     "Värmepumpen stannar. Lär er hur den startas om och kvitterar larm efter avbrottet."
+    ],
+    "Räkna om vatten, ved, mat och el en gång om dagen under Räkna.",
+    "Kontanter, nummer på papper och en batteriradio fungerar när allt annat slutar."
+   ],
+   "src": "Sammanställning av appens råd",
+   "ok": 0,
+   "g": "Grunden",
+   "rel": [
+    "vecka",
+    "granne"
+   ]
+  },
+  {
+   "id": "kontant",
+   "k": "Planera",
+   "t": "Kontanter och betalning",
+   "s": "1 000 kronor per vuxen",
+   "q": "kontanter pengar sedlar betala kort riksbanken bankomat swish",
+   "w": null,
+   "ol": [],
+   "ul": [
+    "Ha ungefär 1 000 kronor i kontanter per vuxen hemma. Det ska räcka till en veckas nödvändiga inköp.",
+    "Ta blandade valörer, så går det att betala utan växel.",
+    "Kunna betala på flera sätt: olika kort, olika banker, Swish och kontanter.",
+    "Betala med kontanter ibland, så är ni vana.",
+    "Vid strömavbrott fungerar varken kort eller uttagsautomater, men många matbutiker kan ta kontanter.",
+    "Berätta inte för andra var ni har kontanterna."
+   ],
+   "i": [],
+   "src": "Myndigheten för civilt försvar och Riksbanken",
+   "ok": 1,
+   "g": "Grunden",
+   "rel": [
+    "vecka",
+    "natfiske"
+   ]
+  },
+  {
+   "id": "papper",
+   "k": "Planera",
+   "t": "Viktiga papper",
+   "s": "Samlade på ett ställe",
+   "q": "papper dokument id pass försäkring recept lagfart kopior pärm",
+   "w": null,
+   "ol": [],
+   "ul": [
+    "Samla på ett ställe där ni snabbt hittar dem: id, pass och försäkringar för hem, personer, fordon och djur.",
+    "Recept, medicinlista och uppgifter om vårdkontakter.",
+    "Lagfart, registreringsbevis för fordon, vigselbevis, testamente och betyg.",
+    "Lista på papper med viktiga telefonnummer.",
+    "Karta på papper över ert område.",
+    "Ta bilder av rummen hemma till försäkringsbolaget."
+   ],
+   "i": [],
+   "src": "Myndigheten för civilt försvar",
+   "ok": 1,
+   "g": "Grunden",
+   "rel": [
+    "utrymma",
+    "nummer"
+   ]
+  },
+  {
+   "id": "granne",
+   "k": "Planera",
+   "t": "Hjälpas åt med grannar",
+   "s": "Lär känna varandra innan",
+   "q": "granne grannar samarbete förening hjälpas åt byta låna grannsamverkan",
+   "w": null,
+   "ol": [
+    "Prata med grannarna om vad ni kan och har: verktyg, bil, värme, vårdkunskap.",
+    "Ta reda på vem som kan behöva extra hjälp.",
+    "Titta till varandra vid strömavbrott och kyla."
+   ],
+   "ul": [
+    "Ta upp beredskap på årsmöten och städdagar.",
+    "Har föreningen skyddsrum? Då ska det skötas, och alla som behöver skydd ska släppas in vid höjd beredskap.",
+    "Frivilliga försvarsorganisationer håller kurser i hemberedskap."
+   ],
+   "i": [],
+   "src": "Myndigheten för civilt försvar",
+   "ok": 1,
+   "g": "Tillsammans med andra",
+   "rel": [
+    "trygg"
+   ]
+  },
+  {
+   "id": "trygg",
+   "k": "Planera",
+   "t": "Trygghets­punkter",
+   "s": "Värme, vatten och laddning",
+   "q": "trygghetspunkt samlingsplats kommun värme ladda mobil vatten hjälp",
+   "w": null,
+   "ol": [],
+   "ul": [
+    "Kommunen kan öppna trygghetspunkter vid en allvarlig händelse.",
+    "Där finns ofta information, värme, dricksvatten, toalett, laddning av telefon, första hjälpen och möjlighet att larma 112.",
+    "Den kan ligga i en skola, idrottshall eller kyrka.",
+    "Ta reda på var er kommuns trygghetspunkter finns medan ni har internet, och skriv upp dem.",
+    "De är till för dem som behöver mest hjälp. Ha egen beredskap så att ni klarar er en vecka."
+   ],
+   "i": [],
+   "src": "Krisinformation.se",
+   "ok": 1,
+   "g": "Tillsammans med andra",
+   "rel": [
+    "granne",
+    "varme"
+   ]
+  },
+  {
+   "id": "brand",
+   "k": "Säkerhet",
+   "t": "Brand hemma",
+   "s": "Rädda, varna, larma, släck",
+   "q": "brand brinner eld rök släcka brandsläckare fett soteld skorsten",
+   "w": "Ring 112. Gå aldrig in i rök.",
+   "ol": [
+    "Rädda dem som är i fara, om du kan göra det säkert.",
+    "Varna alla i huset.",
+    "Larma 112. Säg var det brinner, vad som brinner och om någon är kvar inne.",
+    "Släck bara om du klarar det utan risk. Stäng annars dörren till branden och gå ut."
+   ],
+   "ul": [
+    "Brand på spisen: lägg på lock eller brandfilt. Aldrig vatten.",
+    "Brand i en elektrisk apparat: dra ur kontakten först och kväv sedan med brandfilt. Med pulversläckare går det bra direkt.",
+    "Brand i kläder: få ner personen på golvet. Kväv med filt, börja vid huvudet och fortsätt neråt.",
+    "Rök: håll dig nära golvet, där luften är bättre.",
+    "Soteld i skorstenen: stäng kaminens luckor och ring 112. Låt skorstenen besiktigas innan ni eldar igen."
+   ],
+   "src": "Myndigheten för civilt försvar, Storstockholms brandförsvar, Brandskyddsföreningen",
+   "ok": 1,
+   "g": "Brand och gas",
+   "rel": [
+    "brandkoll",
+    "brann",
+    "rokgas"
+   ]
+  },
+  {
+   "id": "brandkoll",
+   "k": "Säkerhet",
+   "t": "Kontrollera brandskyddet",
+   "s": "Brandvarnare varje månad",
+   "q": "brandvarnare brandsläckare brandfilt kontrollera testa manometer kolmonoxidvarnare batteri brandskydd",
+   "ul": [
+    "Brandvarnare: håll in testknappen ett par sekunder en gång i månaden. Den ska tjuta.",
+    "Byt batteri när varnaren piper, och byt hela varnaren när tillverkarens datum har gått ut.",
+    "Ha minst en brandvarnare per våningsplan, nära sovrummen och köket.",
+    "Brandsläckare: kontrollera att tryckmätaren står på grönt, att slangen är hel och att plomberingen sitter kvar.",
+    "Pulversläckare: vänd eller skaka den regelbundet, så att pulvret inte klumpar sig.",
+    "Byt brandsläckaren om visaren står på rött eller om den är 10 år gammal.",
+    "Brandfilt: kontrollera att den sitter fast och att snörena hänger fritt, så att den går lätt att dra ut.",
+    "Kolmonoxidvarnare: testa varje månad och byt enligt tillverkarens datum.",
+    "Alla i familjen ska veta var släckare och filt finns och hur de används."
+   ],
+   "i": [
+    [
+     "kamin",
+     "Ha brandsläckaren och brandfilten nära kaminen, men inte så att elden står mellan er och dem."
+    ]
+   ],
+   "src": "Boverket, Brandskyddsföreningen och Anticimex",
+   "ok": 1,
+   "g": "Brand och gas",
+   "rel": [
+    "brand",
+    "co",
+    "eldstad"
+   ]
+  },
+  {
+   "id": "co",
+   "k": "Säkerhet",
+   "t": "Kolmonoxid",
+   "s": "Huvudvärk, illamående, yrsel: gå ut",
+   "q": "kolmonoxid koloxid gas förgiftning grilla inomhus grill inne garage huvudvärk yrsel kamado pizzaugn kol",
+   "w": "Grilla eller elda aldrig med kol, kamado eller pizzaugn inomhus, i garage eller under tak med väggar. Gasen syns och luktar inte.",
+   "ol": [
+    "Huvudvärk, illamående, yrsel, trötthet eller hjärtklappning vid eldning? Ta alla ut i friska luften direkt.",
+    "Ring 112 om någon är medvetslös, förvirrad eller mår dåligt.",
+    "Gå inte in igen förrän det är vädrat och felet är hittat."
+   ],
+   "ul": [
+    "Ett kol som ser släckt ut kan fortfarande ge gas. Ta inte in grillen för värmens skull.",
+    "Ha batteridriven kolmonoxidvarnare där ni eldar och sover.",
+    "Använd aldrig värmare eller elverk inomhus som är gjorda för utomhusbruk. Avgaser innehåller också kolmonoxid."
+   ],
+   "src": "Läkemedelsverket och CDC",
+   "ok": 1,
+   "g": "Brand och gas",
+   "rel": [
+    "rokgas",
+    "laga",
+    "eldstad"
+   ]
+  },
+  {
+   "id": "utrymma",
+   "k": "Säkerhet",
+   "t": "Om ni måste lämna hemmet",
+   "s": "Vad ni tar med och stänger av",
+   "q": "utrymma utrymning evakuera packa väska lämna hemmet id papper utrymningsförbud",
+   "w": "Vid brand eller annan akut fara: gå direkt och låt allt annat vara.",
+   "ol": [
+    "Följ myndigheternas besked i P4 och på Krisinformation.se.",
+    "Ta med mat och vatten för några dagar, varma kläder och hygienartiklar.",
+    "Ta med mediciner, recept, glasögon och andra hjälpmedel.",
+    "Ta med id, bankkort, bankdosa, kontanter och nycklar.",
+    "Ta med telefon, laddare, batteriradio, karta och viktiga nummer på papper.",
+    "Stäng av gas, vatten och el. Stäng fönster och lås."
+   ],
+   "ul": [
+    "Besked om utrymning kommer som VMA.",
+    "Räddningstjänsten eller polisen beslutar vid olyckor. Vid höjd beredskap beslutar länsstyrelsen, som också kan förbjuda människor att lämna ett område.",
+    "Har ni svårt att ta er iväg själva? Kontakta räddningstjänsten.",
+    "Bocka av packningen i <a href=\"#sc-utrym\">Scenario: Utrymning</a>."
+   ],
+   "i": [],
+   "src": "Myndigheten för civilt försvar och Krisinformation.se",
+   "ok": 1,
+   "g": "Brand och gas",
+   "rel": [
+    "papper",
+    "djurut",
+    "signal"
+   ]
+  },
+  {
+   "id": "eldstad",
+   "k": "Säkerhet",
+   "t": "Elda säkert i kaminen",
+   "s": "Högst 3 kilo ved i timmen",
+   "q": "kamin elda ved aska sota skorsten vedspis kakelugn överhettning eldstad",
+   "w": "Använd aldrig bensin, etanol, T-sprit eller bränsle till spritkök för att tända.",
+   "ol": [
+    "Följ kaminens anvisning och använd torr ved.",
+    "Elda högst 3 kilo ved i timmen om anvisningen saknas.",
+    "Låt kaminen svalna lika länge som ni har eldat: fyra timmar eldning, fyra timmar vila.",
+    "Lägg askan i plåtkärl med tätt lock på underlag som inte kan brinna. Den kan glöda i flera dagar."
+   ],
+   "ul": [
+    "Kaminen värmer rummet den står i, inte hela huset.",
+    "Eldstaden ska vara sotad och brandskyddskontrollerad innan ni använder den. Fråga kommunen.",
+    "Soteld: stäng luckorna och ring 112."
+   ],
+   "i": [],
+   "src": "Myndigheten för civilt försvar",
+   "ok": 1,
+   "need": "kamin",
+   "g": "Bränsle och batterier",
+   "rel": [
+    "varme",
+    "co",
+    "brandkoll"
+   ]
+  },
+  {
+   "id": "gasol",
+   "need": "gasol",
+   "k": "Säkerhet",
+   "t": "Gasol säkert",
+   "s": "Tung gas som samlas lågt",
+   "q": "gasol gas tub flaska läcker lukt förvara källare gasolkök luktar",
+   "w": "Gasol är tyngre än luft och samlas lågt. Förvara aldrig tuben i källaren.",
+   "ol": [
+    "Förvara tuben stående, svalt och där det är ventilerat rakt ut, gärna utomhus.",
+    "Testa att det är tätt varje gång ni byter tub och minst vartannat år: pensla slang och kopplingar med tvållösning. Bubblar det läcker det.",
+    "Luktar det gasol? Stäng ventilen, släck all eld, vädra och rör inga strömbrytare.",
+    "Stäng ventilen på tuben när ni är klara."
+   ],
+   "ul": [
+    "Tuben ska stå upp för att säkerhetsventilen ska fungera om det brinner.",
+    "Gasolkök förbrukar syre. Vädra alltid när ni använder dem inomhus.",
+    "Böj slangen. Har den sprickor ska den bytas.",
+    "Lågan ska vara blågrön. Är den gul behöver brännaren service.",
+    "Brinner det i gasolen? Stäng i första hand ventilen. Släcks lågan utan att gasen stängs läcker gasen ut."
+   ],
+   "src": "Myndigheten för civilt försvar, AGA och Energigas Sverige",
+   "ok": 1,
+   "g": "Bränsle och batterier",
+   "rel": [
+    "laga",
+    "co",
+    "bransleforv"
+   ]
+  },
+  {
+   "id": "sprit",
+   "need": "sprit",
+   "k": "Säkerhet",
+   "t": "Spritkök och rödsprit",
+   "s": "Lågan syns knappt",
+   "q": "spritkök rödsprit trangia brännare fylla på eld",
+   "w": "Rödspritens låga syns nästan inte i dagsljus. Fyll aldrig på ett tänt eller varmt kök.",
+   "ol": [
+    "Ställ köket plant och stadigt på ett underlag som inte kan brinna, helst utomhus.",
+    "Använd bara händer, så att statisk elektricitet leds bort.",
+    "Ställ brännaren på marken någon meter från köket och fyll den där. Fyll från en bränsleflaska, inte från en dunk.",
+    "Stäng flaskan och ställ undan den, minst 1,5 meter från köket.",
+    "Sätt brännaren i köket och tänd.",
+    "Slut på bränsle? Vänta tills brännaren är så sval att den går att hålla i handen. Fyll sedan på, någon meter från köket."
+   ],
+   "ul": [
+    "Myndigheten avråder från spritkök inomhus. Måste ni ändå: vädra ordentligt, ställ köket fritt från allt som brinner och lämna det aldrig.",
+    "Släck med släcklocket.",
+    "Låt brännaren brinna ut och svalna innan ni packar ner den.",
+    "Förvara rödsprit i originalflaskan, borta från värme och barn. Den är giftig att dricka."
+   ],
+   "src": "Myndigheten för civilt försvar, kompletterat med allmänna råd",
+   "ok": 1,
+   "g": "Bränsle och batterier",
+   "rel": [
+    "laga",
+    "co",
+    "bransleforv"
+   ]
+  },
+  {
+   "id": "bransleforv",
+   "k": "Säkerhet",
+   "t": "Förvara bränsle hemma",
+   "s": "100 liter vätska och 60 liter gasol",
+   "q": "bränsle förvara bensin diesel etanol rödsprit gasol gränser tillstånd dunk liter hemma",
+   "w": null,
+   "ol": [],
+   "ul": [
+    "Utan tillstånd får ni ha högst 100 liter brandfarlig vätska, till exempel bensin och rödsprit.",
+    "Diesel och eldningsolja: högst 10 000 liter.",
+    "Gasol: högst 60 liter. Det är flaskans volym som räknas, även när den är tom. En flaska på 11 kilo (P11) är 26 liter.",
+    "Rekommendationen är mindre: en behållare som används och en i reserv.",
+    "Bränsle i fordonets tank och reservdunk räknas inte med.",
+    "Samma krav på försiktighet gäller även små mängder."
+   ],
+   "i": [],
+   "src": "Myndigheten för civilt försvar",
+   "ok": 1,
+   "g": "Bränsle och batterier",
+   "rel": [
+    "gasol",
+    "sprit"
+   ]
+  },
+  {
+   "id": "litium",
+   "k": "Säkerhet",
+   "t": "Litiumbatterier",
+   "s": "Ladda vaken och på hårt underlag",
+   "q": "litiumbatteri litiumjonbatteri powerbank elcykel elsparkcykel laddning brand batteri svullet",
+   "w": "Rök eller lågor från ett batteri? Gå ut och ring 112. Gaserna är farliga.",
+   "ol": [
+    "Ladda helst när ni är hemma och vakna.",
+    "Ladda på hårt underlag, aldrig i säng eller soffa.",
+    "Använd CE-märkt laddare som hör till produkten.",
+    "Avbryt direkt om batteriet låter, luktar, läcker eller blir ovanligt varmt."
+   ],
+   "ul": [
+    "Ladda inte elcykel eller elsparkcykel i hallen eller någon annan väg ut. Helst inte i bostaden alls.",
+    "Använd inte batterier som är skadade.",
+    "Ha en brandvarnare där ni laddar.",
+    "Råden gäller inte elbilens batteri."
+   ],
+   "i": [],
+   "src": "Myndigheten för civilt försvar",
+   "ok": 1,
+   "g": "Bränsle och batterier",
+   "rel": [
+    "ljus",
+    "brand"
+   ]
+  },
+  {
+   "id": "blast",
+   "k": "Väder och natur",
+   "t": "Storm",
+   "s": "Stanna inne tills vinden har lagt sig",
+   "q": "storm orkan blåst vind oväder träd ledning markis studsmatta",
+   "w": "Gå aldrig nära ledningar som ligger på marken. De kan vara livsfarliga.",
+   "ol": [
+    "Före: ta in eller surra lösa föremål och dra in markiser.",
+    "Före: ladda telefoner och powerbanks. Rensa brunnar från löv om det ska regna mycket.",
+    "Under: stanna inne med fönster och dörrar stängda. Undvik att köra bil.",
+    "Efter: vänta med att gå ut. Det kan komma kraftiga vindbyar även när det ser lugnt ut.",
+    "Efter: var mycket försiktig i skogen. Skadade träd kan falla plötsligt."
+   ],
+   "ul": [
+    "Följ SMHI:s vädervarningar.",
+    "Bocka av i <a href=\"#sc-storm\">Scenario: Storm och oväder</a>."
+   ],
+   "i": [],
+   "src": "Krisinformation.se",
+   "ok": 1,
+   "g": "Oväder",
+   "rel": [
+    "ljus",
+    "skogsb",
+    "oversv"
+   ]
+  },
+  {
+   "id": "aska",
+   "k": "Väder och natur",
+   "t": "Åska",
+   "s": "Inne är säkrast",
+   "q": "åska blixt blixtnedslag dra ur kontakter tält båt",
+   "w": null,
+   "ol": [
+    "Gå in. Undvik öppna fält, höga träd, vatten, tält och öppna båtar.",
+    "Dra ur sladdar ur vägguttagen.",
+    "Håll er borta från kranar, dusch, eldstad och elektriska apparater.",
+    "Gå inte ut på balkong eller veranda."
+   ],
+   "ul": [
+    "Paraply, golfklubba, metspö och drake kan leda blixten.",
+    "Undvik cykel och motorcykel.",
+    "Åska kan ge strömavbrott och störa telefonen."
+   ],
+   "i": [],
+   "src": "Krisinformation.se",
+   "ok": 1,
+   "g": "Oväder",
+   "rel": [
+    "elskada",
+    "blast"
+   ]
+  },
+  {
+   "id": "snooved",
+   "k": "Väder och natur",
+   "t": "Snöoväder och halka",
+   "s": "Ladda upp och håll er hemma",
+   "q": "snö snöoväder snöstorm vinter halka bil fast lavin fjäll",
+   "w": null,
+   "ol": [
+    "Före: se till att ha vatten, värme, mat och radio hemma. Ladda telefoner och powerbanks.",
+    "Under: stanna inne. Snötunga träd och grenar kan falla.",
+    "Undvik bilen. Måste ni köra: kontrollera Trafikverkets information först.",
+    "Gå inte nära ledningar på marken."
+   ],
+   "ul": [
+    "I fjällen: följ fjällväder och lavinprognos. Lavinfaran kan öka på bara några timmar.",
+    "Blir det kallt inne? Öppna <a href=\"#sc-kyla\">Scenario: Sträng kyla</a>."
+   ],
+   "i": [
+    [
+     "bil",
+     "Lägg filtar, spade, reflexväst, vatten och ficklampa i bilen under vintern."
+    ]
+   ],
+   "src": "Krisinformation.se",
+   "ok": 1,
+   "g": "Oväder",
+   "rel": [
+    "varme",
+    "frys",
+    "ned"
+   ]
+  },
+  {
+   "id": "varmeb",
+   "k": "Väder och natur",
+   "t": "Värmebölja",
+   "s": "Drick, svalka och vila",
+   "q": "värmebölja hetta varmt sommar svalka vätska fläkt sol",
+   "w": null,
+   "ol": [
+    "Drick mer vatten. Vänta inte tills ni är törstiga. Undvik alkohol och stora mängder söt dryck.",
+    "Dra för gardiner och persienner på dagen. Vädra på natten.",
+    "Var i det svalaste rummet. Stäng av apparater som ger värme.",
+    "Ta en kall dusch, eller lägg en blöt handduk på huden.",
+    "Undvik ansträngning under dygnets varmaste timmar."
+   ],
+   "ul": [
+    "Riskerna ökar tydligt när det är 26 grader eller mer tre dagar i rad.",
+    "Mest utsatta: äldre, små barn, gravida, kroniskt sjuka och den som tar vissa mediciner. Hör av er till dem.",
+    "Varningstecken: snabb puls, snabb andning, yrsel, feber och trötthet. Läs <a href=\"#rad-hettaslag\">Värmeslag</a>.",
+    "Kontrollera hur era mediciner ska förvaras. Vissa tål högst 25 grader.",
+    "Brandrisken och risken för matförgiftning ökar."
+   ],
+   "i": [],
+   "src": "Krisinformation.se och Myndigheten för civilt försvar",
+   "ok": 1,
+   "g": "Oväder",
+   "rel": [
+    "hettaslag",
+    "vatskeb",
+    "kyl"
+   ]
+  },
+  {
+   "id": "sol",
+   "k": "Väder och natur",
+   "t": "Solstorm",
+   "s": "Kan slå ut el och gps",
+   "q": "solstorm rymdväder norrsken gps el utslagen",
+   "w": null,
+   "ol": [],
+   "ul": [
+    "En kraftig solstorm kan ge kortare eller längre strömavbrott och störa radio, gps, tåg och flyg.",
+    "De utbrott som kan skada elnätet når ofta jorden efter tre till fyra dygn, så det kan gå att varna i förväg.",
+    "De flesta passerar utan att märkas.",
+    "Förbered er som för ett strömavbrott: vatten, laddade batterier, kontanter och radio."
+   ],
+   "i": [],
+   "src": "Krisinformation.se",
+   "ok": 1,
+   "g": "Oväder",
+   "rel": [
+    "ljus",
+    "mobil",
+    "kontant"
+   ]
+  },
+  {
+   "id": "oversv",
+   "k": "Väder och natur",
+   "t": "Översvämning",
+   "s": "Bryt strömmen och undvik vattnet",
+   "q": "översvämning översvämmat skyfall vatten källare källaren regn golvbrunn sandsäck pump dammhaveri",
+   "w": "Gå aldrig i vatten som kan vara strömförande. Gå eller kör inte genom översvämmade områden.",
+   "ol": [
+    "Före: rensa stuprör, brunnar och diken. Lyft saker i källaren minst 50 centimeter från golvet.",
+    "Vatten på väg in: stäng av strömmen med huvudströmbrytaren.",
+    "Täta källarfönster. Täpp till golvbrunnar och toaletter, vatten kan komma upp den vägen.",
+    "Flytta bilen till hög mark.",
+    "Kan ni inte ta er ut? Vänta på ett högt ställe och ring 112.",
+    "Efter: låt en elektriker kontrollera innan strömmen slås på."
+   ],
+   "ul": [
+    "Pumpa källaren försiktigt. Är marken vattenfylld kan trycket utifrån skada väggar och golv.",
+    "Drick inte kranvattnet förrän kommunen säger att det går. Egen brunn kan behöva provtas.",
+    "Tvätta händerna noga efter kontakt med vattnet.",
+    "Fota skadorna och kontakta försäkringsbolaget.",
+    "Dammhaveri: gå genast till hög mark och lyssna på P4."
+   ],
+   "i": [],
+   "src": "Krisinformation.se",
+   "ok": 1,
+   "g": "Vatten, mark och eld",
+   "rel": [
+    "kokrek",
+    "utrymma",
+    "ras"
+   ]
+  },
+  {
+   "id": "ras",
+   "k": "Väder och natur",
+   "t": "Ras och skred",
+   "s": "Lämna området och ring 112",
+   "q": "ras skred jordskred slänt lera spricka mark erosion slamström",
+   "w": "Gå aldrig nära ett skredområde. Ring 112.",
+   "ol": [
+    "Lämna området direkt, även om det bara finns tecken på att marken rör sig.",
+    "Ring 112.",
+    "Gå inte tillbaka förrän området är förklarat säkert.",
+    "Kontakta försäkringsbolaget."
+   ],
+   "ul": [
+    "Varningstecken: träd som börjar luta eller jord som glider i en slänt.",
+    "Tippa inte trädgårdsavfall, snö eller schaktmassor i en slänt. Parkera inte bilar där.",
+    "Risken ökar vid kraftigt och långvarigt regn."
+   ],
+   "i": [],
+   "src": "Krisinformation.se",
+   "ok": 1,
+   "g": "Vatten, mark och eld",
+   "rel": [
+    "oversv",
+    "utrymma"
+   ]
+  },
+  {
+   "id": "skogsb",
+   "k": "Väder och natur",
+   "t": "Skogsbrand och gräsbrand",
+   "s": "Larma, varna och blöt marken",
+   "q": "skogsbrand gräsbrand eldningsförbud eld grill torka brandrisk glöd",
+   "w": "Ring 112 direkt. 112-appen kan skicka er position.",
+   "ol": [
+    "Ring 112 och varna människor i närheten.",
+    "Bara om det är säkert: kväv elden i kanten med blöta granruskor och ta bort ris runt om.",
+    "Närmar sig branden huset: stäng fönster, dörrar och luckor. Ta undan sådant som brinner lätt.",
+    "Blöt marken runt huset och håll den fuktig.",
+    "Förbered er på att lämna huset."
+   ],
+   "ul": [
+    "Skydda huset i förväg: kort gräs, rena hängrännor och ingen ved mot fasaden. Undvik tuja, gran och en nära huset.",
+    "Eldningsförbud: ni får oftast grilla på egen tomt men inte elda i naturen. Kontrollera hos kommunen.",
+    "Efter en brand kan träd falla och marken glöda i flera månader.",
+    "Egen brunn bör kontrolleras efter en skogsbrand."
+   ],
+   "i": [],
+   "src": "Krisinformation.se och Myndigheten för civilt försvar",
+   "ok": 1,
+   "g": "Vatten, mark och eld",
+   "rel": [
+    "utrymma",
+    "rokgas",
+    "torka"
+   ]
+  },
+  {
+   "id": "torka",
+   "k": "Väder och natur",
+   "t": "Torka och vattenbrist",
+   "s": "Spara på vattnet",
+   "q": "torka vattenbrist bevattningsförbud spara vatten brunn sina",
+   "w": null,
+   "ol": [
+    "Ha alltid upptappat dricksvatten hemma.",
+    "Duscha kort. Stäng kranen när ni tvålar in er och borstar tänderna.",
+    "Kör bara fulla disk- och tvättmaskiner.",
+    "Vattna med regnvatten på kvällen, med kanna i stället för spridare.",
+    "Följ kommunens besked om bevattningsförbud."
+   ],
+   "ul": [
+    "Ha en kanna vatten i kylen, så slipper ni spola tills det blir kallt.",
+    "Laga droppande kranar.",
+    "Egen brunn: ta vattenprov minst vart tredje år och ha en plan om den sinar."
+   ],
+   "i": [
+    [
+     "pool",
+     "Vänta med att fylla poolen med kranvatten vid vattenbrist. Beställ tankbil."
+    ]
+   ],
+   "src": "Krisinformation.se",
+   "ok": 1,
+   "g": "Vatten, mark och eld",
+   "rel": [
+    "lagra",
+    "skogsb"
+   ]
+  },
+  {
+   "id": "signal",
+   "k": "Krig och hot",
+   "t": "Larmsignalerna",
+   "s": "Så låter de och så gör ni",
+   "q": "signal larm hesa fredrik flyglarm beredskapslarm faran över tuta siren sekunder krig",
+   "w": "Flyglarm: ta skydd direkt.",
+   "ol": [],
+   "ul": [
+    "<b>Viktigt meddelande:</b> 7 sekunder ljud, 14 sekunder tyst, sex gånger. Gå in, stäng fönster, dörrar och ventilation och lyssna på P4.",
+    "<b>Flyglarm:</b> korta signaler i 1 minut. Ta er genast till <a href=\"#rad-skyddsrum\">skyddsrum</a>, källare eller ett rum utan fönster.",
+    "<b>Beredskapslarm:</b> 30 sekunder ljud, 15 sekunder tyst, i 5 minuter. Gå in och lyssna på P4. Högsta beredskap gäller i hela landet.",
+    "<b>Faran över:</b> en lång signal i 30 sekunder.",
+    "Provet hörs klockan 15 den första helgfria måndagen i mars, juni, september och december. Då behöver ni inte göra något."
+   ],
+   "i": [],
+   "src": "Myndigheten för civilt försvar och Krisinformation.se",
+   "ok": 1,
+   "g": "Larm och skydd",
+   "rel": [
+    "vma",
+    "skyddsrum",
+    "hojd"
+   ]
+  },
+  {
+   "id": "skyddsrum",
+   "k": "Krig och hot",
+   "t": "Skyddsrum och skydd",
+   "s": "Närmaste skydd gäller alla",
+   "q": "skyddsrum källare flyglarm skydd tunnelbana skylt packa krig",
+   "w": "Vid flyglarm: gå genast till närmaste skydd. Packa inte först.",
+   "ol": [
+    "Gå till närmaste skyddsrum. Ni tillhör inget särskilt.",
+    "Inget skyddsrum nära? Källare, tunnel eller garage.",
+    "Hinner ni inte? Gå in i ett rum utan fönster. Inne är bättre än ute.",
+    "Stanna kvar tills ni hör Faran över."
+   ],
+   "ul": [
+    "Skylten är en orange fyrkant med blå triangel och texten Skyddsrum.",
+    "Ta reda på närmaste skyddsrum hemma och på jobbet medan ni har internet. MCF har en karta. Skriv in adressen under Familj.",
+    "Skyddsrum ska kunna vara klara inom två dygn vid höjd beredskap.",
+    "Där finns vatten, värme, ventilation och toalett, men inte mat eller hygienartiklar.",
+    "Ha packat: vatten, mat som inte ska lagas, mediciner, varma kläder, id, kontanter, ficklampa, radio, powerbank, toalettpapper, hörselskydd och något att sitta på.",
+    "<a href=\"#rad-djurut\">Husdjur</a> får inte följa med in i skyddsrum."
+   ],
+   "i": [],
+   "src": "Myndigheten för civilt försvar",
+   "ok": 1,
+   "g": "Larm och skydd",
+   "rel": [
+    "signal",
+    "djurut",
+    "utrymma"
+   ]
+  },
+  {
+   "id": "hojd",
+   "k": "Krig och hot",
+   "t": "Höjd beredskap och krig",
+   "s": "Följ P4 och er krigsplacering",
+   "q": "höjd beredskap krig krigsplacering totalförsvarsplikt mobilisering skärpt högsta tjänsteplikt",
+   "w": null,
+   "ol": [
+    "Lyssna på Sveriges Radio P4. Den är beredskapskanal.",
+    "Är du krigsplacerad vid beredskapslarm? Ta dig genast dit, eller följ arbetsgivarens besked.",
+    "Fyll på vatten, ladda allt och gå igenom förrådet.",
+    "Kontrollera uppgifter innan ni sprider dem."
+   ],
+   "ul": [
+    "Skärpt beredskap: samhället börjar ställa om.",
+    "Högsta beredskap: gäller automatiskt om Sverige är i krig.",
+    "Kommunen ska hålla igång skola, äldreomsorg och renhållning även då.",
+    "Staten får ta över egendom som försvaret behöver, till exempel fordon.",
+    "Bocka av i <a href=\"#sc-krig\">Scenario: Krig och flyglarm</a>."
+   ],
+   "i": [],
+   "src": "Krisinformation.se och Myndigheten för civilt försvar",
+   "ok": 1,
+   "g": "Larm och skydd",
+   "rel": [
+    "signal",
+    "kall",
+    "skyddsrum"
+   ]
+  },
+  {
+   "id": "vald",
+   "k": "Krig och hot",
+   "t": "Attack eller pågående våld",
+   "s": "Fly, sök skydd, larma",
+   "q": "attack terror terrorattentat skjutning våld gärningsman kniv fly gömma",
+   "w": "Fly först om det går. Ring 112 när du är i säkerhet.",
+   "ol": [
+    "<b>Fly:</b> lämna platsen så snabbt och säkert du kan. Undvik folksamlingar.",
+    "<b>Sök skydd:</b> kan du inte fly, göm dig på en säker plats. Var tyst och stäng av ljud och vibration på mobilen.",
+    "<b>Larma:</b> ring 112. Säg var du är, vad som har hänt, hur många de är, hur de ser ut och vilka vapen de har.",
+    "Varna och hjälp andra om du kan göra det säkert."
+   ],
+   "ul": [
+    "Ring inte någon som kan gömma sig. Signalen kan avslöja personen.",
+    "Ha inget i händerna när polisen kommer.",
+    "Det kan komma fler attacker. Följ polisens besked.",
+    "Lär dig <a href=\"#rad-blod\">stoppa en stor blödning</a>."
+   ],
+   "i": [],
+   "src": "Myndigheten för civilt försvar",
+   "ok": 1,
+   "g": "Hot och attacker",
+   "rel": [
+    "blod",
+    "foremal"
+   ]
+  },
+  {
+   "id": "foremal",
+   "k": "Krig och hot",
+   "t": "Misstänkt farligt föremål",
+   "s": "Rör inte och håll avstånd",
+   "q": "bomb sprängladdning granat handgranat föremål väska explosion misstänkt",
+   "w": "Rör inte föremålet. Ring 112.",
+   "ol": [
+    "Gå långt bort. Splitter kan nå flera hundra meter.",
+    "Varna andra och hindra dem från att gå nära.",
+    "Håll dig borta från fönster och glas.",
+    "Sök skydd bakom något kraftigt, till exempel betong. Kan du inte se föremålet är du säkrare.",
+    "Ring 112."
+   ],
+   "ul": [
+    "Tecken: sladdar, batterier, vätska, rök eller konstig lukt. Det passar inte in på platsen, eller någon har försökt dölja det."
+   ],
+   "i": [],
+   "src": "Myndigheten för civilt försvar",
+   "ok": 1,
+   "g": "Hot och attacker",
+   "rel": [
+    "vald",
+    "dronare"
+   ]
+  },
+  {
+   "id": "dronare",
+   "k": "Krig och hot",
+   "t": "Drönare",
+   "s": "Oftast ofarligt, men rapportera avvikelser",
+   "q": "drönare drönar uav flyger sabotage skyddsobjekt",
+   "w": null,
+   "ol": [
+    "Akut fara eller pågående brott: ring 112.",
+    "Misstänkt flygning: ring 114 14 eller tipsa på polisen.se.",
+    "Berätta hur den såg ut, var och när, och hur den rörde sig. Skilj på vad ni såg och vad ni tror.",
+    "Försök inte stoppa eller fånga den."
+   ],
+   "ul": [
+    "De flesta drönare är tillåtna och ofarliga.",
+    "Var uppmärksam nära el-, vatten- och telemaster, sjukhus och skyddsobjekt, eller om den bär på något."
+   ],
+   "i": [],
+   "src": "Myndigheten för civilt försvar",
+   "ok": 1,
+   "g": "Hot och attacker",
+   "rel": [
+    "foremal",
+    "kall"
+   ]
+  },
+  {
+   "id": "karn",
+   "k": "Krig och hot",
+   "t": "Kärnkraftsolycka",
+   "s": "Gå in, stäng och lyssna",
+   "q": "kärnkraft kärnkraftverk olycka strålning radioaktivt utsläpp ringhals forsmark oskarshamn",
+   "w": "Gå inte ut förrän P4 eller signalen säger att faran är över.",
+   "ol": [
+    "Gå in och stäng dörrar, fönster och ventilation.",
+    "Välj rummet med tjockast väggar och tak.",
+    "Ta in husdjuren. Täck över foder och vatten.",
+    "Lyssna på P4. Länsstyrelsen säger om ni ska stanna inne, ta jodtabletter eller lämna området.",
+    "Måste ni ut: täck huden, näsan och munnen. Regnkläder är lätta att spola av. Lämna kläderna utanför och tvätta er.",
+    "Vädra när P4 säger att utsläppet har passerat."
+   ],
+   "ul": [
+    "Ett vanligt småhus halverar stråldosen. En större byggnad sänker den till ungefär en tiondel.",
+    "Den som bor inom ungefär 25 kilometer från ett kärnkraftverk ska ha varningsmottagare och <a href=\"#rad-jod\">jodtabletter</a> hemma.",
+    "Undvik mat som myndigheterna varnar för."
+   ],
+   "i": [],
+   "src": "Strålsäkerhetsmyndigheten och Krisinformation.se",
+   "ok": 1,
+   "g": "Strålning",
+   "rel": [
+    "jod",
+    "signal",
+    "utrymma"
+   ]
+  },
+  {
+   "id": "jod",
+   "k": "Krig och hot",
+   "t": "Jodtabletter",
+   "s": "Bara när länsstyrelsen säger till",
+   "q": "jod jodtabletter sköldkörtel strålning kärnkraft barn gravid",
+   "w": "Ta aldrig jodtabletter på egen hand. För tidigt eller för sent minskar skyddet.",
+   "ol": [
+    "Vänta på besked från länsstyrelsen i P4.",
+    "Följ dosen på förpackningen. Den beror på åldern.",
+    "Stanna inne eller lämna området enligt beskeden. Tabletterna skyddar bara sköldkörteln."
+   ],
+   "ul": [
+    "Viktigast för barn, gravida och ammande.",
+    "Kan bli aktuellt för personer upp till 40 år. Över 40 år gör tabletterna ingen nytta.",
+    "Ge inte jodtabletter till djur.",
+    "Länsstyrelsen delar ut dem nära kärnkraftverken."
+   ],
+   "i": [],
+   "src": "Strålsäkerhetsmyndigheten",
+   "ok": 1,
+   "g": "Strålning",
+   "rel": [
+    "karn"
+   ]
+  },
+  {
+   "id": "vfakta",
+   "k": "Vatten",
+   "t": "Hur mycket vatten behövs",
+   "s": "Minst 3 liter per person och dygn",
+   "q": "vatten behov liter dricka hur mycket törst vätskebrist uttorkning ransonera",
+   "ul": [
+    "Vatten är viktigare än mat. Utan vatten klarar man sig bara några dygn, utan mat i veckor.",
+    "Räkna med minst 3 liter per person och dygn till dryck och enkel matlagning. Disk och tvätt kräver mer.",
+    "Barn och äldre får lättare vätskebrist än vuxna.",
+    "Tecken på vätskebrist: törst, mörk urin, huvudvärk, trötthet och yrsel.",
+    "Snåla inte med dricksvattnet. Drick det ni behöver och spara i stället på disk och tvätt.",
+    "Soppa, gröt och te räknas in i vattnet ni får i er."
+   ],
+   "src": "1177 och Livsmedelsverket",
+   "ok": 1,
+   "g": "Dricksvatten",
+   "rel": [
+    "lagra",
+    "vatskeb"
+   ]
+  },
+  {
+   "id": "lagra",
+   "k": "Vatten",
+   "t": "Dricksvatten i dunk",
+   "s": "3 till 5 liter per person och dygn",
+   "q": "lagra vatten dunk dricksvatten förvara liter hur mycket vatten dricka",
+   "ol": [
+    "Använd rena plastdunkar gjorda för dricksvatten.",
+    "Skölj ur, fyll med kallt kranvatten och skruva på locket utan att röra insidan.",
+    "Skriv datum och ställ mörkt och svalt.",
+    "Lukta och smaka innan ni dricker av gammalt vatten. Byt om det är tveksamt."
+   ],
+   "ul": [
+    "En person behöver minst 21 liter för en vecka. Räkna på ert hushåll under Räkna.",
+    "Vattnet håller ofta i flera månader. Kontrollera det en eller två gånger om året.",
+    "Rengör dunken med diskmedel och skölj noga. Undvik repor. Är den repig och luktar illa är det dags att byta.",
+    "Frys vatten i PET-flaskor, inte ända upp. De kyler frysen och blir sedan dricksvatten.",
+    "Den som har kraftigt nedsatt immunförsvar bör koka vatten som har stått i dunk."
+   ],
+   "i": [
+    [
+     "tabl",
+     "Micropur Forte i dunkarna kan hålla vattnet drickbart i upp till 6 månader."
+    ]
+   ],
+   "src": "Livsmedelsverket",
+   "ok": 1,
+   "g": "Dricksvatten",
+   "rel": [
+    "vfakta",
+    "rena"
+   ]
+  },
+  {
+   "id": "kokrek",
+   "k": "Vatten",
+   "t": "När kommunen säger koka",
+   "s": "Vad som måste kokas",
+   "q": "kokningsrekommendation koka kranvatten bakterier förorenat tandborstning diska duscha",
+   "w": "Koka allt vatten till dryck och kall mat tills det bubblar kraftigt.",
+   "ol": [
+    "Koka i kastrull eller vattenkokare tills det bubblar kraftigt.",
+    "Häll upp i en ren kanna eller flaska och låt svalna, gärna i kylen.",
+    "Använd kokt vatten till dryck, saft, kaffebryggare, is, tandborstning och till att skölja frukt och grönsaker."
+   ],
+   "ul": [
+    "Okokt går bra till: mat som kokas i vattnet, handtvätt, dusch, tvätt, städning och toalett.",
+    "Diska för hand och låt torka, eller kör maskinen på högsta temperatur med torkning.",
+    "Se till att små barn inte sväljer vatten i duschen. Undvik bad.",
+    "Kommunen ställer ofta ut tankar med dricksvatten. Ta med egna, rena kärl."
+   ],
+   "i": [],
+   "src": "Livsmedelsverket",
+   "ok": 1,
+   "g": "Dricksvatten",
+   "rel": [
+    "rena",
+    "hygien"
+   ]
+  },
+  {
+   "id": "rena",
+   "k": "Vatten",
+   "t": "Rena vatten",
+   "s": "Filter, kokning och Micropur",
+   "q": "rena vatten filter sawyer micropur koka kokning tabletter dricka sjövatten smutsigt parasiter virus",
+   "w": "Inget av detta tar bort kemikalier. Använd inte poolvatten.",
+   "ol": [
+    "Välj så rent vatten som möjligt, helst rinnande. Låt grums sjunka och sila genom tyg.",
+    "Filtrera genom Sawyer-filtret. Det tar bakterier och parasiter men inte virus.",
+    "Ta sedan det som finns: koka upp vattnet så att det bubblar ordentligt, eller använd Micropur.",
+    "Micropur Forte MF 1T: 1 tablett till 1 liter klart vatten. Vänta 10 minuter och skaka.",
+    "Vänta totalt 30 minuter för bakterier och virus. Vänta 120 minuter för parasiter eller om vattnet är mycket kallt."
+   ],
+   "ul": [
+    "Kokning räcker mot smitta: när vattnet bubblar kraftigt dör bakterier, virus och parasiter.",
+    "Grumligt vatten: låt det stå och sila först. Tabletter fungerar sämre i grumligt vatten.",
+    "Renat vatten kan smittas igen i smutsiga kärl. Skölj dunkarna med renat vatten och märk dem.",
+    "Läs på er förpackning att det är MF 1T. Andra varianter doseras olika.",
+    "Har ett använt Sawyer-filter frusit? Byt det. Skadan syns inte.",
+    "Backspola filtret minst en gång om dagen när det används."
+   ],
+   "i": [
+    [
+     "bil",
+     "Att koka 1 liter vatten i vattenkokaren kräver ungefär 0,12 kWh. 12 liter om dagen blir ungefär 1,5 kWh från bilen."
+    ],
+    [
+     "kamin",
+     "Ha en stor gryta med vatten på kaminen hela dagen, om den tål det. Då har ni alltid kokt vatten."
+    ],
+    [
+     "tabl",
+     "Micropur Forte kan också hålla lagrat vatten drickbart i upp till 6 månader."
+    ],
+    [
+     "filter",
+     "Ha två filter: ett för smutsigt vatten och ett i reserv."
+    ]
+   ],
+   "src": "Livsmedelsverket, Malmö stad, Katadyn och Sawyer",
+   "ok": 1,
+   "g": "Dricksvatten",
+   "rel": [
+    "kokrek",
+    "hamta",
+    "tank"
+   ]
+  },
+  {
+   "id": "hamta",
+   "k": "Vatten",
+   "t": "Hämta vatten i naturen",
+   "s": "Rinnande vatten, alltid kokt",
+   "q": "sjö bäck å vattendrag hämta vatten naturen dunk ytvatten",
+   "w": "Koka alltid vatten som ni har hämtat ute.",
+   "ol": [
+    "Ta i första hand vatten från kommunens tappställen. Mängden kan vara begränsad.",
+    "Ta annars vatten där det rinner, eller långt ut från stranden.",
+    "Bär hem i rena dunkar med lock. Fyll inte tyngre än ni orkar.",
+    "Rena vattnet. Läs <a href=\"#rad-rena\">Rena vatten</a>."
+   ],
+   "ul": [
+    "Förorenat vatten är en av de vanligaste orsakerna till magsjuka i kriser.",
+    "Ta inte vatten nära utsläpp, bränder eller industrier. Kokning tar inte bort kemikalier."
+   ],
+   "i": [
+    "Ha en kärra, pulka eller ryggsäck till dunkarna."
+   ],
+   "src": "Myndigheten för civilt försvar",
+   "ok": 1,
+   "g": "Andra källor",
+   "rel": [
+    "rena",
+    "sno"
+   ]
+  },
+  {
+   "id": "tank",
+   "need": "tank",
+   "k": "Vatten",
+   "t": "Dricka vatten från tanken",
+   "s": "Reserv när dunkarna är slut, alltid renat",
+   "q": "tank regnvatten takvatten dricka rena reserv slut dunkar behållare",
+   "w": "Drick aldrig tankens vatten orenat. Filtrera först och koka sedan: filtret tar smutsen men inte virus.",
+   "ol": [
+    "Ta i första hand vatten från dunkarna och kommunens tappställen.",
+    "Titta och lukta. Olja, färg, kemisk lukt eller skum på vattnet: använd det inte till mat och dryck.",
+    "Ta upp vatten med en ren hink och rep. Låt det stå så att grums sjunker och sila det genom tyg.",
+    "Filtrera genom Sawyer-filtret. Det tar grums, bakterier och parasiter.",
+    "Koka upp det filtrerade vattnet så att det bubblar ordentligt. Då dör även virus.",
+    "Kan ni inte koka? Använd Micropur MF 1T i det filtrerade vattnet: 1 tablett per liter, 30 minuter, 120 minuter vid mycket kallt vatten.",
+    "Förvara i en ren dunk med märkningen Renat och datum. Blanda inte med orenat vatten."
+   ],
+   "ul": [
+    "Koka i första hand. Med Micropur går det åt en tablett per liter, så en ask på 100 tar snabbt slut.",
+    "Är filtret trasigt eller har frusit: sila genom tät, ren duk och koka. Det är säkert mot smitta men kan vara grumligt.",
+    "Spara tanken till dryck och mat. Ta annat vatten till spolning om ni kan.",
+    "Kokning och filter tar inte bort kemikalier. Använd inte vattnet efter brand eller utsläpp i närheten, eller från tak av koppar, gammal takpapp eller eternit.",
+    "Titta under locket i sträng kyla och se om det har bildats is.",
+    "Luta er inte in och klättra aldrig ner. Stäng och lås locket direkt. En öppen tank är livsfarlig för barn och djur."
+   ],
+   "src": "CDC, Livsmedelsverket, Katadyn och Sawyer. Inga svenska råd om just takvatten hittades",
+   "ok": 1,
+   "g": "Andra källor",
+   "rel": [
+    "rena",
+    "regn"
+   ]
+  },
+  {
+   "id": "sno",
+   "k": "Vatten",
+   "t": "Vatten ur snö och is",
+   "s": "Det går åt mycket snö",
+   "q": "snö is smälta vatten vinter frusen sjö",
+   "w": "Snö och is är inte rena. Koka alltid smältvattnet.",
+   "ol": [
+    "Ta ren snö, inte vid vägar, plogvallar eller där djur går.",
+    "Häll lite vatten i botten av kastrullen först, så bränns den inte.",
+    "Fyll på snö efter hand och lägg på lock.",
+    "Filtrera och koka smältvattnet."
+   ],
+   "ul": [
+    "Nyfallen torr snö är mest luft: det kan gå åt 10 till 30 liter snö till 1 liter vatten. Is och blöt, packad snö ger mycket mer.",
+    "Ät inte snö när ni fryser. Det kyler kroppen."
+   ],
+   "i": [
+    [
+     "kamin",
+     "Ställ en kastrull snö på kaminen, om den tål det. Då smälter snön utan extra bränsle."
+    ],
+    [
+     "bil",
+     "Att smälta och koka 1 liter snö kräver ungefär 0,25 kWh. 10 liter om dagen blir ungefär 2,5 kWh från bilen."
+    ]
+   ],
+   "src": "Myndigheten för civilt försvar (rening) och SMHI (snöns vatteninnehåll), kompletterat med allmänna råd",
+   "ok": 1,
+   "g": "Andra källor",
+   "rel": [
+    "rena",
+    "hamta"
+   ]
+  },
+  {
+   "id": "regn",
+   "k": "Vatten",
+   "t": "Samla regnvatten",
+   "s": "Stuprör, presenning och hinkar",
+   "q": "regn regnvatten samla stuprör presenning tunna hink",
+   "ol": [
+    "Låt det första regnet efter en torr period skölja tak och rännor innan ni samlar.",
+    "Ställ rena hinkar, baljor och tunnor under stuprören.",
+    "Spänn upp en presenning snett så att vattnet rinner ner i en hink.",
+    "Täck kärlen när regnet slutat, mot löv, djur och mygglarver."
+   ],
+   "ul": [
+    "Regnvatten ska alltid renas innan det dricks: filtrera och koka."
+   ],
+   "i": [
+    [
+     "tank",
+     "Led fler stuprör till tanken om den börjar ta slut."
+    ],
+    [
+     "pool",
+     "Poolen fylls också av regn, men vattnet är fortfarande bara till hygien."
+    ]
+   ],
+   "src": "Allmänna råd",
+   "ok": 0,
+   "g": "Andra källor",
+   "rel": [
+    "tank",
+    "rena"
+   ]
+  },
+  {
+   "id": "dolt",
+   "k": "Vatten",
+   "t": "Vatten som redan finns i huset",
+   "s": "Beredare, cistern och is",
+   "q": "vatten finns hemma varmvattenberedare beredare cistern is konserver reserv dolt",
+   "w": "Tappa bara vatten ur varmvattenberedaren när det har svalnat. Det kan vara mycket hett.",
+   "ul": [
+    "Varmvattenberedaren är full av rent vatten, ofta 100 till 300 liter.",
+    "Toalettens cistern, alltså behållaren och inte stolen, har rent vatten om ni inte har spolblock där. Koka det före dryck.",
+    "Isbitar och is i frysen blir dricksvatten när de smälter.",
+    "Spadet i konserverade grönsaker och bönor går att dricka eller laga mat med.",
+    "Varnar kommunen för förorenat vatten? Stäng huvudkranen direkt, så hålls vattnet i ledningarna rent.",
+    "Be en rörmokare visa var beredarens tappventil sitter, innan ni behöver den."
+   ],
+   "i": [
+    [
+     "vp",
+     "Frånluftsvärmepumpar har ofta en inbyggd beredare på 150 till 200 liter. Läs volymen i er manual."
+    ]
+   ],
+   "src": "Allmänna råd",
+   "ok": 0,
+   "g": "Andra källor",
+   "rel": [
+    "lagra",
+    "rena"
+   ]
+  },
+  {
+   "id": "pool",
+   "need": "pool",
+   "k": "Vatten",
+   "t": "Poolen till hygien och spolning",
+   "s": "Inte till dryck eller mat",
+   "q": "pool poolvatten bad klor tvätta spola hygien dusch",
+   "w": "Drick inte poolvatten och laga inte mat med det. Varken filter, kokning eller Micropur tar bort poolkemikalierna.",
+   "ul": [
+    "Bra till: toalettspolning, kroppstvätt, kläder och golv.",
+    "Ta inte poolvatten till sår, tandborstning eller disk.",
+    "Svider huden eller ögonen? Skölj med rent vatten och sluta använda det till kroppen.",
+    "Är poolen inte skött på länge, grön eller nyss kemikaliebehandlad: använd vattnet bara till spolning.",
+    "Värm tvättvattnet på kamin eller kök innan ni tvättar er.",
+    "Vinter: gå aldrig ut på isen. Ta upp hål från kanten och ha någon med er.",
+    "Täck över poolen igen efter varje gång."
+   ],
+   "src": "CDC, kompletterat med allmänna råd",
+   "ok": 1,
+   "g": "Andra källor",
+   "rel": [
+    "klader",
+    "toa"
+   ]
+  },
+  {
+   "id": "forrad",
+   "k": "Mat",
+   "t": "Matförråd för en vecka",
+   "s": "Mat som håller utan kyl",
+   "q": "mat förråd hemberedskap konserver torrvaror lista handla vecka kalorier",
+   "ul": [
+    "Ha mat hemma för minst en vecka. Välj sådant som ni tycker om, som mättar och som håller i rumstemperatur.",
+    "En vuxen behöver ungefär 1 800 till 2 800 kilokalorier om dygnet. Barn och unga behöver 1 100 till 3 000, beroende på ålder.",
+    "Torrvaror: havregryn, snabb pasta, nudlar, ris, pulvermos, pulversoppa, röda linser, knäckebröd, tortilla, nötter och torkad frukt.",
+    "Konserver: färdigrätter, fisk, kött, bönor, linser, soppa, tomater, frukt och bär.",
+    "Smak och bak: olja, joderat salt, buljong, honung, socker, sylt, mjöl, bakpulver och torrjäst.",
+    "Dryck: kaffe, te, kakao och mjölk som håller i rumstemperatur.",
+    "Välj mat som går att äta kall eller blir klar snabbt med lite vatten.",
+    "Köp små förpackningar av sådant som måste stå kallt när det har öppnats.",
+    "Köp lite extra när ni ändå handlar, ät av förrådet och fyll på. Ställ det nya längst bak.",
+    "Bäst före har gått ut? Maten går ofta att äta om förpackningen är hel. Titta, lukta och smaka.",
+    "Ha en konservöppnare som fungerar utan el."
+   ],
+   "i": [
+    [
+     "katt",
+     "Ha kattfoder och kattsand för minst en vecka, gärna två."
+    ]
+   ],
+   "src": "Livsmedelsverket",
+   "ok": 1,
+   "g": "Förråd",
+   "rel": [
+    "kyl",
+    "snal",
+    "vfakta"
+   ]
+  },
+  {
+   "id": "kyl",
+   "k": "Mat",
+   "t": "Maten i kyl och frys",
+   "s": "Upp till 7 timmar om kylen höll 4 grader",
+   "q": "kyl kylskåp frys mat håller strömavbrott slänga äta timmar mögel elavbrott tinat ägg ost termometer",
+   "ol": [
+    "Öppna så sällan som möjligt.",
+    "Skriv upp när strömmen gick. Fyll kylen med frysta klampar, frysta vattenflaskor eller mat från frysen.",
+    "Höll kylen 4 grader? Titta, lukta och smaka räcker om avbrottet varat högst 7 timmar.",
+    "Höll kylen 8 grader? Då är gränsen 4 timmar.",
+    "Har det gått längre: var mest försiktig med rått kött, fågel, fisk och matrester. Släng vid tvekan."
+   ],
+   "ul": [
+    [
+     "bil",
+     "Kyl och frys på bilens ström löser det mesta. Koppla in dem tidigt."
+    ],
+    "Vinter: ställ kylvaror ute i låda med lock, skyddat från djur.",
+    "En full frys håller kylan bättre än en halvtom.",
+    "Kyltermometer: 12 grader i kylen går bra i ungefär ett dygn, om maten ser ut och luktar som den ska. Smaka inte på rått kött.",
+    "Ost, yoghurt, smör, sylt, ketchup, salami och hela ägg klarar många timmar i rumstemperatur.",
+    "En stängd frys håller maten kall i ett par dygn. Mat som har tinat men är kylskåpskall går att laga och äta."
+   ],
+   "i": [
+    [
+     "bil",
+     "Låt frysen gå några timmar åt gången i stället för hela tiden, och håll den stängd. Då räcker bilen längre."
+    ],
+    "Frys PET-flaskor med vatten, inte ända upp, som kylklampar.",
+    "Under 4 grader ute: ställ maten i en kylbox på skuggsidan, skyddad från djur."
+   ],
+   "src": "Livsmedelsverket och Myndigheten för civilt försvar",
+   "ok": 1,
+   "g": "Förråd",
+   "rel": [
+    "forrad",
+    "laga"
+   ]
+  },
+  {
+   "id": "odla",
+   "k": "Mat",
+   "t": "Odla egen mat",
+   "s": "Potatis, bönor och lök",
+   "q": "odla odling potatis bönor trädgård balkong frön grönsaker skörd",
+   "w": null,
+   "ol": [],
+   "ul": [
+    "Potatis och rotsaker: mycket energi och lätta att lagra. De kan ligga kvar i jorden under halm till sen höst.",
+    "Ärtor och bönor: torka eller frys. Skotten går att odla i fönstret.",
+    "Lök och vitlök: lätta från sättlök och håller i rumstemperatur.",
+    "Kål: hela plantan går att äta.",
+    "Balkong eller fönsterbräda räcker för att börja.",
+    "Plocka bara bär och svamp som ni säkert känner igen."
+   ],
+   "i": [],
+   "src": "Myndigheten för civilt försvar",
+   "ok": 1,
+   "g": "Förråd",
+   "rel": [
+    "forrad"
+   ]
+  },
+  {
+   "id": "laga",
+   "k": "Mat",
+   "t": "Laga mat utan el",
+   "s": "Säkrast möjliga sätt först",
+   "q": "laga mat koka kök gasol spritkök trangia rödsprit induktion grill kamado pizzaugn bröd recept kaffe elavbrott strömavbrott",
+   "w": "Kol- och vedeldade grillar och ugnar används bara utomhus. Använd gasol- och spritkök ute så långt det går.",
+   "ol": [
+    [
+     "bil",
+     "Lös induktionshäll via bilen: ingen öppen låga. Räkna med ungefär 2000 watt."
+    ],
+    "Gasolkök: kontrollera slang och koppling med såpvatten. Bubblar det läcker det.",
+    "Spritkök: fyll aldrig på rödsprit förrän lågan är helt slocknad och brännaren har svalnat.",
+    "Måste ni laga mat inne på gasol eller sprit? Vädra, stå på ett stabilt och obrännbart underlag och lämna aldrig köket.",
+    "Grill, kamado och pizzaugn: utomhus, en bit från fönster och ventiler."
+   ],
+   "ul": [
+    "Ställ inte köket under köksfläkten. Fettet i fläkten kan ta eld.",
+    "Spara bränsle: lägg på lock, blötlägg bönor och ris, och låt grytan stå klar inlindad i filtar.",
+    "Välj konserver och annat som bara behöver värmas."
+   ],
+   "src": "Råd till villaägare vid elavbrott (Storumans kommun), kompletterat med allmänna råd",
+   "ok": 1,
+   "g": "Matlagning",
+   "rel": [
+    "snal",
+    "gasol",
+    "sprit",
+    "co"
+   ]
+  },
+  {
+   "id": "snal",
+   "k": "Mat",
+   "t": "Laga mat med lite bränsle",
+   "s": "Lock, blötläggning och eftervärme",
+   "q": "spara bränsle gasol hölåda koka energi lite lock pasta ris",
+   "ol": [
+    "Lägg alltid på lock.",
+    "Blötlägg ris, bönor och linser några timmar innan.",
+    "Koka upp pastan, stäng av och låt den stå med lock i 10 minuter.",
+    "Hölådan: koka upp grytan, linda in den i filtar eller en sovsäck och låt den stå 1 till 2 timmar. Den blir klar av sig själv.",
+    "Laga dubbel sats och värm resten nästa dag."
+   ],
+   "i": [
+    [
+     "kamin",
+     "Laga grytor och värm vatten ovanpå kaminen, om tillverkaren tillåter det."
+    ],
+    [
+     "kamado",
+     "Kamadon håller värmen länge på lite kol. Laga flera rätter efter varandra."
+    ],
+    [
+     "pizza",
+     "Baka bröd för flera dagar i pizzaugnen, och låt sedan grytor stå i eftervärmen."
+    ],
+    [
+     "induk",
+     "En lös induktionshäll är det mest energisnåla sättet att laga mat med el."
+    ]
+   ],
+   "src": "Allmänna råd",
+   "ok": 0,
+   "g": "Matlagning",
+   "rel": [
+    "laga",
+    "brod"
+   ]
+  },
+  {
+   "id": "brod",
+   "k": "Mat",
+   "t": "Bröd utan ugn",
+   "s": "Stekpannebröd på 15 minuter",
+   "q": "bröd baka recept stekpanna tunnbröd mjöl bakpulver",
+   "ol": [
+    "Blanda 5 dl vetemjöl, 2 tsk bakpulver och 1 tsk salt.",
+    "Rör ner 2,5 dl vatten och 2 msk olja till en mjuk deg.",
+    "Dela i 8 bitar och platta till dem.",
+    "Stek i torr eller lätt oljad stekpanna några minuter per sida, tills de är gyllene."
+   ],
+   "ul": [
+    "Fungerar på gasolkök, spritkök, grill och kamin.",
+    "Byt ut en del av vattnet mot fil eller yoghurt om ni har."
+   ],
+   "i": [
+    [
+     "pizza",
+     "I den varma pizzaugnen tar samma deg en till två minuter."
+    ]
+   ],
+   "src": "Recept framtaget för appen",
+   "ok": 0,
+   "g": "Matlagning",
+   "rel": [
+    "snal"
+   ]
+  },
+  {
+   "id": "varme",
+   "k": "Värme och ljus",
+   "t": "Hålla värmen",
+   "s": "Ett rum, filtar och lager på lager",
+   "q": "värme kallt kamin elda ved fryser filt rum sova skorsten tält elavbrott strömavbrott",
+   "ol": [
+    "Samlas i ett rum, helst det med kamin. Stäng dörrarna.",
+    "Häng filtar för fönstren, framför allt på natten, och lägg mattor på golvet.",
+    "Klä er i flera lager med ull närmast kroppen. Sov nära varandra, gärna i tält eller koja inomhus.",
+    [
+     "kamin",
+     "Öppna spjället innan ni tänder. Stäng det först när glöden har slocknat."
+    ],
+    [
+     "kamin",
+     "Elda torr ved och högst 3 kilo i timmen, om kaminens anvisning inte säger något annat. Låt den sedan svalna lika länge som ni har eldat."
+    ]
+   ],
+   "ul": [
+    [
+     "kamin",
+     "Lägg askan i plåthink med tätt lock, på obrännbart underlag. Den kan glöda i flera dygn."
+    ],
+    [
+     "kamin",
+     "Håll brännbart på avstånd enligt kaminens anvisning."
+    ],
+    "Täpp inte till ventilerna om ni eldar eller använder gasol- eller spritkök i huset.",
+    "Ryker det in eller får någon huvudvärk: vädra och gå ut.",
+    "Använd inte kamin eller levande ljus när ni sover.",
+    "Täta springor vid fönster och dörrar, men se till att ni alltid kan ta er ut."
+   ],
+   "i": [
+    [
+     "bil",
+     "Fryser någon? Elbilen kan värma kupén utan avgaser medan telefonerna laddas."
+    ],
+    [
+     "kamin",
+     "Torka blöta vantar och kläder på säkert avstånd från kaminen."
+    ],
+    "Sätt in reservvärmen i ett litet rum först. Ett litet rum blir varmt fortare."
+   ],
+   "src": "Myndigheten för civilt försvar, Alingsås kommun, Brandskyddsföreningen och Folksam",
+   "ok": 1,
+   "rel": [
+    "sova",
+    "eldstad",
+    "frys"
+   ]
+  },
+  {
+   "id": "sova",
+   "k": "Värme och ljus",
+   "t": "Sova varmt",
+   "s": "Isolera mot golvet först",
+   "q": "sova natt kallt sovsäck säng frysa natten varmvattenflaska",
+   "ol": [
+    "Lägg liggunderlag, madrasser eller filtar under er. Golvet blir kallt först.",
+    "Sov i ull närmast kroppen, med torra sockor, mössa och varm tröja.",
+    "Sov flera i samma rum, gärna i en koja av filtar under ett bord eller i ett tält.",
+    "Ät något innan ni lägger er.",
+    "Lägg morgondagens kläder i sovsäcken, så är de varma när ni klär på er."
+   ],
+   "ul": [
+    "Släck kamin och levande ljus innan ni somnar.",
+    "Fyll en metallflaska med varmt vatten, skruva åt locket och lägg den i en strumpa i fotändan. Ta inte kokande vatten i plastflaskor."
+   ],
+   "src": "Myndigheten för civilt försvar, kompletterat med allmänna råd",
+   "ok": 1,
+   "rel": [
+    "varme",
+    "ned"
+   ]
+  },
+  {
+   "id": "frys",
+   "k": "Värme och ljus",
+   "t": "Skydda rör mot frost",
+   "s": "När huset närmar sig noll grader",
+   "q": "rör fryser vattenledning frost element läcka tömma kallt hus",
+   "ol": [
+    "Öppna skåpdörrar där rör går mot yttervägg och flytta värme dit om det går.",
+    "Närmar det sig noll grader inne? Stäng huvudkranen.",
+    "Öppna alla kranar, låt ledningarna rinna tomma och låt kranarna stå öppna.",
+    "Spola ur toalettens cistern.",
+    "Häll frostskyddsvätska i vattenlås, golvbrunnar och toalettstol."
+   ],
+   "ul": [
+    "Element, varmvattenberedare och värmepump kan också frysa sönder. Be en rörmokare visa hur just ert system töms, innan det behövs.",
+    "När vattnet släpps på igen: öppna försiktigt och lyssna. Susar det kan ett rör läcka. Stäng då av.",
+    "Fråga försäkringsbolaget vad de kräver vid längre elavbrott."
+   ],
+   "src": "Konsumenternas, Länsförsäkringar och Alingsås kommun",
+   "ok": 1,
+   "rel": [
+    "varme",
+    "nibe"
+   ]
+  },
+  {
+   "id": "nibe",
+   "need": "vp",
+   "k": "Värme och ljus",
+   "t": "Frånlufts­värmepumpen",
+   "s": "Står still utan ström",
+   "q": "nibe värmepump frånluft varmvatten ventilation element värme bilen driva elavbrott strömavbrott",
+   "w": "Koppla aldrig en elbils adapter till värmepumpen eller husets elsystem.",
+   "ul": [
+    "Värme, varmvatten och ventilation stannar vid strömavbrott.",
+    "Många modeller är gjorda för trefas 400 volt. En elbils uttag ger enfas 230 volt och kan inte driva dem.",
+    "Vattnet i beredaren är varmt ett tag: använd det till tvätt och disk. Dra inte slut på det i onödan.",
+    "Utan fläkt byts luften sämre. Vädra kort flera gånger om dagen, särskilt när ni eldar.",
+    "När strömmen är tillbaka: kontrollera larm i displayen.",
+    "Vill ni kunna köra huset på reservkraft? Fråga en elektriker om omkopplare och rätt aggregat."
+   ],
+   "src": "Tillverkarens produktblad, övrigt allmänna råd",
+   "ok": 0,
+   "rel": [
+    "varme",
+    "frys"
+   ]
+  },
+  {
+   "id": "ljus",
+   "k": "El och energi",
+   "t": "Ljus, batterier och telefon",
+   "s": "Pannlampa före levande ljus",
+   "q": "ljus lampa batteri powerbank ladda telefon spara batteri ficklampa stearinljus elavbrott strömavbrott",
+   "ul": [
+    "Använd pannlampor och batterilyktor i första hand. Levande ljus ökar brandrisken.",
+    "Levande ljus: ställ dem på underlag som inte kan brinna, långt från gardiner, och ställ värmeljus glest. Släck innan ni somnar.",
+    "Ha batterier för en vecka. Samma batteristorlek i lampor och radio gör det enklare.",
+    "En powerbank på 10 000 mAh laddar en telefon ungefär två gånger.",
+    "Ladda telefoner och powerbanks när det varnas för oväder.",
+    "Spara telefonen: lågströmsläge, låg ljusstyrka och flygplansläge när ni inte använder den. Slå på ibland för att läsa meddelanden."
+   ],
+   "i": [
+    [
+     "bil",
+     "Ladda powerbanks, lampor och telefoner via bilens adapter. Det kostar nästan inget av batteriet."
+    ],
+    [
+     "!bil",
+     "Bilens 12-voltsuttag laddar telefoner när motorn går, men kör bara motorn utomhus."
+    ]
+   ],
+   "src": "Myndigheten för civilt försvar och Krisinformation.se, kompletterat med allmänna råd",
+   "ok": 1,
+   "rel": [
+    "litium",
+    "bil",
+    "mobil"
+   ]
+  },
+  {
+   "id": "bil",
+   "need": "bil",
+   "k": "El och energi",
+   "t": "Ström från elbilen",
+   "s": "230 volt, en stor apparat åt gången",
+   "q": "bil kia el ström adapter v2l batteri ladda förlängning elbil uttag elavbrott strömavbrott",
+   "w": "Koppla apparater direkt till adaptern. Aldrig till ett vägguttag: då blir husets ledningar och elnätet strömförande. Det är livsfarligt.",
+   "ol": [
+    "Ställ in lägsta batterinivå i bilens inställningar för eluttag (V2L), till exempel 30 procent.",
+    "Sätt adaptern i laddluckan och slå på den enligt bilens instruktionsbok. På Kia lyser en grön lampa när strömmen är på.",
+    "Kontrollera adapterns maxeffekt. Kias klarar 16 ampere, alltså 3600 watt.",
+    "Dra en grov, helt utrullad skarvsladd avsedd för utomhusbruk.",
+    "Kör en stor apparat åt gången. Induktionshäll och vattenkokare samtidigt blir för mycket."
+   ],
+   "ul": [
+    "Når bilen gränsen stängs strömmen av automatiskt.",
+    "Håll kontakterna torra och kläm inte sladden i dörrar eller fönster.",
+    "Elbilen ger inga avgaser och får stå i garaget."
+   ],
+   "i": [
+    "Ladda bilen fullt när det varnas för storm eller kyla.",
+    "Lägg skarvsladd, grenuttag och adapter på samma plats, så hittar ni dem i mörker."
+   ],
+   "src": "Kia Sverige, kompletterat med allmänna elråd",
+   "ok": 1,
+   "rel": [
+    "ljus",
+    "kyl",
+    "laga"
+   ]
+  },
+  {
+   "id": "toa",
+   "k": "Hälsa och hygien",
+   "t": "Toalett utan vatten",
+   "s": "Påse i stolen, strö och lock",
+   "q": "toalett spola avlopp bajs kiss hink påse torrtoalett wc",
+   "ol": [
+    "Stiger vattnet i stolen eller golvbrunnen? Sluta spola och använda avloppet helt.",
+    "Kissa: använd toaletten som vanligt, men lägg pappret i en hink med tätt lock.",
+    "Bajsa: sätt en påse i toalettstolen eller i en hink. Använd helst en nedbrytbar påse.",
+    "Strö över kattsand, kompostströ eller sågspån och knyt ihop påsen.",
+    "Tvätta händerna varje gång.",
+    "Följ kommunens besked om var påsarna ska lämnas."
+   ],
+   "ul": [
+    "Fungerar avloppet kan ni spola med en halv hink vatten, snabbt i stolen. Ta inte av dricksvattnet.",
+    "Det blir lätt stopp om många fortsätter använda toaletten utan att spola, särskilt i flerbostadshus.",
+    "Utomhus: långt från vattendrag och där folk går. Gräv en grop och täck över ordentligt.",
+    "Ha hemma: toalettpapper, våtservetter, handsprit, starka påsar, strö och en hink med tätt lock."
+   ],
+   "i": [
+    [
+     "pool",
+     "Hämta spolvatten från poolen i hinkar med lock."
+    ],
+    [
+     "katt",
+     "Kattsand fungerar som strö i torrtoaletten. Ha en extra säck."
+    ]
+   ],
+   "src": "Myndigheten för civilt försvar. Rådet om att spola med hink är ett allmänt råd",
+   "ok": 1,
+   "w": null,
+   "g": "Hygien",
+   "rel": [
+    "hygien",
+    "klader"
+   ]
+  },
+  {
+   "id": "hygien",
+   "k": "Hälsa och hygien",
+   "t": "Händer, disk och kropp",
+   "s": "Händerna viktigast",
+   "q": "hygien tvätta händer handsprit disk dusch tvål våtservetter sjuk magsjuka",
+   "ol": [
+    "Tvätta händerna före mat och matlagning, efter toalett och efter rått kött.",
+    "Blöt händerna, gnugga med tvål i minst 15 sekunder, skölj och torka. Låt någon hälla rent vatten ur en flaska.",
+    "Ingen tvål eller inget vatten? Ta handsprit, om händerna inte är synligt smutsiga.",
+    "Torka av disken med papper först. Diska sedan i vatten som går att dricka eller har kokat.",
+    "Tvätta kroppen med våtservett eller en fuktig trasa."
+   ],
+   "ul": [
+    "Handsprit hjälper inte helt mot magsjuka. Spara därför lite vatten och tvål till händerna.",
+    "Den som är eller nyss har varit magsjuk lagar inte mat till andra."
+   ],
+   "src": "1177 och Livsmedelsverket",
+   "ok": 1,
+   "g": "Hygien",
+   "rel": [
+    "toa",
+    "klader",
+    "vatskeb"
+   ]
+  },
+  {
+   "id": "klader",
+   "k": "Hälsa och hygien",
+   "t": "Tvätta er och kläder med lite vatten",
+   "s": "Fem punkter räcker",
+   "q": "tvätta kläder kropp fempunktstvätt dusch tvättlapp hygien lite vatten tvätt",
+   "w": null,
+   "ol": [
+    "Fyll handfatet med lite vatten, helst varmt.",
+    "Tvätta med tvål och tvättlapp i ordningen ansikte, händer, armhålor, intimområde och fötter.",
+    "Inget vatten? Använd våtservetter eller tvättkräm som inte ska sköljas bort.",
+    "Kläder: tvätta det som sitter närmast kroppen först, i en balja med lite tvättmedel. Krama ur och häng luftigt."
+   ],
+   "ul": [
+    "Spara dricksvattnet till dryck och mat.",
+    "En campingdusch med vattensäck räcker långt.",
+    "Vädra ytterkläder i stället för att tvätta dem."
+   ],
+   "i": [],
+   "src": "Myndigheten för civilt försvar, kompletterat med allmänna råd",
+   "ok": 1,
+   "g": "Hygien",
+   "rel": [
+    "hygien",
+    "pool"
+   ]
+  },
+  {
+   "id": "vatskeb",
+   "k": "Hälsa och hygien",
+   "t": "Vätskebrist och magsjuka",
+   "s": "Egen vätskeersättning",
+   "q": "magsjuka kräks kräkas kräker spyr barnen kräkningar diarré vätskeersättning uttorkning vätskebrist sjuk magsjuk",
+   "w": "Ring 1177, eller 112 vid fara, om någon blir slö, svår att väcka eller slutar kissa.",
+   "ol": [
+    "Drick lite i taget men ofta.",
+    "Köpt vätskeersättning är bäst. Annars: blanda 1 liter kokt och avsvalnat vatten med 6 strukna teskedsmått strösocker och ½ teskedsmått salt.",
+    "Mät exakt och använd vanligt salt, inte örtsalt.",
+    "Den som är sjuk lagar inte mat och har egen handduk."
+   ],
+   "ul": [
+    "Barn och äldre får lättare vätskebrist än vuxna."
+   ],
+   "src": "1177",
+   "ok": 1,
+   "g": "Hälsa",
+   "rel": [
+    "hygien",
+    "vfakta",
+    "feber"
+   ]
+  },
+  {
+   "id": "med",
+   "k": "Hälsa och hygien",
+   "t": "Mediciner",
+   "s": "En månads förbrukning hemma",
+   "q": "medicin mediciner läkemedel recept kyl insulin apotek förband",
+   "ul": [
+    "Tar ni receptbelagd medicin under lång tid? Ha en månads förbrukning hemma, och använd den äldsta först.",
+    "Vissa mediciner går inte att hämta ut i förväg. Fråga på apoteket.",
+    "Mediciner som ska förvaras kallt kan behöva kasseras efter ett dygn utan kyl, om inte förpackningen säger något annat.",
+    "Ha receptfritt hemma: smärtstillande och febernedsättande, vätskeersättning, plåster, förband och sårtvätt.",
+    "Skriv upp mediciner och doser under Familj."
+   ],
+   "i": [
+    [
+     "bil",
+     "Mediciner som ska kylas kan ligga i kylskåpet som drivs av bilen."
+    ]
+   ],
+   "src": "Socialstyrelsen via Myndigheten för civilt försvar, CDC",
+   "ok": 1,
+   "g": "Hälsa",
+   "rel": [
+    "vatskeb",
+    "feber",
+    "insulin"
+   ]
+  },
+  {
+   "id": "ork",
+   "k": "Hälsa och hygien",
+   "t": "Orken och humöret",
+   "s": "Rutiner, uppgifter och vila",
+   "q": "oro rädsla ork humör stress barn rutiner sömn tristess",
+   "ul": [
+    "Håll fast vid era vanliga rutiner för mat, sömn och vardag så gott det går.",
+    "Begränsa nyheterna till några gånger om dagen.",
+    "Gör sådant ni mår bra av. Spela spel, läs högt och gå ut när det är ljust.",
+    "Prata om oron med någon ni litar på.",
+    "Ge alla en uppgift, även barnen: bära vatten, hålla ordning på lampor eller laga enkel mat.",
+    "Behöver någon prata med en utomstående? Se <a href=\"#rad-stod\">Stödlinjer</a>."
+   ],
+   "src": "Krisinformation.se, kompletterat med allmänna råd",
+   "ok": 1,
+   "g": "Oro och stöd",
+   "rel": [
+    "barnoro",
+    "stod"
+   ]
+  },
+  {
+   "id": "barnoro",
+   "k": "Hälsa och hygien",
+   "t": "Prata med barn om kriser",
+   "s": "Lyssna, förklara och ge hopp",
+   "q": "barn oro rädd prata krig kris trygg barnen ledsen bris",
+   "w": null,
+   "ol": [
+    "Ta reda på vad barnet redan vet och undrar.",
+    "Ställ konkreta frågor: Har ni pratat om det i skolan?",
+    "Berätta kort och sant vad som har hänt, utan läskiga detaljer.",
+    "Lägg bort telefonen, lyssna och var lugn.",
+    "Överför inte din egen oro.",
+    "Ge hopp: berätta att det finns människor som arbetar för att det ska bli bra."
+   ],
+   "ul": [
+    "Håll fast vid rutiner. Det ger trygghet.",
+    "Tecken på oro: svårt att sova, mardrömmar, vill vara nära eller börjar kissa på sig igen.",
+    "Lilla Krisinfo har information för barn. Bris svarar både barn och vuxna."
+   ],
+   "i": [],
+   "src": "Krisinformation.se",
+   "ok": 1,
+   "g": "Oro och stöd",
+   "rel": [
+    "ork",
+    "stod"
+   ]
+  },
+  {
+   "id": "stod",
+   "k": "Hälsa och hygien",
+   "t": "Stödlinjer",
+   "s": "Någon att prata med",
+   "q": "stöd hjälp prata ångest självmord orolig ledsen kris präst jourhavande telefon mår dåligt",
+   "w": "Ring 112 om någon är i akut fara.",
+   "ol": [],
+   "ul": [
+    "Självmordslinjen: <a href=\"tel:90101\">90 101</a>",
+    "Hjälplinjen: <a href=\"tel:90390\">90 390</a>",
+    "Jourhavande medmänniska: <a href=\"tel:087021680\">08-702 16 80</a>, klockan 21 till 06",
+    "Jourhavande präst: <a href=\"tel:112\">112</a>",
+    "Kvinnofridslinjen: <a href=\"tel:116016\">116 016</a>",
+    "Föräldralinjen: <a href=\"tel:020852000\">020-85 20 00</a>, vardagar 10 till 15 och torsdagar 19 till 21",
+    "Äldrelinjen: <a href=\"tel:020222233\">020-22 22 33</a>, vardagar 8 till 19 och helger 10 till 16",
+    "<b>Stötta någon annan:</b> hör av dig flera gånger, fråga hur det är och föreslå konkret hjälp, till exempel att handla eller laga mat."
+   ],
+   "i": [],
+   "src": "Krisinformation.se",
+   "ok": 1,
+   "g": "Oro och stöd",
+   "rel": [
+    "ork",
+    "barnoro"
+   ]
+  },
+  {
+   "id": "vma",
+   "k": "Kommunikation",
+   "t": "Viktigt meddelande, VMA",
+   "s": "Gå in, stäng, lyssna på P4",
+   "q": "vma viktigt meddelande hesa fredrik signal larm tuta radio p4 information 113 13 se-alert sms",
+   "ol": [
+    "Hör ni signalen utomhus: gå in.",
+    "Stäng fönster, dörrar och ventilation.",
+    "Lyssna på Sveriges Radio P4.",
+    "Ring 113 13 för information. Ring 112 bara vid akut fara."
+   ],
+   "ul": [
+    "VMA kommer i radio och tv, och ibland som sms, larm direkt i mobilen eller signal utomhus.",
+    "Signalen är 7 sekunder ljud och 14 sekunder tystnad, sex gånger. Lär er skillnaden mellan <a href=\"#rad-signal\">signalerna</a>.",
+    "Den testas klockan 15 den första helgfria måndagen i mars, juni, september och december.",
+    "Skriv in er lokala P4-frekvens under Inställningar, så visas den på Översikt och i checklistorna."
+   ],
+   "src": "Myndigheten för civilt försvar och SOS Alarm",
+   "ok": 1,
+   "g": "Information och larm",
+   "rel": [
+    "signal",
+    "nummer",
+    "karn"
+   ]
+  },
+  {
+   "id": "nummer",
+   "k": "Kommunikation",
+   "t": "Viktiga nummer",
+   "s": "Skriv dem även på papper",
+   "q": "nummer telefon 112 1177 113 13 114 14 polis giftinformation larmnummer",
+   "w": null,
+   "ol": [],
+   "ul": [
+    "<a href=\"tel:112\">112</a>: fara för liv, brand eller pågående brott",
+    "<a href=\"tel:11313\">113 13</a>: information vid olyckor och kriser",
+    "<a href=\"tel:1177\">1177</a>: råd om sjukvård",
+    "<a href=\"tel:11414\">114 14</a>: polisen när det inte är akut",
+    "<a href=\"tel:0104566700\">010-456 67 00</a>: Giftinformationscentralen när det inte är akut",
+    "Ring aldrig 112 för att få information. Då blockerar ni linjen för andra.",
+    "Hjälp att ringa finns via Texttelefoni.se, Bildtelefoni.net och Teletal."
+   ],
+   "i": [],
+   "src": "Krisinformation.se",
+   "ok": 1,
+   "g": "Information och larm",
+   "rel": [
+    "stod",
+    "tele"
+   ]
+  },
+  {
+   "id": "kall",
+   "k": "Kommunikation",
+   "t": "Rykten och källkritik",
+   "s": "Kontrollera innan ni delar",
+   "q": "källkritik rykten desinformation propaganda falska nyheter ai påverkan sant falskt",
+   "w": null,
+   "ol": [
+    "Vem ligger bakom, och varför?",
+    "Var kommer uppgiften från, och hur gammal är den?",
+    "Säger andra oberoende källor samma sak?",
+    "Väcker det starka känslor? Vänta med att dela.",
+    "Osäkra? Sprid det inte."
+   ],
+   "ul": [
+    "Bekräftad information finns på Krisinformation.se, i P4 och på 113 13.",
+    "Missledande information kan innehålla sådant som är sant men utelämna det viktiga.",
+    "Bilder, röster och filmer kan vara gjorda med AI."
+   ],
+   "i": [],
+   "src": "Krisinformation.se och Myndigheten för civilt försvar",
+   "ok": 1,
+   "g": "Information och larm",
+   "rel": [
+    "natfiske",
+    "vma"
+   ]
+  },
+  {
+   "id": "tele",
+   "k": "Kommunikation",
+   "t": "Ringa 112 när nätet är nere",
+   "s": "Ta ur SIM-kortet eller åk till brandstationen",
+   "q": "täckning telefon ringa 112 mobilnät sim brandstation nödsamtal fungerar inte",
+   "ol": [
+    "Försök ringa 112 ändå. Samtalet kan gå via andra operatörers nät.",
+    "Ta ur eller stäng av SIM-kortet och försök igen.",
+    "Går det inte: åk till närmaste brandstation."
+   ],
+   "ul": [
+    "Skriv in närmaste brandstation under Familj."
+   ],
+   "src": "Krisinformation.se",
+   "ok": 1,
+   "g": "När näten ligger nere",
+   "rel": [
+    "mobil",
+    "nummer"
+   ]
+  },
+  {
+   "id": "mobil",
+   "k": "Kommunikation",
+   "t": "När mobilnätet slutar fungera",
+   "s": "Kan försvinna redan efter en timme",
+   "q": "mobilnät täckning internet sms telefon fungerar inte nätet nere master",
+   "ul": [
+    "Mobilmasterna har reservkraft i bara några timmar, ibland kortare.",
+    "Ett sms går ofta fram när samtal inte gör det. Skriv kort.",
+    "Ring bara när det är viktigt, så räcker nätet till fler.",
+    "Radion fungerar när mobilnätet inte gör det. Lyssna på P4.",
+    "Skriv viktiga nummer på papper och ladda ner kartor medan det går."
+   ],
+   "i": [
+    [
+     "bil",
+     "Bilradion tar emot P4 utan att bilen behöver köras."
+    ]
+   ],
+   "src": "Motion till riksdagen 2025, Krisinformation.se",
+   "ok": 1,
+   "g": "När näten ligger nere",
+   "rel": [
+    "tele",
+    "ljus"
+   ]
+  },
+  {
+   "id": "natfiske",
+   "k": "Kommunikation",
+   "t": "Bluff och nätfiske",
+   "s": "Klicka inte, spärra kortet",
+   "q": "nätfiske phishing bluff bedrägeri lösenord sms mejl bankid virus cyberattack hackad",
+   "w": "Lämna aldrig ut lösenord, koder eller kortnummer.",
+   "ol": [
+    "Kontrollera avsändaren. Klicka inte på länkar i meddelanden ni inte väntar på.",
+    "Lurad? Byt lösenord direkt.",
+    "Spärra kortet hos banken.",
+    "Gör en polisanmälan på 114 14."
+   ],
+   "ul": [
+    "Bedragare säger ofta att det är bråttom.",
+    "Använd olika och starka lösenord.",
+    "En cyberattack kan slå ut betalningar, vård och webbplatser. Ha kontanter och viktiga nummer på papper."
+   ],
+   "i": [],
+   "src": "Krisinformation.se",
+   "ok": 1,
+   "g": "När näten ligger nere",
+   "rel": [
+    "kall",
+    "kontant"
+   ]
+  },
+  {
+   "id": "katt",
+   "need": "katt",
+   "k": "Husdjur",
+   "t": "Katten",
+   "s": "Foder, vatten, sand och bur",
+   "q": "katt djur husdjur foder kattsand bur transportbur chip",
+   "ul": [
+    "Ha minst en veckas foder, vatten, sand och medicin hemma. Använd det äldsta fodret först. Dosen står på foderpåsen.",
+    "Ge dricksvatten eller renat tankvatten, aldrig poolvatten.",
+    "Håll katten inne vid larm, smällar och utrymningsläge.",
+    "Låt buren stå framme så att katten är van vid den.",
+    "Katten får inte följa med in i skyddsrum. Läs mer i <a href=\"#rad-djurut\">Husdjur vid utrymning och larm</a>.",
+    "Skriv upp chipnummer och veterinär under Familj."
+   ],
+   "src": "Myndigheten för civilt försvar, kompletterat med allmänna råd",
+   "ok": 1,
+   "rel": [
+    "djurut"
+   ]
+  },
+  {
+   "id": "djurut",
+   "k": "Husdjur",
+   "t": "Husdjur vid utrymning och larm",
+   "s": "Ta med, men inte till skyddsrum",
+   "q": "husdjur hund katt djur utrymning skyddsrum bur evakuera transport",
+   "w": "Husdjur får inte följa med in i skyddsrum.",
+   "ol": [
+    "Utrymning: ta med djuret om det går utan risk. Använd bur, väska eller koppel.",
+    "Ta med foder, vatten, mediciner och chipnummer.",
+    "Flyglarm med djur: välj källare, garage, tunnel eller annat skydd i stället för skyddsrum.",
+    "Måste djuret bli kvar? Ställ fram extra foder och vatten."
+   ],
+   "ul": [
+    "Vänj djuret vid buren i förväg.",
+    "Ha minst en veckas foder, vatten och medicin hemma.",
+    "Svenska Blå Stjärnan har checklistor för olika djur."
+   ],
+   "i": [],
+   "src": "Myndigheten för civilt försvar",
+   "ok": 1,
+   "rel": [
+    "katt",
+    "utrymma",
+    "skyddsrum"
+   ]
+  }
+ ]
+}

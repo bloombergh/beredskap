@@ -1,0 +1,2267 @@
+{
+ "SC": [
+  {
+   "id": "brand",
+   "t": "Brand",
+   "d": "Rädda, varna, larma, släck",
+   "ic": "fire",
+   "p": "Ring 112. Gå ut om du är osäker.",
+   "f": [
+    [
+     "Nu",
+     [
+      [
+       "Rädda den som är i fara",
+       "Bara om du kan göra det utan att själv bli skadad.",
+       "brand",
+       "",
+       "0-0"
+      ],
+      [
+       "Varna alla i huset",
+       "",
+       "",
+       "",
+       "0-1"
+      ],
+      [
+       "Ring 112",
+       "Säg var det brinner, vad som brinner och om någon är kvar inne.",
+       "",
+       "",
+       "0-2"
+      ],
+      [
+       "Släck om branden är liten",
+       "Brandsläckare eller brandfilt. Stäng annars dörren och gå ut.",
+       "brand",
+       "",
+       "0-3"
+      ],
+      [
+       "Gå aldrig in i rök",
+       "Håll dig lågt om du måste ta dig ut genom rök.",
+       "",
+       "",
+       "0-4"
+      ]
+     ]
+    ],
+    [
+     "Efteråt",
+     [
+      [
+       "Vänta in räddningstjänsten och möt dem vid vägen",
+       "",
+       "",
+       "",
+       "1-0"
+      ],
+      [
+       "Gå inte in igen förrän räddningstjänsten säger att det är säkert",
+       "",
+       "",
+       "",
+       "1-1"
+      ],
+      [
+       "Kyl brännskador med svalt vatten",
+       "",
+       "brann",
+       "",
+       "1-2"
+      ],
+      [
+       "Kontakta försäkringsbolaget",
+       "",
+       "",
+       "",
+       "1-3"
+      ],
+      [
+       "Byt ut brandsläckare och brandfilt som har använts",
+       "",
+       "brandkoll",
+       "",
+       "1-4"
+      ]
+     ]
+    ]
+   ],
+   "ut": [
+    [
+     "",
+     "Brandsläckare och brandfilt"
+    ],
+    [
+     "",
+     "Brandvarnare"
+    ],
+    [
+     "kamin",
+     "Kaminen: släck med luften stängd vid soteld"
+    ]
+   ],
+   "mis": [
+    "Att släcka en fettbrand med vatten.",
+    "Att gå tillbaka in för att hämta saker.",
+    "Att öppna en dörr till ett rum där det brinner."
+   ],
+   "q": "brand brinner eld rök",
+   "g": "Akut"
+  },
+  {
+   "id": "skadad",
+   "t": "Någon är skadad eller sjuk",
+   "d": "Första hjälpen",
+   "ic": "aid",
+   "p": "Ring 112 med högtalaren på vid fara för liv.",
+   "f": [],
+   "ut": [],
+   "mis": [],
+   "list": [
+    "hlr",
+    "hlrb",
+    "sida",
+    "hals",
+    "blod",
+    "chock",
+    "infarkt",
+    "stroke",
+    "allergi",
+    "drunk",
+    "brann",
+    "sar",
+    "skalle",
+    "fraktur",
+    "gift",
+    "kem",
+    "rokgas",
+    "elskada",
+    "kold",
+    "ned",
+    "hettaslag",
+    "orm",
+    "fasting",
+    "feber",
+    "feberb",
+    "kramp",
+    "sepsis",
+    "insulin",
+    "co",
+    "vatskeb"
+   ],
+   "q": "skadad olycka första hjälpen ont sjuk",
+   "g": "Akut"
+  },
+  {
+   "id": "utrym",
+   "t": "Utrymning",
+   "d": "Packa och lämna huset",
+   "ic": "run",
+   "p": "Följ alltid besked från polis och räddningstjänst. Vid brand: gå ut direkt, hoppa över listan.",
+   "f": [
+    [
+     "Måste gå nu",
+     [
+      [
+       "Få med alla ut",
+       "Barn först. Ta med djur bara om det går utan risk.",
+       "",
+       "",
+       "0-0"
+      ],
+      [
+       "Ring 112 om någon är i fara",
+       "",
+       "",
+       "",
+       "0-1"
+      ],
+      [
+       "Ta telefoner, mediciner och bilnyckel",
+       "",
+       "",
+       "",
+       "0-2"
+      ],
+      [
+       "Stäng dörrar efter er",
+       "Det bromsar brand och rök.",
+       "",
+       "",
+       "0-3"
+      ]
+     ]
+    ],
+    [
+     "Har en timme",
+     [
+      [
+       "Packa kläder efter väder och sovsäckar",
+       "",
+       "",
+       "",
+       "1-0"
+      ],
+      [
+       "Packa vatten, mat och tändstickor",
+       "",
+       "",
+       "",
+       "1-1"
+      ],
+      [
+       "Packa mediciner, glasögon och första hjälpen",
+       "",
+       "",
+       "",
+       "1-2"
+      ],
+      [
+       "Packa legitimation, kontanter och bankkort",
+       "",
+       "papper",
+       "",
+       "1-3"
+      ],
+      [
+       "Packa radio, powerbank, laddare och ficklampa",
+       "",
+       "",
+       "",
+       "1-4"
+      ],
+      [
+       "Katten i transportbur",
+       "Foder, vatten, sand och chipnummer.",
+       "katt",
+       "katt",
+       "1-5"
+      ],
+      [
+       "Koppla loss adaptern från bilen",
+       "Kolla räckvidden och om laddarna på vägen har ström.",
+       "",
+       "bil",
+       "1-6"
+      ]
+     ]
+    ],
+    [
+     "Innan ni låser",
+     [
+      [
+       "Släck kamin och ljus",
+       "Lämna aldrig en glödande eld.",
+       "",
+       "",
+       "2-0"
+      ],
+      [
+       "Stäng gasoltuben",
+       "",
+       "",
+       "",
+       "2-1"
+      ],
+      [
+       "Stäng huvudkranen för vatten",
+       "Var den sitter står under Familj.",
+       "",
+       "",
+       "2-2"
+      ],
+      [
+       "Stäng fönster och dörrar",
+       "",
+       "",
+       "",
+       "2-3"
+      ],
+      [
+       "Berätta för en granne eller släkting vart ni åker",
+       "",
+       "",
+       "",
+       "2-4"
+      ]
+     ]
+    ]
+   ],
+   "ut": [
+    [
+     "bil",
+     "Bilen, kolla räckvidden"
+    ],
+    [
+     "katt",
+     "Transportbur till katten"
+    ]
+   ],
+   "mis": [
+    "Att gå tillbaka in i ett brinnande hus.",
+    "Att packa för mycket när det är bråttom."
+   ],
+   "q": "utrymning evakuera evakuering fly packa lämna huset",
+   "g": "Akut"
+  },
+  {
+   "id": "vma",
+   "t": "Farligt utsläpp eller VMA",
+   "d": "Giftig rök, gas eller larm",
+   "ic": "bell",
+   "p": "Gå in, stäng och lyssna. Ring 112 bara vid akut fara.",
+   "f": [
+    [
+     "Nu",
+     [
+      [
+       "Gå in",
+       "Ute i röken: gå rakt åt sidan från vindens riktning.",
+       "rokgas",
+       "",
+       "0-0"
+      ],
+      [
+       "Ta in husdjuren",
+       "",
+       "djurut",
+       "",
+       "0-1"
+      ],
+      [
+       "Stäng fönster, dörrar och ventilation",
+       "Stäng av köksfläkt och frånluft.",
+       "",
+       "",
+       "0-2"
+      ],
+      [
+       "Lyssna på Sveriges Radio P4",
+       "Meddelandet upprepas efter 5 till 10 minuter.",
+       "vma",
+       "",
+       "0-3"
+      ],
+      [
+       "Gå inte ut för att hämta andra",
+       "Barn i skola och förskola tas om hand där de är.",
+       "",
+       "",
+       "0-4"
+      ],
+      [
+       "Ring 112 om någon har svårt att andas",
+       "",
+       "rokgas",
+       "",
+       "0-5"
+      ]
+     ]
+    ],
+    [
+     "Efteråt",
+     [
+      [
+       "Vänta tills P4 säger att faran är över",
+       "",
+       "",
+       "",
+       "1-0"
+      ],
+      [
+       "Vädra hela huset",
+       "",
+       "",
+       "",
+       "1-1"
+      ],
+      [
+       "Kontakta vården om någon får besvär",
+       "Hosta, huvudvärk eller illamående kan komma flera timmar senare.",
+       "rokgas",
+       "",
+       "1-2"
+      ],
+      [
+       "Använd inte tank- eller regnvatten till dryck eller mat",
+       "Kokning tar inte bort kemikalier.",
+       "",
+       "",
+       "1-3"
+      ]
+     ]
+    ]
+   ],
+   "ut": [
+    [
+     "",
+     "Radio med batterier"
+    ],
+    [
+     "",
+     "Tejp och plast till springor"
+    ]
+   ],
+   "mis": [
+    "Att gå ut och titta.",
+    "Att ringa 112 för att fråga vad som har hänt. Ring 113 13."
+   ],
+   "q": "vma utsläpp gas giftig rök larm hesa fredrik kemikalier",
+   "g": "Akut"
+  },
+  {
+   "id": "strom",
+   "t": "Strömavbrott",
+   "d": "Reservkraft, värme och mat",
+   "ic": "bolt",
+   "p": "Kryssa av när det är gjort. Listan sparas i telefonen.",
+   "f": [
+    [
+     "Nu",
+     [
+      [
+       "Kolla om det bara är ert hus",
+       "Säkringar, jordfelsbrytare och om grannarna har ljus.",
+       "",
+       "",
+       "0-0"
+      ],
+      [
+       "Fyll dunkar och kastruller med dricksvatten",
+       "Trycket i kranen kan försvinna när strömmen är borta.",
+       "lagra",
+       "",
+       "0-1"
+      ],
+      [
+       "Stäng av spis, plattor och strykjärn",
+       "Då startar inget av sig självt när strömmen kommer tillbaka.",
+       "",
+       "",
+       "0-2"
+      ],
+      [
+       "Håll kyl och frys stängda",
+       "Skriv upp när strömmen gick.",
+       "kyl",
+       "",
+       "0-3"
+      ],
+      [
+       "Lyssna på Sveriges Radio P4",
+       "Batteriradio eller bilradion. Ring 113 13 för information, inte 112.",
+       "vma",
+       "",
+       "0-4"
+      ],
+      [
+       "Sätt telefonerna i lågströmsläge",
+       "",
+       "",
+       "",
+       "0-5"
+      ],
+      [
+       "Kolla hur mycket bilen är laddad",
+       "Ställ in lägsta batterinivå innan ni börjar ta ut ström.",
+       "bil",
+       "bil",
+       "0-6"
+      ]
+     ]
+    ],
+    [
+     "Första dygnet",
+     [
+      [
+       "Koppla kyl och frys till bilen",
+       "Direkt till adaptern, aldrig till ett vägguttag i huset.",
+       "bil",
+       "bil",
+       "1-0"
+      ],
+      [
+       "Ät maten från kylen först",
+       "Sedan frysen, sist torrvaror och konserver.",
+       "kyl",
+       "",
+       "1-1"
+      ],
+      [
+       "Elda i kaminen och samlas i det rummet",
+       "Värmepumpar och element står still utan ström.",
+       "varme",
+       "kamin",
+       "1-2"
+      ],
+      [
+       "Samlas i ett rum",
+       "Välj ett litet rum, gärna åt söder.",
+       "varme",
+       "!kamin",
+       "1-3"
+      ],
+      [
+       "Häng filtar för fönstren och stäng dörrar till kalla rum",
+       "",
+       "varme",
+       "",
+       "1-4"
+      ],
+      [
+       "Laga mat på en lös induktionshäll via bilen",
+       "Spara gasol och rödsprit.",
+       "laga",
+       "bil",
+       "1-5"
+      ],
+      [
+       "Laga mat på gasol- eller spritkök",
+       "Helst utomhus.",
+       "laga",
+       "!bil",
+       "1-6"
+      ],
+      [
+       "Bestäm hur ni ska spola",
+       "En hink vatten räcker om avloppet fungerar. Ta inte av dricksvattnet.",
+       "toa",
+       "",
+       "1-7"
+      ],
+      [
+       "Titta till grannarna",
+       "Särskilt den som är ensam eller har elburen vård.",
+       "granne",
+       "",
+       "1-8"
+      ],
+      [
+       "Släck alla levande ljus innan ni somnar",
+       "",
+       "",
+       "",
+       "1-9"
+      ]
+     ]
+    ],
+    [
+     "Dag 2–7",
+     [
+      [
+       "Räkna om hur länge bilen räcker",
+       "Ändra vilka apparater som är på under Räkna.",
+       "",
+       "bil",
+       "2-0"
+      ],
+      [
+       "Ta reda på kommunens vattenställen och trygghetspunkter",
+       "P4, anslagstavlor eller 113 13.",
+       "trygg",
+       "",
+       "2-1"
+      ],
+      [
+       "Kontrollera rum som närmar sig noll grader",
+       "Rör och värmesystem kan frysa sönder.",
+       "frys",
+       "",
+       "2-2"
+      ],
+      [
+       "Håll rutin för händer, disk och toalett",
+       "",
+       "hygien",
+       "",
+       "2-3"
+      ],
+      [
+       "Gå igenom mediciner och hur länge de räcker",
+       "",
+       "",
+       "",
+       "2-4"
+      ],
+      [
+       "Inventera ved, gasol och mat",
+       "Planera för lika många dagar till.",
+       "",
+       "",
+       "2-5"
+      ]
+     ]
+    ],
+    [
+     "Vecka 2 och framåt",
+     [
+      [
+       "Räkna om el, vatten och mat varje dag",
+       "Så ser ni i tid vad som tar slut först.",
+       "calc:bil",
+       "",
+       "3-0"
+      ],
+      [
+       "Spara bilens batteri",
+       "Kör frysen några timmar åt gången och ladda småbatterier samtidigt.",
+       "kyl",
+       "bil",
+       "3-1"
+      ],
+      [
+       "Ladda bilen där det finns ström",
+       "Om vägarna är farbara och laddare i området fungerar.",
+       "",
+       "bil",
+       "3-2"
+      ],
+      [
+       "Fyll på ved inomhus så att den hinner torka",
+       "",
+       "varme",
+       "kamin",
+       "3-3"
+      ],
+      [
+       "Håll fast vid rutinerna för mat, sömn och nyheter",
+       "",
+       "ork",
+       "",
+       "3-4"
+      ]
+     ]
+    ]
+   ],
+   "ut": [
+    [
+     "bil",
+     "Elbilen med eluttag, högst 3 600 W"
+    ],
+    [
+     "kamin",
+     "Kaminen"
+    ],
+    [
+     "",
+     "Batterier, powerbanks och solpanel"
+    ],
+    [
+     "",
+     "Radio för P4"
+    ],
+    [
+     "gasol",
+     "Gasolkök för matlagning"
+    ],
+    [
+     "induk",
+     "Lös induktionshäll via bilen"
+    ]
+   ],
+   "mis": [
+    "Att koppla bilen till ett vägguttag i huset. Det är livsfarligt.",
+    "Att grilla eller elda inomhus för att få värme.",
+    "Att öppna frysen ofta.",
+    "Att låta levande ljus brinna utan tillsyn."
+   ],
+   "calc": "bil",
+   "q": "strömavbrott elavbrott strömlöst strömmen borta mörkt el ström",
+   "g": "Avbrott hemma"
+  },
+  {
+   "id": "vatten",
+   "t": "Vattenavbrott",
+   "d": "Dricksvatten, rening och toalett",
+   "ic": "drop",
+   "p": "Kranen är torr, eller vattnet går inte att dricka.",
+   "f": [
+    [
+     "Nu",
+     [
+      [
+       "Ta reda på vad som gäller",
+       "Torrt, eller kokningsrekommendation? Kolla kommunen eller 113 13.",
+       "",
+       "",
+       "0-0"
+      ],
+      [
+       "Tappa upp det som finns kvar",
+       "Bara om vattnet är godkänt att dricka.",
+       "lagra",
+       "",
+       "0-1"
+      ],
+      [
+       "Stäng kranar som står öppna",
+       "Annars kan det svämma över när vattnet kommer tillbaka.",
+       "",
+       "",
+       "0-2"
+      ],
+      [
+       "Sätt undan dricksvattnet",
+       "Räkna med 3 till 5 liter per person och dygn.",
+       "lagra",
+       "",
+       "0-3"
+      ],
+      [
+       "Ställ fram handsprit och våtservetter",
+       "",
+       "hygien",
+       "",
+       "0-4"
+      ]
+     ]
+    ],
+    [
+     "Första dygnet",
+     [
+      [
+       "Hämta vatten vid kommunens tappställe",
+       "Ta med rena dunkar.",
+       "hamta",
+       "",
+       "1-0"
+      ],
+      [
+       "Koka vatten om kommunen rekommenderar det",
+       "Det räcker att det kokar upp.",
+       "kokrek",
+       "",
+       "1-1"
+      ],
+      [
+       "Spola med hink",
+       "Använd annat vatten än dricksvattnet, till exempel från pool eller regntunna.",
+       "toa",
+       "",
+       "1-2"
+      ],
+      [
+       "Ge katten dricksvatten",
+       "Inte poolvatten.",
+       "katt",
+       "katt",
+       "1-3"
+      ],
+      [
+       "Välj mat som kräver lite vatten",
+       "",
+       "laga",
+       "",
+       "1-4"
+      ]
+     ]
+    ],
+    [
+     "Dag 2–7",
+     [
+      [
+       "Sätt märken på dunkarna",
+       "Dricksvatten ska aldrig blandas ihop med spolvatten.",
+       "",
+       "",
+       "2-0"
+      ],
+      [
+       "Rengör dunkarna mellan fyllningarna",
+       "",
+       "lagra",
+       "",
+       "2-1"
+      ],
+      [
+       "Rena vatten från tanken när dunkarna är slut",
+       "Bara om ni inte får vatten från kommunen.",
+       "tank",
+       "tank",
+       "2-2"
+      ],
+      [
+       "Ha en rutin för disk och tvätt",
+       "Poolvatten går till kropp och kläder. Disk kräver rent vatten.",
+       "hygien",
+       "",
+       "2-3"
+      ],
+      [
+       "Spola kranarna när vattnet är tillbaka",
+       "Följ kommunens råd om hur länge.",
+       "",
+       "",
+       "2-4"
+      ]
+     ]
+    ],
+    [
+     "Vecka 2 och framåt",
+     [
+      [
+       "Rena vatten från tanken varje dag",
+       "Filtrera och koka. Märk dunkarna Renat.",
+       "tank",
+       "tank",
+       "3-0"
+      ],
+      [
+       "Spara dricksvattnet till dryck och mat",
+       "Använd annat vatten till spolning och tvätt.",
+       "pool",
+       "",
+       "3-1"
+      ],
+      [
+       "Byt filter eller rengör det enligt tillverkaren",
+       "",
+       "rena",
+       "filter",
+       "3-2"
+      ]
+     ]
+    ]
+   ],
+   "ut": [
+    [
+     "",
+     "Dricksvatten i dunkar"
+    ],
+    [
+     "tank",
+     "Regnvattentanken, renas före dryck"
+    ],
+    [
+     "pool",
+     "Poolen, för spolning och tvätt"
+    ],
+    [
+     "filter",
+     "Vattenfilter"
+    ],
+    [
+     "tabl",
+     "Reningstabletter"
+    ]
+   ],
+   "mis": [
+    "Att dricka orenat regn- eller poolvatten.",
+    "Att blanda renat och orenat vatten i samma kärl.",
+    "Att spola när avloppet inte fungerar."
+   ],
+   "calc": "vatten",
+   "q": "vattenavbrott inget vatten kranen torr kokningsrekommendation",
+   "g": "Avbrott hemma"
+  },
+  {
+   "id": "kyla",
+   "t": "Sträng kyla",
+   "d": "Värme, sömn och frostskydd",
+   "ic": "snow",
+   "p": "Strömmen och värmen är borta när det är kallt ute.",
+   "f": [
+    [
+     "Nu",
+     [
+      [
+       "Tänd kaminen och samlas i det rummet",
+       "Stäng dörrarna till resten av huset.",
+       "varme",
+       "kamin",
+       "0-0"
+      ],
+      [
+       "Välj ett rum att samlas i",
+       "Ett litet rum, gärna åt söder. Stäng dörrarna.",
+       "varme",
+       "!kamin",
+       "0-1"
+      ],
+      [
+       "Häng filtar för fönstren",
+       "",
+       "varme",
+       "",
+       "0-2"
+      ],
+      [
+       "Klä er i flera lager",
+       "Mössa och tjocka sockor även inomhus.",
+       "sova",
+       "",
+       "0-3"
+      ],
+      [
+       "Ta in vattendunkar och vattenfilter i värmen",
+       "Ett filter som har frusit går inte att lita på.",
+       "rena",
+       "",
+       "0-4"
+      ],
+      [
+       "Ta in katten",
+       "",
+       "",
+       "katt",
+       "0-5"
+      ],
+      [
+       "Kontrollera brandvarnare och kolmonoxidvarnare",
+       "Batteridrivna fungerar utan ström.",
+       "co",
+       "",
+       "0-6"
+      ]
+     ]
+    ],
+    [
+     "Första dygnet",
+     [
+      [
+       "Håll koll på temperaturen där det går vattenrör",
+       "Närmar det sig noll grader: följ råden om rören.",
+       "frys",
+       "",
+       "1-0"
+      ],
+      [
+       "Ät varm mat och drick varmt",
+       "Kroppen behöver bränsle för att hålla värmen.",
+       "snal",
+       "",
+       "1-1"
+      ],
+      [
+       "Förbered sängarna",
+       "Underlag mot golvet, sovsäckar och varmvattenflaska.",
+       "sova",
+       "",
+       "1-2"
+      ],
+      [
+       "Koka vatten på kaminen",
+       "Om kaminen tål det.",
+       "rena",
+       "kamin",
+       "1-3"
+      ],
+      [
+       "Värm den som fryser i bilen",
+       "Elbilen värmer kupén utan avgaser.",
+       "bil",
+       "bil",
+       "1-4"
+      ],
+      [
+       "Titta till grannarna",
+       "Särskilt den som är äldre eller bor ensam.",
+       "granne",
+       "",
+       "1-5"
+      ]
+     ]
+    ],
+    [
+     "Dag 2–7",
+     [
+      [
+       "Räkna veden",
+       "Hur många dagar räcker den med nuvarande eldning?",
+       "varme",
+       "kamin",
+       "2-0"
+      ],
+      [
+       "Töm vattenledningarna om huset blir för kallt",
+       "",
+       "frys",
+       "",
+       "2-1"
+      ],
+      [
+       "Gå inte ut på poolens is",
+       "",
+       "pool",
+       "pool",
+       "2-2"
+      ],
+      [
+       "Lyssna på P4 om var det finns värme",
+       "Kommunen öppnar trygghetspunkter vid behov.",
+       "trygg",
+       "",
+       "2-3"
+      ],
+      [
+       "Flytta tillfälligt om huset inte går att hålla varmt",
+       "Till släkt eller vänner med värme.",
+       "",
+       "",
+       "2-4"
+      ]
+     ]
+    ],
+    [
+     "Vecka 2 och framåt",
+     [
+      [
+       "Elda jämnt i stället för hårt",
+       "För hård eldning kan orsaka brand i kamin och skorsten.",
+       "varme",
+       "kamin",
+       "3-0"
+      ],
+      [
+       "Torka kläder och sovsäckar varje dag",
+       "Fukt gör att man fryser mer.",
+       "sova",
+       "",
+       "3-1"
+      ],
+      [
+       "Kontrollera rören igen vid nya köldknäppar",
+       "",
+       "frys",
+       "",
+       "3-2"
+      ]
+     ]
+    ]
+   ],
+   "ut": [
+    [
+     "kamin",
+     "Kaminen och veden"
+    ],
+    [
+     "",
+     "Sovsäckar, liggunderlag och filtar"
+    ],
+    [
+     "bil",
+     "Elbilen som varm plats"
+    ],
+    [
+     "",
+     "Batteridriven brandvarnare och kolmonoxidvarnare"
+    ]
+   ],
+   "mis": [
+    "Att ta in grillen för att värma.",
+    "Att täppa till ventilationen när det eldas.",
+    "Att låta vattenfilter och dunkar frysa."
+   ],
+   "calc": "ved",
+   "q": "kyla köldknäpp vinter fryser kallt hus",
+   "g": "Avbrott hemma"
+  },
+  {
+   "id": "internet",
+   "t": "Internet och telefoni",
+   "d": "Information när nätet är nere",
+   "ic": "wifi",
+   "p": "",
+   "f": [
+    [
+     "Nu",
+     [
+      [
+       "Lyssna på P4",
+       "Radion fungerar utan internet och mobilnät.",
+       "vma",
+       "",
+       "0-0"
+      ],
+      [
+       "Skicka sms i stället för att ringa",
+       "Sms går ofta fram när samtal inte gör det.",
+       "mobil",
+       "",
+       "0-1"
+      ],
+      [
+       "Kolla om felet bara är hemma",
+       "Starta om router och fiberbox, och fråga grannarna.",
+       "",
+       "",
+       "0-2"
+      ],
+      [
+       "Spara batteri i telefonerna",
+       "Lågströmsläge och flygplansläge när ni inte använder dem.",
+       "ljus",
+       "",
+       "0-3"
+      ]
+     ]
+    ],
+    [
+     "Första dygnet",
+     [
+      [
+       "Skriv viktiga nummer på papper",
+       "",
+       "nummer",
+       "",
+       "1-0"
+      ],
+      [
+       "Bestäm tider då ni slår på telefonerna",
+       "Till exempel varje hel timme, för att ta emot meddelanden.",
+       "",
+       "",
+       "1-1"
+      ],
+      [
+       "Vet hur ni larmar utan telefon",
+       "Närmaste brandstation, eller en granne vars telefon fungerar.",
+       "tele",
+       "",
+       "1-2"
+      ],
+      [
+       "Ta fram kontanter",
+       "Kortbetalningar kan också sluta fungera.",
+       "sc:betal",
+       "",
+       "1-3"
+      ],
+      [
+       "Lita inte på rykten",
+       "",
+       "kall",
+       "",
+       "1-4"
+      ]
+     ]
+    ],
+    [
+     "Dag 2–7",
+     [
+      [
+       "Lyssna på P4 några gånger om dagen",
+       "Inte hela tiden. Det sparar batteri och ork.",
+       "ork",
+       "",
+       "2-0"
+      ],
+      [
+       "Håll koll på kommunens information",
+       "Anslagstavlor och trygghetspunkter.",
+       "vma",
+       "",
+       "2-1"
+      ],
+      [
+       "Prova en annan operatör om ni har två",
+       "Olika operatörer kan använda olika nät.",
+       "",
+       "",
+       "2-2"
+      ]
+     ]
+    ],
+    [
+     "Vecka 2 och framåt",
+     [
+      [
+       "Dela information med grannarna",
+       "Alla har inte radio.",
+       "",
+       "",
+       "3-0"
+      ]
+     ]
+    ]
+   ],
+   "ut": [
+    [
+     "",
+     "Radio med batteri eller vev"
+    ],
+    [
+     "",
+     "Powerbanks och solpanel för telefonerna"
+    ],
+    [
+     "bil",
+     "Bilradion"
+    ]
+   ],
+   "mis": [
+    "Att ringa 112 för information. Ring 113 13.",
+    "Att låta telefonen söka nät hela dagen. Det tömmer batteriet."
+   ],
+   "calc": "bat",
+   "q": "internet telefoni nätet nere cyberangrepp wifi",
+   "g": "Avbrott hemma"
+  },
+  {
+   "id": "betal",
+   "t": "Betalningar",
+   "d": "Kontanter och kortstörningar",
+   "ic": "card",
+   "p": "",
+   "f": [
+    [
+     "Nu",
+     [
+      [
+       "Betala med kontanter",
+       "Ha kontanter i olika valörer hemma.",
+       "kontant",
+       "",
+       "0-0"
+      ],
+      [
+       "Prova ett annat kort",
+       "Ett kort från en annan bank eller ett annat kortnätverk kan fungera.",
+       "",
+       "",
+       "0-1"
+      ],
+      [
+       "Handla det viktigaste först",
+       "Vatten, mat, mediciner och bränsle.",
+       "",
+       "",
+       "0-2"
+      ]
+     ]
+    ],
+    [
+     "Första dygnet",
+     [
+      [
+       "Räkna kontanterna och planera inköpen",
+       "",
+       "kontant",
+       "",
+       "1-0"
+      ],
+      [
+       "Fråga butiker om de tar kontanter",
+       "",
+       "",
+       "",
+       "1-1"
+      ],
+      [
+       "Bär inte stora summor öppet",
+       "",
+       "",
+       "",
+       "1-2"
+      ],
+      [
+       "Se upp med bluffmeddelanden",
+       "",
+       "natfiske",
+       "",
+       "1-3"
+      ]
+     ]
+    ],
+    [
+     "Dag 2–7",
+     [
+      [
+       "Ät från förrådet och spara kontanterna",
+       "",
+       "forrad",
+       "",
+       "2-0"
+      ],
+      [
+       "Följ informationen från banken och P4",
+       "",
+       "",
+       "",
+       "2-1"
+      ]
+     ]
+    ],
+    [
+     "Vecka 2 och framåt",
+     [
+      [
+       "Prioritera mediciner och det som inte finns i förrådet",
+       "",
+       "med",
+       "",
+       "3-0"
+      ]
+     ]
+    ]
+   ],
+   "ut": [
+    [
+     "",
+     "Kontanter i olika valörer"
+    ],
+    [
+     "",
+     "Kort från olika banker"
+    ],
+    [
+     "",
+     "Matförrådet"
+    ]
+   ],
+   "mis": [
+    "Att ha alla pengar på ett enda kort.",
+    "Att använda kontanterna till sådant som finns i förrådet."
+   ],
+   "calc": "mat",
+   "q": "betalningar kort kontanter swish bank pengar",
+   "g": "Avbrott hemma"
+  },
+  {
+   "id": "lev",
+   "t": "Leveransstörningar",
+   "d": "Mat och förbrukningsvaror",
+   "ic": "cart",
+   "p": "",
+   "f": [
+    [
+     "Nu",
+     [
+      [
+       "Handla inte i panik",
+       "Köp det ni behöver till nästa vecka.",
+       "",
+       "",
+       "0-0"
+      ],
+      [
+       "Räkna hur länge maten räcker",
+       "",
+       "calc:mat",
+       "",
+       "0-1"
+      ]
+     ]
+    ],
+    [
+     "Första dygnet",
+     [
+      [
+       "Ät färskvaror först, sedan frysen och sist förrådet",
+       "",
+       "kyl",
+       "",
+       "1-0"
+      ],
+      [
+       "Gå igenom mediciner, kattmat och hygienartiklar",
+       "",
+       "calc:forbr",
+       "",
+       "1-1"
+      ]
+     ]
+    ],
+    [
+     "Dag 2–7",
+     [
+      [
+       "Laga mat bränslesnålt",
+       "",
+       "snal",
+       "",
+       "2-0"
+      ],
+      [
+       "Byt och dela med grannarna",
+       "",
+       "granne",
+       "",
+       "2-1"
+      ]
+     ]
+    ],
+    [
+     "Vecka 2 och framåt",
+     [
+      [
+       "Fyll på det som tog slut först när butikerna har varor igen",
+       "",
+       "",
+       "",
+       "3-0"
+      ]
+     ]
+    ]
+   ],
+   "ut": [
+    [
+     "",
+     "Matförrådet"
+    ],
+    [
+     "",
+     "Förbrukningsvaror"
+    ]
+   ],
+   "mis": [
+    "Att hamstra färskvaror som hinner bli dåliga."
+   ],
+   "calc": "mat",
+   "q": "leveransstörningar tomma hyllor butik brist hamstra",
+   "g": "Avbrott hemma"
+  },
+  {
+   "id": "storm",
+   "t": "Storm och oväder",
+   "d": "Före, under och efter",
+   "ic": "wind",
+   "p": "",
+   "f": [
+    [
+     "Nu",
+     [
+      [
+       "Gå in och håll er inne",
+       "Stanna borta från fönster.",
+       "",
+       "",
+       "0-0"
+      ],
+      [
+       "Ta in eller surra fast lösa föremål",
+       "Studsmatta, möbler och grill. Bara innan stormen kommer.",
+       "",
+       "",
+       "0-1"
+      ],
+      [
+       "Ladda telefoner, powerbanks och lampor",
+       "Strömmen går ofta vid storm.",
+       "ljus",
+       "",
+       "0-2"
+      ],
+      [
+       "Följ SMHI:s varningar på P4",
+       "",
+       "vma",
+       "",
+       "0-3"
+      ],
+      [
+       "Läs vad som gäller före, under och efter",
+       "",
+       "blast",
+       "",
+       "0-4"
+      ]
+     ]
+    ],
+    [
+     "Första dygnet",
+     [
+      [
+       "Håll er borta från nedfallna ledningar",
+       "Anta att de är strömförande. Ring 112 vid fara.",
+       "",
+       "",
+       "1-0"
+      ],
+      [
+       "Gå inte ut i skogen",
+       "Träd och grenar kan falla även efter stormen.",
+       "",
+       "",
+       "1-1"
+      ],
+      [
+       "Fota skador på huset när det är säkert",
+       "Till försäkringsbolaget.",
+       "",
+       "",
+       "1-2"
+      ],
+      [
+       "Förbered för strömavbrott",
+       "",
+       "sc:strom",
+       "",
+       "1-3"
+      ]
+     ]
+    ],
+    [
+     "Dag 2–7",
+     [
+      [
+       "Röj bara det ni klarar säkert",
+       "Motorsåg kräver vana och skyddsutrustning. Rör inte träd som ligger mot ledningar.",
+       "",
+       "",
+       "2-0"
+      ],
+      [
+       "Kontakta försäkringsbolaget",
+       "",
+       "",
+       "",
+       "2-1"
+      ]
+     ]
+    ]
+   ],
+   "ut": [
+    [
+     "",
+     "Laddade batterier och lampor"
+    ],
+    [
+     "",
+     "Radio"
+    ],
+    [
+     "",
+     "Verktyg för röjning, med skyddsutrustning"
+    ]
+   ],
+   "mis": [
+    "Att gå nära nedfallna ledningar.",
+    "Att röja träd som ligger i spänn eller mot ledningar."
+   ],
+   "calc": "bat",
+   "q": "storm oväder blåst orkan träd",
+   "g": "Väder och natur"
+  },
+  {
+   "id": "oversv",
+   "t": "Översvämning",
+   "d": "Skyfall, högt vatten och källare",
+   "ic": "drop",
+   "p": "Gå aldrig i vatten som kan vara strömförande.",
+   "f": [
+    [
+     "Nu",
+     [
+      [
+       "Stäng av strömmen med huvudströmbrytaren",
+       "Bara om du når den utan att gå i vatten.",
+       "oversv",
+       "",
+       "0-0"
+      ],
+      [
+       "Täta källarfönster och ventiler",
+       "",
+       "",
+       "",
+       "0-1"
+      ],
+      [
+       "Täpp till golvbrunnar och toaletter",
+       "Sandpåse eller fyllt örngott.",
+       "",
+       "",
+       "0-2"
+      ],
+      [
+       "Sluta spola om vattnet stiger i avloppet",
+       "",
+       "toa",
+       "",
+       "0-3"
+      ],
+      [
+       "Gå till ett högre ställe om vattnet stiger",
+       "Ring 112 om ni inte kan ta er ut.",
+       "",
+       "",
+       "0-4"
+      ],
+      [
+       "Förbered att lämna huset",
+       "",
+       "sc:utrym",
+       "",
+       "0-5"
+      ]
+     ]
+    ],
+    [
+     "Om det varnas",
+     [
+      [
+       "Följ SMHI:s varningar och P4",
+       "",
+       "vma",
+       "",
+       "1-0"
+      ],
+      [
+       "Rensa brunnar, stuprör och diken",
+       "",
+       "",
+       "",
+       "1-1"
+      ],
+      [
+       "Flytta upp värdesaker från källaren",
+       "Minst 50 centimeter från golvet.",
+       "",
+       "",
+       "1-2"
+      ],
+      [
+       "Flytta bilen till hög mark",
+       "",
+       "",
+       "",
+       "1-3"
+      ],
+      [
+       "Fyll dunkar med dricksvatten",
+       "Kranvattnet kan bli förorenat.",
+       "lagra",
+       "",
+       "1-4"
+      ]
+     ]
+    ],
+    [
+     "Efteråt",
+     [
+      [
+       "Låt en elektriker kontrollera innan strömmen slås på",
+       "",
+       "",
+       "",
+       "2-0"
+      ],
+      [
+       "Drick inte kranvattnet förrän kommunen säger att det går",
+       "",
+       "kokrek",
+       "",
+       "2-1"
+      ],
+      [
+       "Fota skadorna och ring försäkringsbolaget",
+       "",
+       "",
+       "",
+       "2-2"
+      ],
+      [
+       "Tvätta händerna noga efter allt arbete",
+       "",
+       "hygien",
+       "",
+       "2-3"
+      ],
+      [
+       "Vädra och torka så snart det går",
+       "",
+       "",
+       "",
+       "2-4"
+      ]
+     ]
+    ]
+   ],
+   "ut": [
+    [
+     "",
+     "Dränkbar pump eller länspump"
+    ],
+    [
+     "",
+     "Sandsäckar eller kraftig plast"
+    ],
+    [
+     "bil",
+     "Bilen, parkerad högt"
+    ]
+   ],
+   "mis": [
+    "Att gå ner i en vattenfylld källare med strömmen på.",
+    "Att köra genom vatten på vägen.",
+    "Att pumpa källaren för fort när marken är vattenfylld."
+   ],
+   "q": "översvämning skyfall vatten i källaren dammhaveri regn",
+   "g": "Väder och natur"
+  },
+  {
+   "id": "hetta",
+   "t": "Värmebölja",
+   "d": "Svalka, vätska och brandrisk",
+   "ic": "sun",
+   "p": "",
+   "f": [
+    [
+     "Nu",
+     [
+      [
+       "Dra för gardiner och persienner på solsidan",
+       "",
+       "varmeb",
+       "",
+       "0-0"
+      ],
+      [
+       "Drick vatten innan ni blir törstiga",
+       "",
+       "vfakta",
+       "",
+       "0-1"
+      ],
+      [
+       "Samlas i det svalaste rummet",
+       "",
+       "",
+       "",
+       "0-2"
+      ],
+      [
+       "Titta till äldre och andra som tål värme sämre",
+       "",
+       "hettaslag",
+       "",
+       "0-3"
+      ],
+      [
+       "Lämna aldrig barn eller djur i en bil",
+       "",
+       "",
+       "",
+       "0-4"
+      ]
+     ]
+    ],
+    [
+     "Varje dag",
+     [
+      [
+       "Vädra på natten och stäng på dagen",
+       "",
+       "",
+       "",
+       "1-0"
+      ],
+      [
+       "Kontrollera hur mediciner förvaras",
+       "Vissa tål högst 25 grader.",
+       "med",
+       "",
+       "1-1"
+      ],
+      [
+       "Kontrollera brandrisk och eldningsförbud",
+       "",
+       "skogsb",
+       "",
+       "1-2"
+      ],
+      [
+       "Spara vatten om kommunen ber om det",
+       "",
+       "torka",
+       "",
+       "1-3"
+      ],
+      [
+       "Ställ mat kallt direkt efter måltiden",
+       "Bakterier växer snabbare i värme.",
+       "",
+       "",
+       "1-4"
+      ],
+      [
+       "Ge katten extra vatten och skugga",
+       "",
+       "katt",
+       "katt",
+       "1-5"
+      ]
+     ]
+    ]
+   ],
+   "ut": [
+    [
+     "",
+     "Fläkt"
+    ],
+    [
+     "",
+     "Inomhustermometer"
+    ],
+    [
+     "pool",
+     "Poolen till svalka, om vattnet är skött"
+    ]
+   ],
+   "mis": [
+    "Att vänta med att dricka tills man är törstig.",
+    "Att träna mitt på dagen."
+   ],
+   "q": "värmebölja hetta varmt värme sommar",
+   "calc": "vatten",
+   "g": "Väder och natur"
+  },
+  {
+   "id": "skog",
+   "t": "Skogsbrand i närheten",
+   "d": "Skydda huset och var redo att åka",
+   "ic": "fire",
+   "p": "Ring 112 om du ser en brand.",
+   "f": [
+    [
+     "Nu",
+     [
+      [
+       "Ring 112 om branden inte är larmad",
+       "",
+       "skogsb",
+       "",
+       "0-0"
+      ],
+      [
+       "Lyssna på P4",
+       "",
+       "vma",
+       "",
+       "0-1"
+      ],
+      [
+       "Stäng fönster, dörrar, ventiler och takluckor",
+       "",
+       "",
+       "",
+       "0-2"
+      ],
+      [
+       "Ta undan sådant som brinner lätt runt huset",
+       "Möbler, sopkärl, dynor och ved.",
+       "",
+       "",
+       "0-3"
+      ],
+      [
+       "Stäng gasoltuben och flytta den bort från huset",
+       "",
+       "gasol",
+       "gasol",
+       "0-4"
+      ],
+      [
+       "Blöt marken runt huset",
+       "Sluta om vattnet behövs till dryck eller släckning.",
+       "",
+       "",
+       "0-5"
+      ]
+     ]
+    ],
+    [
+     "Var redo att åka",
+     [
+      [
+       "Packa och ställ väskorna vid dörren",
+       "",
+       "sc:utrym",
+       "",
+       "1-0"
+      ],
+      [
+       "Ställ bilen med fronten mot vägen",
+       "Parkera så att andra kan komma förbi.",
+       "",
+       "",
+       "1-1"
+      ],
+      [
+       "Lägg fram buren till katten",
+       "",
+       "katt",
+       "katt",
+       "1-2"
+      ],
+      [
+       "Lämna direkt när räddningstjänsten säger till",
+       "Vänta inte tills ni ser elden.",
+       "",
+       "",
+       "1-3"
+      ]
+     ]
+    ],
+    [
+     "Efteråt",
+     [
+      [
+       "Gå inte i den brända skogen",
+       "Träd kan falla och marken kan glöda i flera månader.",
+       "skogsb",
+       "",
+       "2-0"
+      ],
+      [
+       "Kontrollera brunn och tank innan ni använder vattnet",
+       "",
+       "",
+       "",
+       "2-1"
+      ]
+     ]
+    ]
+   ],
+   "ut": [
+    [
+     "",
+     "Vattenslang och hinkar"
+    ],
+    [
+     "pool",
+     "Poolen som släckvatten"
+    ],
+    [
+     "bil",
+     "Bilen, laddad"
+    ]
+   ],
+   "mis": [
+    "Att stanna för att försöka rädda huset.",
+    "Att köra genom tät rök."
+   ],
+   "q": "skogsbrand gräsbrand brand i skogen rök eldningsförbud",
+   "g": "Väder och natur"
+  },
+  {
+   "id": "krig",
+   "t": "Krig och flyglarm",
+   "d": "Skydd, information och vardag",
+   "ic": "shield",
+   "p": "Flyglarm är korta signaler i en minut. Ta skydd direkt.",
+   "f": [
+    [
+     "Flyglarm",
+     [
+      [
+       "Gå genast till skyddsrum, källare eller annat skydd",
+       "Packa inte först.",
+       "skyddsrum",
+       "",
+       "0-0"
+      ],
+      [
+       "Hinner ni inte: rum utan fönster",
+       "Håll er borta från glas och ytterväggar.",
+       "",
+       "",
+       "0-1"
+      ],
+      [
+       "Stanna tills ni hör Faran över",
+       "En lång signal i 30 sekunder.",
+       "signal",
+       "",
+       "0-2"
+      ],
+      [
+       "Rör inga okända föremål efteråt",
+       "Ring 112.",
+       "foremal",
+       "",
+       "0-3"
+      ]
+     ]
+    ],
+    [
+     "Första dygnet",
+     [
+      [
+       "Lyssna på Sveriges Radio P4",
+       "",
+       "hojd",
+       "",
+       "1-0"
+      ],
+      [
+       "Krigsplacerad? Ta dig dit eller följ arbetsgivarens besked",
+       "",
+       "",
+       "",
+       "1-1"
+      ],
+      [
+       "Fyll dunkar och kärl med dricksvatten",
+       "",
+       "lagra",
+       "",
+       "1-2"
+      ],
+      [
+       "Ladda telefoner, powerbanks och bil",
+       "",
+       "ljus",
+       "",
+       "1-3"
+      ],
+      [
+       "Packa en väska till skyddsrummet",
+       "",
+       "skyddsrum",
+       "",
+       "1-4"
+      ],
+      [
+       "Ta reda på två närliggande skydd",
+       "Skyddsrum, källare eller garage.",
+       "skyddsrum",
+       "",
+       "1-5"
+      ],
+      [
+       "Prata med barnen om vad som händer",
+       "",
+       "barnoro",
+       "",
+       "1-6"
+      ]
+     ]
+    ],
+    [
+     "Dag 2–7",
+     [
+      [
+       "Räkna på vatten, mat och värme",
+       "",
+       "calc:vatten",
+       "",
+       "2-0"
+      ],
+      [
+       "Kontrollera brandskyddet",
+       "Räddningstjänsten kan dröja längre än vanligt.",
+       "brandkoll",
+       "",
+       "2-1"
+      ],
+      [
+       "Sprid inga rykten",
+       "",
+       "kall",
+       "",
+       "2-2"
+      ],
+      [
+       "Hjälp grannar som behöver det",
+       "",
+       "granne",
+       "",
+       "2-3"
+      ],
+      [
+       "Planera för katten, som inte får vara i skyddsrum",
+       "",
+       "djurut",
+       "katt",
+       "2-4"
+      ]
+     ]
+    ],
+    [
+     "Vecka 2 och framåt",
+     [
+      [
+       "Håll fast vid rutiner för mat, sömn och nyheter",
+       "",
+       "ork",
+       "",
+       "3-0"
+      ],
+      [
+       "Fyll på förrådet när butikerna har varor",
+       "",
+       "forrad",
+       "",
+       "3-1"
+      ],
+      [
+       "Följ besked om utrymning eller utrymningsförbud",
+       "Länsstyrelsen beslutar.",
+       "utrymma",
+       "",
+       "3-2"
+      ]
+     ]
+    ]
+   ],
+   "ut": [
+    [
+     "",
+     "Radio med batterier"
+    ],
+    [
+     "",
+     "Packad väska till skyddsrummet"
+    ],
+    [
+     "",
+     "Första hjälpen-låda"
+    ]
+   ],
+   "mis": [
+    "Att stå i fönstret och titta.",
+    "Att packa när flyglarmet går.",
+    "Att sprida bilder på militär eller skydd."
+   ],
+   "q": "krig flyglarm beredskapslarm höjd beredskap skyddsrum attack",
+   "calc": "mat",
+   "g": "Krig och hot"
+  },
+  {
+   "id": "karn",
+   "t": "Kärnkraftsolycka",
+   "d": "Inne, stängt och P4",
+   "ic": "radio",
+   "p": "Ta jodtabletter bara när länsstyrelsen säger till.",
+   "f": [
+    [
+     "Nu",
+     [
+      [
+       "Gå in och stanna inne",
+       "",
+       "karn",
+       "",
+       "0-0"
+      ],
+      [
+       "Stäng dörrar, fönster och ventilation",
+       "",
+       "",
+       "",
+       "0-1"
+      ],
+      [
+       "Lyssna på Sveriges Radio P4",
+       "Länsstyrelsen säger vad som gäller där ni är.",
+       "vma",
+       "",
+       "0-2"
+      ],
+      [
+       "Ta in husdjuren",
+       "",
+       "djurut",
+       "",
+       "0-3"
+      ],
+      [
+       "Ta fram jodtabletterna om ni har dem, men vänta på besked",
+       "",
+       "jod",
+       "",
+       "0-4"
+      ],
+      [
+       "Fyll dunkar och kärl med vatten",
+       "",
+       "lagra",
+       "",
+       "0-5"
+      ]
+     ]
+    ],
+    [
+     "Första dygnet",
+     [
+      [
+       "Var i rummet med tjockast väggar",
+       "",
+       "",
+       "",
+       "1-0"
+      ],
+      [
+       "Måste någon ut? Täck huden, näsan och munnen",
+       "Lämna kläderna utanför och tvätta er.",
+       "karn",
+       "",
+       "1-1"
+      ],
+      [
+       "Täck över foder och vatten som står ute",
+       "",
+       "",
+       "",
+       "1-2"
+      ],
+      [
+       "Var redo att lämna hemmet",
+       "",
+       "sc:utrym",
+       "",
+       "1-3"
+      ],
+      [
+       "Vädra först när P4 säger att det går",
+       "",
+       "",
+       "",
+       "1-4"
+      ]
+     ]
+    ],
+    [
+     "Dag 2–7",
+     [
+      [
+       "Ät bara mat som har förvarats inne eller i förpackning",
+       "Följ Livsmedelsverkets besked.",
+       "",
+       "",
+       "2-0"
+      ],
+      [
+       "Använd inte tank-, regn- eller brunnsvatten utan besked",
+       "",
+       "",
+       "",
+       "2-1"
+      ],
+      [
+       "Följ myndigheternas råd om utevistelse",
+       "",
+       "",
+       "",
+       "2-2"
+      ]
+     ]
+    ]
+   ],
+   "ut": [
+    [
+     "",
+     "Radio med batterier"
+    ],
+    [
+     "",
+     "Tejp till springor"
+    ],
+    [
+     "",
+     "Regnkläder som går att spola av"
+    ]
+   ],
+   "mis": [
+    "Att ta jodtabletter för säkerhets skull.",
+    "Att sätta sig i bilen på egen hand i stället för att stanna inne."
+   ],
+   "q": "kärnkraftsolycka strålning radioaktivt utsläpp kärnkraftverk jod",
+   "g": "Krig och hot"
+  }
+ ]
+}
