@@ -1513,7 +1513,7 @@
    "k": "Krig och hot",
    "t": "Skyddsrum och skydd",
    "s": "Närmaste skydd gäller alla",
-   "q": "skyddsrum källare flyglarm skydd tunnelbana skylt packa krig",
+   "q": "skyddsrum skyddsrummet karta närmaste källare flyglarm skydd tunnelbana skylt packa krig",
    "w": "Vid flyglarm: gå genast till närmaste skydd. Packa inte först.",
    "ol": [
     "Gå till närmaste skyddsrum. Ni tillhör inget särskilt.",
@@ -1523,7 +1523,7 @@
    ],
    "ul": [
     "Skylten är en orange fyrkant med blå triangel och texten Skyddsrum.",
-    "Ta reda på närmaste skyddsrum hemma och på jobbet medan ni har internet. MCF har en karta. Skriv in adressen under Familj.",
+    "Ta reda på närmaste skyddsrum hemma och på jobbet i förväg. <a href=\"#skydd\">Hitta närmaste skyddsrum</a> fungerar i södra Sverige utan internet. För resten av landet har MCF en karta på nätet.",
     "Skyddsrum ska kunna vara klara inom två dygn vid höjd beredskap.",
     "Där finns vatten, värme, ventilation och toalett, men inte mat eller hygienartiklar.",
     "Ha packat: vatten, mat som inte ska lagas, mediciner, varma kläder, id, kontanter, ficklampa, radio, powerbank, toalettpapper, hörselskydd och något att sitta på.",

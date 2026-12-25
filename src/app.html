@@ -73,7 +73,10 @@ input[type=range]{padding:0;border:0;background:none;accent-color:var(--sig)}
 .card{border-top:2px solid var(--ink);padding:10px 0 6px;margin-top:14px}
 nav{position:fixed;inset:auto 0 0;background:light-dark(#121314,#000);color:#eeeeec;border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom);z-index:5}nav .w{display:grid;grid-template-columns:repeat(5,1fr);padding:0}nav a{position:relative;display:flex;flex-direction:column;align-items:center;gap:3px;padding:9px 2px 8px;min-height:60px;text-decoration:none;font-size:12.5px;font-weight:600;opacity:.62}nav a[aria-current]{opacity:1;box-shadow:inset 0 3px var(--sig)}
 .dot{position:absolute;top:4px;left:calc(50% + 6px);min-width:18px;padding:0 5px;border-radius:9px;background:var(--sig);color:#111;font-size:12px;font-weight:800;line-height:18px;text-align:center}
-#toast{position:fixed;left:16px;right:16px;bottom:calc(76px + env(safe-area-inset-bottom));max-width:480px;margin:auto;background:var(--sig);color:#111;font-weight:600;padding:10px 14px;border-radius:4px;display:flex;justify-content:space-between;align-items:center;gap:12px;z-index:6}#toast[hidden]{display:none}#toast button{background:none;border:0;text-decoration:underline;font-weight:800;min-height:40px}
+#toast{position:fixed;left:16px;right:16px;bottom:calc(76px + env(safe-area-inset-bottom));max-width:480px;margin:auto;background:var(--sig);color:#111;font-weight:600;padding:10px 14px;border-radius:4px;display:flex;justify-content:space-between;align-items:center;gap:12px;z-index:6}#toast[hidden]{display:none}#toast button{flex:none;background:none;border:0;text-decoration:underline;font-weight:800;min-height:40px}
+.sk1{display:grid;grid-template-columns:1fr 64px;gap:12px;align-items:center}.sk1 svg{width:64px;height:64px}
+.skm{display:block;width:100%;max-width:520px;margin:12px auto 0;background:var(--card);border-radius:4px}.skm .r{fill:none;stroke:var(--line)}.skm .d{fill:var(--mute)}.skm .n{fill:var(--sig)}.skm text{fill:var(--mute);font-size:11px;font-weight:600;text-anchor:middle}.skm .nt{fill:#111;font-size:12px;font-weight:800}.skm .o{fill:var(--ink)}
+.skl{list-style:none;margin:0;padding:0}.skl li{display:grid;grid-template-columns:28px 1fr auto;gap:0 12px;padding:12px 0;border-bottom:1px solid var(--line)}.skl i{font-style:normal;width:26px;height:26px;border-radius:50%;background:var(--sig);color:#111;font-weight:800;font-size:14px;line-height:26px;text-align:center}.skl b{display:block;line-height:1.3}.skl .av{font-weight:800;text-align:right;white-space:nowrap}.skl .av span{display:block;font-weight:400;font-size:14px;color:var(--mute)}.skl .kn{grid-column:2/-1;display:flex;flex-wrap:wrap;gap:0 18px}.skl .kn>*{min-height:40px;display:inline-flex;align-items:center;font-weight:600;font-size:15px;text-decoration:underline;background:none;border:0;padding:0}
 </style>
 <div id="app"></div>
 <div id="toast" role="status" hidden></div>
@@ -94,7 +97,7 @@ const MAT=[['pasta','Pasta','kg',3600],['ris','Ris','kg',3500],['havre','Havregr
 const VAT=[['h','Dricksvatten','liter'],['tab','Reningstabletter','tabletter']],TYP=k=>k==='Mat'?MAT:k==='Vatten'?VAT:[];
 const isD=x=>/^\d{4}-\d\d-\d\d$/.test(x),newId=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,8);
 const GOAL={pasta:15,ris:6,havre:12,mjol:20,musli:5,knacke:16,tortilla:6,nudlar:8,tomat:50,arts:16,kotts:16,tonfisk:30,makrill:20,mos:16,kokos:8,olja:8,notter:4,socker:3,nutella:12,choklad:16,kakor:16};
-const base={chk:{},phase:{},calc:{v:2,b:0,k:0,d:7,l:3,h:0,tab:0},car:{soc:80,save:30},hus:{bil:0,bilw:3600,bilnamn:'',tank:0,pool:0,p4:''},kont:[],pers:[],hem:{},inv:[],sol:{w:0,h:2},eff:75,mat:{},ved:{m3:0,sack:0,kg:0,dag:15},bra:{gas:0,gash:1,sprit:0,sprith:.5},rt:'vatten',it:'ut',sim:{d:14,el:true,va:true,bu:true,vin:true},pk:true,
+const base={chk:{},phase:{},calc:{v:2,b:0,k:0,d:7,l:3,h:0,tab:0},car:{soc:80,save:30},hus:{bil:0,bilw:3600,bilnamn:'',tank:0,pool:0,p4:''},kont:[],pers:[],hem:{},inv:[],sol:{w:0,h:2},eff:75,mat:{},ved:{m3:0,sack:0,kg:0,dag:15},bra:{gas:0,gash:1,sprit:0,sprith:.5},rt:'vatten',it:'ut',sim:{d:14,el:true,va:true,bu:true,vin:true},pk:true,pl:[],
 dev:[{n:'LED-lampor',w:5,h:5,a:2},{n:'Radio',w:3,h:4,a:1},{n:'Telefon, en laddning',w:15,h:1,a:4},{n:'Lykta, en laddning',w:11,h:1,a:0}],
 cdev:[{n:'Kylskåp',w:40,h:24,a:1},{n:'Frys',w:35,h:24,a:1},{n:'Induktionshäll',w:2000,h:.5,a:1},{n:'Vattenkokare',w:2000,h:.5,a:1},{n:'LED-lampor',w:5,h:5,a:4},{n:'Telefoner och powerbanks',w:15,h:1,a:4},{n:'Router och fiberbox',w:20,h:6,a:0},{n:'Elelement',w:1000,h:10,a:0},{n:'Bilen själv',w:80,h:24,a:1}],
 cons:[{n:'Kattfoder, kg',l:0,v:.5},{n:'Kattsand, säckar',l:0,v:.5},{n:'Toalettpapper, rullar',l:0,v:8},{n:'Hushållspapper, rullar',l:0,v:2},{n:'Tvål och handsprit, flaskor',l:0,v:.5},{n:'Soppåsar',l:0,v:14},{n:'Våtservetter, paket',l:0,v:1},{n:'Diskmedel, flaskor',l:0,v:.3},{n:'Tandkräm, tuber',l:0,v:.25}]};
@@ -103,8 +106,11 @@ const LIM={v:[0,12],b:[0,12],k:[0,9],d:[1,120],l:[3,15],h:[0,2000],tab:[0,2000]}
 const cleanCalc=x=>{const o={...S.calc};for(const k in LIM)if(k in x)o[k]=num(x[k],...LIM[k],base.calc[k]);return o};
 const cleanInv=x=>{x=obj(x);let t=BT.some(b=>b[0]===x.t)?x.t:'wh',v=num(x.v,0,1e6,0);if(!('v' in x)&&x.wh)v=num(x.wh,0,1e6,0);const kat=KAT.includes(x.kat)?x.kat:(v?'Energi':'Övrigt');return{id:/^[a-z0-9]{6,24}$/.test(x.id)?x.id:newId(),n:String(x.n??'').slice(0,80),kat,m:TYP(kat).some(y=>y[0]===x.m)?x.m:'',a:num(x.a,0,1e6,1),bf:isD(x.bf)?x.bf:'',s:ST.some(s=>s[0]===x.s)?x.s:'ags',t,v,w:num(x.w,0,1e5,0),pl:String(x.pl??'').slice(0,80),int:num(x.int,0,60,0),sen:isD(x.sen)?x.sen:'',ant:String(x.ant??'').slice(0,300),pris:num(x.pris,0,1e6,0),prio:num(x.prio,1,3,2),ej:!!x.ej}};
 const cleanRow=(x,k)=>{x=obj(x);const o={n:String(x.n??'').slice(0,60)};if(k==='cons'){o.l=num(x.l,0,1e5,0);o.v=num(x.v,0,1e4,0)}else{o.w=num(x.w,0,1e5,0);o.h=num(x.h,0,24,0);o.a=num(x.a,0,99,1)}return o};
+/* sparade platser till skyddsrumskartan, SWEREF 99 TM */
+const cleanPl=l=>(Array.isArray(l)?l:[]).map(obj).filter(p=>p.x>2e5&&p.x<1e6&&p.y>6e6&&p.y<7.8e6).slice(0,20).map(p=>({n:String(p.n??'').slice(0,40)||'Sparad plats',x:Math.round(p.x),y:Math.round(p.y)}));
 let S;try{S=obj(JSON.parse(localStorage.getItem(KEY)||'{}'))}catch{S={}}
 function fix(){const o=S;S={...base,...o};S.calc={...base.calc,...obj(o.calc)};S.car={...base.car,...obj(o.car)};S.hus={...base.hus,...obj(o.hus)};S.sol={...base.sol,...obj(o.sol)};S.ved={...base.ved,...obj(o.ved)};S.bra={...base.bra,...obj(o.bra)};S.mat=obj(o.mat);S.hem=obj(o.hem);S.chk=obj(o.chk);S.phase=obj(o.phase);
+S.pl=cleanPl(o.pl);
 for(const k of ['kont','pers'])S[k]=Array.isArray(o[k])?o[k].filter(y=>y&&typeof y==='object'):[];
 for(const k of ['dev','cdev','cons'])S[k]=Array.isArray(o[k])?o[k].map(y=>cleanRow(y,k)):base[k].map(y=>({...y}));
 S.inv=Array.isArray(o.inv)?o.inv.map(cleanInv):[];
@@ -210,7 +216,7 @@ return head('Översikt','',0,`<div class="brand">Hemberedskap</div><a class="gea
 <section><h2>Att göra</h2>${D.length?`<ul class="todo">${D.map(d=>`<li><a class="${d[2]?'bad':''}" href="#${d[1]}">${d[0]}</a></li>`).join('')}</ul>`:'<p>Inget att göra just nu.</p>'}</section>
 <section><h2>Radio och nummer</h2>${radio()}${nums}</section>${install()}<p class="small" id="off" style="padding:8px 0 20px"></p></main>`}
 const scenList=()=>head('Scenarier','Välj det som har hänt. Checklistorna sparas i telefonen.')+`</div></header><main class="w">${grp(SC,scLi)}<section><div class="row"><a class="btn" href="#utskrift">Skriv ut checklistorna</a></div></section></main>`;
-const lnk=l=>!l?'':l.startsWith('sc:')?`<a class="more" href="#sc-${l.slice(3)}">Scenario: ${sc(l.slice(3)).t}</a>`:l.startsWith('calc:')?`<a class="more" href="#rakna-${l.slice(5)}">Räkna på det</a>`:art(l)?`<a class="more" href="#rad-${l}">Så gör ni: ${art(l).t}</a>`:'';
+const lnk=l=>!l?'':l.includes(',')?l.split(',').map(lnk).join(' '):l==='karta'?'<a class="more" href="#skydd">Hitta närmaste skyddsrum</a>':l.startsWith('sc:')?`<a class="more" href="#sc-${l.slice(3)}">Scenario: ${sc(l.slice(3)).t}</a>`:l.startsWith('calc:')?`<a class="more" href="#rakna-${l.slice(5)}">Räkna på det</a>`:art(l)?`<a class="more" href="#rad-${l}">Så gör ni: ${art(l).t}</a>`:'';
 const CN={vatten:'Vatten',mat:'Mat',bat:'Batterier',bil:'Bilen',ved:'Ved',bransle:'Bränsle',forbr:'Förbrukning'};
 function scen(id){const s=sc(id);if(s.list)return head(s.t,s.p,['scen','Scenarier'])+`</div></header><main class="w">${grp(s.list.map(art).filter(Boolean),li,a=>a.k===OM[0][1]?a.g:'Mer hjälp')}<section>${nums}</section></main>`;
 const n=Math.min(S.phase[id]||0,s.f.length-1),f=s.f[n],ut=use(s.ut);
@@ -230,8 +236,44 @@ o.innerHTML=!r.length&&!s.length?'<section><h2>Inget svar</h2><p>Prova ett enda 
 const omrade=id=>{const m=OM.find(x=>x[0]===id),L=m?AA().filter(a=>a.k===m[1]):[...AA()].sort((a,b)=>a.t.localeCompare(b.t,'sv'));
 return head(m?m[1]:'Alla ämnen',`${L.length} ${L.length===1?'ämne':'ämnen'}`,['hb','Handbok'])+seg([['alla','A till Ö'],...OM],id,'om')+`</div></header><main class="w">${grp(L,li,m?undefined:a=>a.t[0])}</main>`};
 /* Se också: artikelns egna länkar (rel) och de scenarier som länkar till den. */
-const mer=a=>{const L=(a.rel||[]).map(art).filter(x=>x&&has(x.need)),C=SC.filter(s=>s.list?s.list.includes(a.id):s.f.some(f=>f[1].some(x=>x[2]===a.id&&has(x[3])))),m=OM.find(x=>x[1]===a.k);
+const mer=a=>{const L=(a.rel||[]).map(art).filter(x=>x&&has(x.need)),C=SC.filter(s=>s.list?s.list.includes(a.id):s.f.some(f=>f[1].some(x=>x[2].split(',').includes(a.id)&&has(x[3])))),m=OM.find(x=>x[1]===a.k);
 return `${L.length?`<section><h2>Se också</h2><ul class="list">${L.map(li).join('')}</ul></section>`:''}${C.length?`<section><h2>Scenarier</h2><ul class="list">${C.map(scLi).join('')}</ul></section>`:''}<section><a class="btn" href="#omr-${m[0]}">Allt om ${m[1].toLowerCase()}</a></section>`};
+/* ---------- skyddsrum ----------
+skyddsrum.txt läses först när sidan öppnas. Första raden är JSON (datum, norr, antal, orter), sedan x;y;platser;namn;begränsning;antal.
+Läget räknas i SWEREF 99 TM (meter), så avståndet är vanlig geometri. Positionen lämnar aldrig telefonen. */
+const GK=(()=>{const a=6378137,f=1/298.257222101,e=f*(2-f),n=f/(2-f),k=.9996*a/(1+n)*(1+n*n/4+n**4/64),r=Math.PI/180,L0=15*r;
+const A=e,B=(5*e**2-e**3)/6,C=(104*e**3-45*e**4)/120,D=1237*e**4/1260,b=[n/2-2*n**2/3+5*n**3/16,13*n**2/48-3*n**3/5,61*n**3/240],d=[n/2-2*n**2/3+37*n**3/96,n**2/48+n**3/15,17*n**3/480];
+const A2=e+e**2+e**3+e**4,B2=-(7*e**2+17*e**3+30*e**4)/6,C2=(224*e**3+889*e**4)/120,D2=-4279*e**4/1260;
+return{xy(la,lo){const p=la*r,s=Math.sin(p),q=p-s*Math.cos(p)*(A+B*s**2+C*s**4+D*s**6),l=lo*r-L0,u=Math.atan2(Math.tan(q),Math.cos(l)),v=Math.atanh(Math.cos(q)*Math.sin(l));let x=u,y=v;b.forEach((c,i)=>{const m=2*i+2;x+=c*Math.sin(m*u)*Math.cosh(m*v);y+=c*Math.cos(m*u)*Math.sinh(m*v)});return{x:k*y+5e5,y:k*x}},
+ll(X,Y){const x=Y/k,y=(X-5e5)/k;let u=x,v=y;d.forEach((c,i)=>{const m=2*i+2;u-=c*Math.sin(m*x)*Math.cosh(m*y);v-=c*Math.cos(m*x)*Math.sinh(m*y)});const q=Math.asin(Math.sin(u)/Math.cosh(v)),s=Math.sin(q);return[(q+s*Math.cos(q)*(A2+B2*s**2+C2*s**4+D2*s**6))/r,(L0+Math.atan2(Math.sinh(v),Math.cos(u)))/r]}}})();
+let SK=null,skC=null,skMsg='',skN=5,skZ=null,skQ='',skW=0;
+const ZM=[250,500,1000,2000,5000,10000,20000],VS=['norr','nordost','öster','sydost','söder','sydväst','väster','nordväst'];
+const mtr=m=>m<1000?`${Math.max(10,Math.round(m/10)*10)} m`:m<10000?`${(m/1000).toFixed(1).replace('.',',')} km`:`${Math.round(m/1000)} km`;
+async function skLoad(){if(SK)return;const r=await fetch('skyddsrum.txt');if(!r.ok)throw 0;const t=(await r.text()).split('\n'),h=JSON.parse(t.shift());
+SK={...h,L:t.map(l=>{const c=l.split(';');return{x:+c[0],y:+c[1],p:+c[2],n:c[3],b:c[4]==='1',q:+c[5]||1}})}}
+const skOrt=p=>{let b,m=9e9;for(const o of SK.orter){const d=(o[1]-p.x)**2+(o[2]-p.y)**2;if(d<m){m=d;b=o}}return b[0]};
+const skydd=()=>head('Skyddsrum','Södra Sverige. Fungerar utan internet.',via)+`</div></header><main class="w" id="sk"><section><p>Läser in skyddsrummen …</p></section></main>`;
+const skHits=()=>{const q=skQ.trim().toLowerCase();if(!q)return'';const L=SK.orter.map((o,i)=>[o[0],i]).filter(o=>o[0].toLowerCase().startsWith(q)).slice(0,6);return L.length?`<div class="row">${L.map(o=>`<button class="btn" data-sko="${o[1]}">${o[0]}</button>`).join('')}</div>`:'<p class="small" style="margin-top:8px">Ingen ort i södra Sverige med det namnet. Prova en större ort i närheten.</p>'};
+const rg=m=>m<1000?m+' m':String(m/1000).replace('.',',')+' km';
+function skMap(N){const c=skC,R=ZM[skZ],k=150/R,P=p=>[(160+(p.x-c.x)*k).toFixed(1),(160-(p.y-c.y)*k).toFixed(1)],inn=p=>Math.abs(p.x-c.x)*k<152&&Math.abs(p.y-c.y)*k<152;
+const D=SK.L.filter(inn),T=[];if(R>=1000)for(const o of SK.orter){const p={x:o[1],y:o[2]};if(T.length>7)break;if(!inn(p))continue;const[x,y]=P(p).map(Number);if(x<40||x>280||y<20||T.some(t=>Math.abs(t[0]-x)<74&&Math.abs(t[1]-y)<18)||Math.hypot(x-160,y-160)<20)continue;T.push([x,y,o[0]])}
+return `<svg class="skm" viewBox="0 0 320 320" role="img" aria-label="Karta med norr uppåt. ${D.length} skyddsrum inom kartan."><circle class="r" cx="160" cy="160" r="75"/><circle class="r" cx="160" cy="160" r="150"/>${D.slice(0,4000).map(p=>{const[x,y]=P(p);return`<circle class="d" cx="${x}" cy="${y}" r="${D.length>400?1.5:3}"/>`}).join('')}<text x="160" y="83">${rg(R/2)}</text><text x="160" y="308">${rg(R)}</text>${T.map(t=>`<text class="o" x="${t[0]}" y="${t[1]}">${t[2]}</text>`).join('')}${N.slice(0,5).map((p,i)=>[p,i]).reverse().map(([p,i])=>{const[x,y]=P(p);return inn(p)?`<circle class="n" cx="${x}" cy="${y}" r="9"/><text class="nt" x="${x}" y="${+y+4}">${i+1}</text>`:''}).join('')}<path d="M160 151v18M151 160h18" stroke="var(--ink)" stroke-width="3"/><text class="o" x="160" y="16">N</text></svg>`}
+function skDraw(){const o=$('#sk');if(!o)return;if(!SK){o.innerHTML='<section><p class="warn">Listan över skyddsrum är inte nedladdad. Öppna appen en gång med internet.</p></section>';return}
+let r='';if(skC){const N=SK.L.map(p=>({...p,d:Math.hypot(p.x-skC.x,p.y-skC.y)})).sort((a,b)=>a.d-b.d).slice(0,skN),f=N[0],ang=p=>(Math.atan2(p.x-skC.x,p.y-skC.y)*180/Math.PI+360)%360,vs=p=>VS[Math.round(ang(p)/45)%8];
+if(f.d>5e4||skC.y>SK.norr+5e4)r='<section><h2>Utanför området</h2><p>Listan täcker bara södra Sverige. Använd myndighetens karta om ni har internet, annars närmaste källare eller annat skydd.</p></section>';
+else{if(skZ===null){skZ=ZM.findIndex(z=>z>=N[Math.min(4,N.length-1)].d*1.05);if(skZ<0)skZ=ZM.length-1}
+const osk=skC.acc>f.d||skC.acc>200;
+r=`<section><h2>${skC.acc?'Närmast er':`Närmast ${esc(skC.n)}`}</h2>${skC.y+f.d>SK.norr?'<p class="warn">Ni är vid områdets norra gräns. Det kan finnas närmare skyddsrum norrut som inte är med här.</p>':''}${osk?`<p class="warn">Positionen är osäker, inom ${mtr(skC.acc)}. Gå ut eller till ett fönster och tryck på Hitta med GPS igen.</p>`:''}
+<div class="res sk1" style="margin-top:0"><div><strong>${mtr(f.d)}</strong><p>${f.d<15?'Ni är framme.':`Rakt mot <b>${vs(f)}</b>`}</p></div><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="none" stroke="#777"/><path d="M32 8 44 46 32 38 20 46z" fill="var(--sig)" transform="rotate(${Math.round(ang(f))} 32 32)"/></svg></div>
+${skMap(N)}<div class="row" style="justify-content:center"><button class="btn" data-skz="-1"${skZ?'':' disabled'}>Zooma in</button><button class="btn" data-skz="1"${skZ<ZM.length-1?'':' disabled'}>Zooma ut</button></div><p class="small" style="margin-top:8px;text-align:center">Norr är uppåt. Krysset är ${skC.acc?`ni, inom ${mtr(skC.acc)}`:esc(skC.n)}.</p></section>
+<section><h2>Närmaste skyddsrum</h2><ul class="skl">${N.map((p,i)=>{const g=GK.ll(p.x,p.y).map(v=>v.toFixed(5)).join(',');return`<li><i>${i+1}</i><div><b>${esc(p.n)}</b><span class="small">${p.p} platser${p.q>1?` i ${p.q} skyddsrum`:''}. Nära ${esc(skOrt(p))}.${p.b?' <strong>Tillfällig begränsning.</strong>':''}</span></div><div class="av">${mtr(p.d)}<span>${vs(p)}</span></div><div class="kn"><a href="https://maps.apple.com/?daddr=${g}&dirflg=w" target="_blank" rel="noreferrer">Vägen i Kartor</a><button data-skh="${esc(`${p.n}, nära ${skOrt(p)}, ${g}`)}">Spara som vårt</button></div></li>`}).join('')}</ul>${skN<40?'<div class="row"><button class="btn" id="skmer">Visa fler</button></div>':''}</section>
+${skC.acc?`<section><h2>Spara platsen</h2><p>Då hittar ni skyddsrummen härifrån även utan GPS. Den sparas bara i telefonen och i er säkerhetskopia.</p><label class="f"><span>Namn, till exempel Hemma</span><input id="skn" maxlength="40"></label><button class="btn" id="skspar">Spara platsen</button></section>`:skC.i>=0?`<section><button class="btn" id="skbort">Ta bort ${esc(skC.n)}</button></section>`:''}`}}
+o.innerHTML=`<section style="padding-top:4px"><p class="warn">Vid flyglarm: ta närmaste skydd. Är skyddsrummet långt bort, välj källare, tunnel eller ett rum utan fönster.</p><button class="btn s" id="skgps" style="width:100%">Hitta med GPS</button><p id="skmsg" class="small" role="status" style="margin-top:8px">${skMsg}</p>
+${S.pl.length?`<div class="row">${S.pl.map((p,i)=>`<button class="btn" data-skp="${i}">${esc(p.n)}</button>`).join('')}</div>`:''}<label class="f"><span>Eller sök på ort</span><input id="skq" type="search" autocomplete="off" placeholder="Till exempel Växjö" value="${esc(skQ)}"></label><div id="skhits">${skHits()}</div></section>${r}
+<section><h2>Bra att veta</h2><ul class="bul"><li>Avståndet är fågelvägen. Vägen dit är längre.</li><li>Namnet är oftast husets fastighetsbeteckning, inte gatuadressen. Leta efter skylten: orange fyrkant med blå triangel.</li><li>Vägen i Kartor kräver internet, eller att ni har laddat ner området i Kartor i förväg.</li><li>I fredstid kan skyddsrum vara låsta eller användas till annat. De ska kunna vara klara inom två dygn vid höjd beredskap.</li><li>Gå dit en gång i förväg och se var ingången är.</li></ul><p class="small src">Källa: Myndigheten för civilt försvar, ${SK.antal.toLocaleString('sv-SE')} skyddsrum i södra Sverige, uppgifter från ${sv(SK.datum)}. Ortnamn: GeoNames (CC BY 4.0).</p><div class="row"><a class="btn" href="#rad-skyddsrum">Skyddsrum och skydd</a></div></section>`}
+const skRun=()=>skLoad().catch(()=>{}).then(skDraw),skSet=(c,m='')=>{skC=c;skN=5;skZ=null;skMsg=m;skQ='';skW++;skDraw()};
+function skGps(){const m=t=>{skMsg=t;const e=$('#skmsg');if(e)e.textContent=t},w=++skW;if(!navigator.geolocation)return m('Telefonen kan inte ge någon position. Sök på ort.');m('Söker position. Utan mobilnät kan det ta någon minut. Håll telefonen fritt, gärna utomhus.');
+navigator.geolocation.getCurrentPosition(p=>{if(w!==skW)return;const c=p.coords;skSet({...GK.xy(c.latitude,c.longitude),acc:Math.max(1,Math.round(c.accuracy))})},e=>{if(w===skW)m(e.code===1?'Appen får inte använda platsen. Tillåt det i telefonens inställningar för plats, eller sök på ort.':'Ingen position hittades. Prova utomhus eller vid ett fönster, eller sök på ort.')},{enableHighAccuracy:true,timeout:90000,maximumAge:30000})}
 /* inventering */
 const HEM=['Huvudkran för vatten','Elcentral','Brandsläckare och brandfilt','Första hjälpen-låda','Bilens strömadapter','Vattendunkar','Vattenfilter och tabletter','Gasoltub och kök','Ved och tändstickor','Radio och ficklampor','Närmaste brandstation','Närmaste skyddsrum','Kattens chipnummer','Kontanter'];
 let openInv=-1;
@@ -302,7 +344,7 @@ function fit(){const L=[...document.querySelectorAll('.a4')];for(const a of L){c
 const w=a.parentNode,k=Math.min(1,w.clientWidth/a.offsetWidth);a.style.transform=`scale(${k})`;w.style.height=a.offsetHeight*k+'px'}}
 async function give(f,ok,no){if(navigator.canShare?.({files:[f]})){try{await navigator.share({files:[f]});return ok('delad')}catch(e){if(e.name!=='AbortError')toast(no)}}else{const a=document.createElement('a');a.href=URL.createObjectURL(f);a.download=f.name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),9000);ok('nedladdad')}}
 /* inställningar */
-const pack=()=>JSON.stringify({beredskap:1,hus:S.hus,calc:S.calc,car:S.car,kont:S.kont,pers:S.pers,hem:S.hem,inv:S.inv,sol:S.sol,eff:S.eff,dev:S.dev,cdev:S.cdev,mat:S.mat,ved:S.ved,bra:S.bra,cons:S.cons,chk:S.chk,phase:S.phase});
+const pack=()=>JSON.stringify({beredskap:1,hus:S.hus,calc:S.calc,car:S.car,kont:S.kont,pers:S.pers,hem:S.hem,inv:S.inv,sol:S.sol,eff:S.eff,dev:S.dev,cdev:S.cdev,mat:S.mat,ved:S.ved,bra:S.bra,cons:S.cons,chk:S.chk,phase:S.phase,pl:S.pl});
 /* Samma sak = samma id, annars samma namn och datum, annars samma namn om den ena saknar datum. Fält som saknas i kopian behålls. */
 function mergeInv(old,inn){const cur=old.map(i=>({...i})),used=new Set(),raw=inn.map(obj);
 const nm=z=>String(z.n??'').slice(0,80).toLowerCase(),ids=new Set(cur.map(i=>i.id)),pick=new Map();
@@ -311,21 +353,23 @@ T.forEach((f,k)=>raw.forEach((z,q)=>{if(pick.has(q)||(k&&ids.has(z.id)))return;c
 raw.forEach((z,q)=>{const y={...z};if(y.wh&&!('v' in y)){y.v=y.wh;y.t='wh'}if(pick.has(q))cur[pick.get(q)]=cleanInv({...cur[pick.get(q)],...y});else cur.push(cleanInv(y))});return cur}
 function load(txt){try{const x=obj(JSON.parse(txt.trim().replace(/[\u201c\u201d]/g,'"')));if(!x.beredskap)throw 0;const old=JSON.stringify(S),o=JSON.parse(old);
 if(x.hus)S.hus=cleanHus(obj(x.hus));if(x.calc)S.calc=cleanCalc(obj(x.calc));const n={...S};for(const k of ['car','kont','pers','hem','sol','eff','dev','cdev','mat','ved','bra','cons','chk','phase','bat'])if(k in x)n[k]=k==='hem'||k==='mat'||k==='car'||k==='sol'||k==='ved'||k==='bra'||k==='chk'||k==='phase'?{...obj(S[k]),...obj(x[k])}:x[k];
+if(Array.isArray(x.pl)){const p=cleanPl(x.pl);n.pl=[...S.pl.filter(q=>!p.some(z=>z.n===q.n)),...p]}
 if(Array.isArray(x.inv))n.inv=mergeInv(S.inv,x.inv);const ny=!hasData();
 S=n;fix();if(ny)S.bak=td();save();show(1);toast('Uppgifterna är inlästa.',()=>{S=o;fix()})}catch{toast('Det här är ingen kopia från appen. Välj rätt fil eller kopiera hela texten.')}}
 const inst=()=>head('Inställningar','Hushållet, huset och säkerhetskopian. Allt sparas bara i den här telefonen.',['hem','Översikt'])+`</div></header><main class="w">${install()}<section><h2>Hushållet</h2>${[['v','Vuxna',0,12],['b','Barn',0,12],['k','Katter',0,9]].map(step).join('')}</section>
 <section><h2>Vårt hus</h2><p class="small">Kryssa i det ni har. Då visar appen råd och beräkningar för just er.</p>${EQ.map(e=>`<label class="ap"><input type="checkbox" data-hus="${e[0]}"${has(e[0])?' checked':''}><span>${e[1]}</span><span></span></label>`).join('')}<label class="f" style="margin-top:14px"><span>Lokal P4-kanal och frekvens</span><input id="husp4" data-hus="p4" value="${esc(S.hus.p4)}" placeholder="Till exempel P4 Stockholm, 103,3 MHz"></label><label class="f"><span>Elbil med eluttag, modell</span><input id="husbilnamn" data-hus="bilnamn" value="${esc(S.hus.bilnamn)}"></label><div class="two">${[['bil','Bilens batteri, kWh'],['bilw','Adapterns maxeffekt, W'],['tank','Regnvattentank, liter'],['pool','Pool, liter']].map(x=>`<label class="f"><span>${x[1]}</span><input id="hus${x[0]}" data-hus="${x[0]}" type="number" inputmode="decimal" min="0" value="${S.hus[x[0]]||''}"></label>`).join('')}</div></section>
 <section><h2>Säkerhetskopia och den andra telefonen</h2><p>Spara en kopia efter större ändringar. Samma kopia kan läsas in i den andra telefonen. Den innehåller allt ni skrivit, så skicka den bara till varandra.</p><p class="small" style="margin-top:8px">${S.bak?`Senaste kopian: ${sv(S.bak)}.`:'Ingen kopia är sparad än.'} Appen påminner på Översikt när det behövs en ny.</p><div class="row"><button class="btn p" id="file">Spara kopia</button><button class="btn" id="copy">Kopiera som text</button></div><label class="f" style="margin-top:18px"><span>Läs in från fil</span><input type="file" id="pick" accept=".txt,.json,text/plain,application/json"></label><label class="f"><span>Eller klistra in text</span><textarea id="paste" rows="3"></textarea></label><button class="btn" id="imp">Läs in text</button></section><p class="small" id="off" style="padding:8px 0 24px"></p></main>`;
 /* routing */
-let from=['hb','Handbok'];
+let from=['hb','Handbok'],via=['rad-skyddsrum','Skyddsrum och skydd'];
 function show(keep){let h=location.hash.slice(1)||'hem';const y=scrollY;let html,tab='hem',a;
 if(h.startsWith('inv-')&&['ut','kop','und','fam'].includes(h.slice(4))){S.it=h.slice(4);h='inv'}
 if(h.startsWith('rakna-')&&CN[h.slice(6)]){S.rt=h.slice(6);h='rakna'}
-if(h.startsWith('sc-')&&sc(h.slice(3))){html=scen(h.slice(3));tab='scen';from=[h,sc(h.slice(3)).t]}
-else if(h.startsWith('rad-')&&(a=art(h.slice(4)))){html=head(a.t,a.s,from)+`</div></header><main class="w"><section>${body(a)}</section>${mer(a)}</main>`;tab=from[0].startsWith('sc-')?'scen':'hb'}
+if(h.startsWith('sc-')&&sc(h.slice(3))){html=scen(h.slice(3));tab='scen';via=from=[h,sc(h.slice(3)).t]}
+else if(h.startsWith('rad-')&&(a=art(h.slice(4)))){html=head(a.t,a.s,from)+`</div></header><main class="w"><section>${body(a)}</section>${mer(a)}</main>`;tab=from[0].startsWith('sc-')?'scen':'hb';via=[h,a.t]}
 else if(h==='omr-alla'||h.startsWith('omr-')&&OM.some(m=>m[0]===h.slice(4))){html=omrade(h.slice(4));tab='hb';from=[h,OM.find(m=>m[0]===h.slice(4))?.[1]||'Alla ämnen']}
+else if(h==='skydd'){html=skydd();tab=via[0].startsWith('sc-')?'scen':'hb'}
 else{const V={hem:oversikt,scen:scenList,hb,inv,rakna,inst,sim,utskrift};if(!V[h])h='hem';html=V[h]();tab={inst:'hem',sim:'rakna',utskrift:'scen'}[h]||h;if(h==='sim')from=['sim','Testa en kris'];if(h==='hb')from=['hb','Handbok'];if(h==='hem'||h==='inst')from=['hem','Översikt']}
-$('#app').innerHTML=html;offText();if(h==='hb')results();if(h==='utskrift')fit();calc();
+$('#app').innerHTML=html;offText();if(h==='hb')results();if(h==='skydd')skRun();if(h==='utskrift')fit();calc();
 $('#nav').innerHTML=[['hem','home','Översikt'],['scen','bolt','Scenarier'],['hb','book','Handbok'],['inv','box','Inventering'],['rakna','calc','Beräkna']].map(n=>`<a href="#${n[0]}"${tab===n[0]?' aria-current="page"':''}>${svg(n[1])}<span>${n[2]}</span>${n[0]==='inv'&&attN()?`<b class="dot">${attN()}</b>`:''}</a>`).join('');document.querySelectorAll('.seg').forEach(s=>{const c=s.querySelector('[aria-pressed=true]');if(c)s.scrollLeft=c.offsetLeft-s.offsetLeft-16});if(!keep)scrollTo(0,0);else scrollTo(0,y)}
 /* Bakåt i appen eller telefonen tar tillbaka till samma plats i listan. Länkar framåt börjar högst upp. */
 const pos={};let fwd=false;
@@ -337,6 +381,14 @@ else if(d.simd){S.sim.d=+d.simd;save();show(1)}
 else if(d.simbuy){const x=SIM().R.find(y=>y.id===d.simbuy)?.buy;if(!x)return;const it=S.inv.find(i=>i.s==='plan'&&i.n===x.n);if(it){const o=it.a;it.a=x.a||1;save();show(1);toast('Finns redan i inköpslistan. Mängden är uppdaterad.',()=>it.a=o)}else{const y=cleanInv({...x,s:'plan',prio:1});S.inv.push(y);save();show(1);toast('Tillagt i inköpslistan.',()=>S.inv.splice(S.inv.indexOf(y),1))}}
 else if(b.id==='print')print()
 else if(b.id==='pfile'){const h=[...document.querySelectorAll('.a4')].map(a=>{const c=a.cloneNode(true);c.style.transform='';return c.outerHTML}).join('');give(new File([`<!DOCTYPE html><html lang="sv"><meta charset="utf-8"><title>Hemberedskap</title><style>@page{size:A4;margin:15mm}body{margin:0}*{box-sizing:border-box}.a4+.a4{break-before:page}${PCSS}</style>${h}</html>`],'hemberedskap-utskrift.html',{type:'text/html'}),x=>toast(`Filen är ${x}.`),'Filen kunde inte delas.')}
+else if(b.id==='skgps')skGps()
+else if(d.sko){const o=SK.orter[+d.sko];skSet({n:o[0],x:o[1],y:o[2]})}
+else if(d.skp){const p=S.pl[+d.skp];if(p)skSet({...p,i:+d.skp})}
+else if(d.skz){skZ=Math.min(ZM.length-1,Math.max(0,skZ+ +d.skz));skDraw();const z=$(`[data-skz="${d.skz}"]`);(z.disabled?$('[data-skz]:not(:disabled)'):z).focus({preventScroll:true})}
+else if(b.id==='skmer'){skN+=10;skDraw()}
+else if(b.id==='skspar'){const n=$('#skn').value.trim().slice(0,40)||'Sparad plats',o=S.pl;S.pl=cleanPl([...o.filter(p=>p.n!==n),{n,x:skC.x,y:skC.y}]);save();skDraw();toast(`${n} är sparad.`,()=>{S.pl=o})}
+else if(b.id==='skbort'){const o=S.pl;S.pl=o.filter((p,i)=>i!==skC.i);save();skSet(null);toast('Borttagen.',()=>{S.pl=o})}
+else if(d.skh){const i=HEM.indexOf('Närmaste skyddsrum'),o=S.hem[i];S.hem[i]=d.skh;save();toast('Sparat under Inventering, Familj. Det kommer med på utskriften.',()=>{S.hem[i]=o})}
 else if(d.om){location.hash='omr-'+d.om}
 else if(d.it){location.hash='inv-'+d.it}
 else if(d.rt){location.hash='rakna-'+d.rt}
@@ -370,6 +422,7 @@ else{/* rita bara om rubrikraden, så att nästa fält inte försvinner medan ma
 const x=document.createElement('div');x.innerHTML=invItem(openInv);t.closest('details').querySelector('summary').innerHTML=x.querySelector('summary').innerHTML;
 const D=$('#nav .dot'),n=attN();if(D){D.textContent=n;D.hidden=!n}else if(n)$('#nav a[href="#inv"]').insertAdjacentHTML('beforeend',`<b class="dot">${n}</b>`)}}});
 document.addEventListener('input',e=>{const t=e.target,d=t.dataset;
+if(t.id==='skq'){skQ=t.value;$('#skhits').innerHTML=skHits();return}
 if(t.id==='q'){query=t.value;results();return}
 if(d.inv!==undefined){const it=S.inv[+d.inv];if(!it)return;it[d.k]=['a','v','w','int','pris','prio'].includes(d.k)?num(t.value,0,d.k==='int'?60:1e6,0):t.value;if(d.k==='prio')it.prio=num(t.value,1,3,2);if((d.k==='sen'||d.k==='bf')&&!isD(it[d.k]))it[d.k]='';if(d.k==='kat')it.m='';if(d.k==='m'&&!it.n&&it.m)it.n=TYP(it.kat).find(x=>x[0]===it.m)[1];save();return}
 if(d.ej!==undefined){S.inv[+d.ej].ej=!t.checked;save();calc();return}

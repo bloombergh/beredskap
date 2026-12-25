@@ -1950,7 +1950,7 @@
       [
        "Gå genast till skyddsrum, källare eller annat skydd",
        "Packa inte först.",
-       "skyddsrum",
+       "karta,skyddsrum",
        "",
        "0-0"
       ],
@@ -2018,7 +2018,7 @@
       [
        "Ta reda på två närliggande skydd",
        "Skyddsrum, källare eller garage.",
-       "skyddsrum",
+       "karta,skyddsrum",
        "",
        "1-5"
       ],
