@@ -10,7 +10,12 @@ assert len(ids) == len(set(ids)), 'Dubbla artikel-id'
 for s in SC:  # avbockningar sparas på punktens id (fält 5)
     pid = [x[4] for f in s['f'] for x in f[1]]
     assert all(pid) and len(pid) == len(set(pid)), f"Punkter i {s['id']} saknar id eller har samma id"
-t = t.replace('/*DATA*/', 'const SC=' + json.dumps(SC, ensure_ascii=False) + ';\nconst A=' + json.dumps(A, ensure_ascii=False) + ';')
+PL = json.load(open('src/plan.json', encoding='utf-8'))
+for f in PL['PL']:
+    pid = [x[4] for x in f['p']]
+    assert len(pid) == len(set(pid)), f"Punkter i {f['t']} har samma id"
+    for x in f['p']: assert not x[2] or x[2] in ids, f'Okänd länk {x[2]}'
+t = t.replace('/*DATA*/', ''.join(f'const {k}=' + json.dumps(v, ensure_ascii=False) + ';\n' for k, v in PL.items()) + 'const SC=' + json.dumps(SC, ensure_ascii=False) + ';\nconst A=' + json.dumps(A, ensure_ascii=False) + ';')
 t = t.replace('/*FIND*/', open('src/find.js', encoding='utf-8').read())
 if v:
     t = re.sub(r"VER='Version \d+'", f"VER='Version {v}'", t)

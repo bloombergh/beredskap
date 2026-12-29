@@ -469,6 +469,13 @@
        "bil",
        "bil",
        "0-6"
+      ],
+      [
+       "Spola så lite som möjligt",
+       "Avloppspumpen står still. När brunnen är full kan avloppet stiga i huset.",
+       "pump",
+       "pump",
+       "0-7"
       ]
      ]
     ],
@@ -519,7 +526,7 @@
       ],
       [
        "Laga mat på gasol- eller spritkök",
-       "Helst utomhus.",
+       "Bara utomhus.",
        "laga",
        "!bil",
        "1-6"
@@ -528,7 +535,7 @@
        "Bestäm hur ni ska spola",
        "En hink vatten räcker om avloppet fungerar. Ta inte av dricksvattnet.",
        "toa",
-       "",
+       "!pump",
        "1-7"
       ],
       [
@@ -544,93 +551,6 @@
        "",
        "",
        "1-9"
-      ]
-     ]
-    ],
-    [
-     "Dag 2–7",
-     [
-      [
-       "Räkna om hur länge bilen räcker",
-       "Ändra vilka apparater som är på under Räkna.",
-       "",
-       "bil",
-       "2-0"
-      ],
-      [
-       "Ta reda på kommunens vattenställen och trygghetspunkter",
-       "P4, anslagstavlor eller 113 13.",
-       "trygg",
-       "",
-       "2-1"
-      ],
-      [
-       "Kontrollera rum som närmar sig noll grader",
-       "Rör och värmesystem kan frysa sönder.",
-       "frys",
-       "",
-       "2-2"
-      ],
-      [
-       "Håll rutin för händer, disk och toalett",
-       "",
-       "hygien",
-       "",
-       "2-3"
-      ],
-      [
-       "Gå igenom mediciner och hur länge de räcker",
-       "",
-       "",
-       "",
-       "2-4"
-      ],
-      [
-       "Inventera ved, gasol och mat",
-       "Planera för lika många dagar till.",
-       "",
-       "",
-       "2-5"
-      ]
-     ]
-    ],
-    [
-     "Vecka 2 och framåt",
-     [
-      [
-       "Räkna om el, vatten och mat varje dag",
-       "Så ser ni i tid vad som tar slut först.",
-       "calc:bil",
-       "",
-       "3-0"
-      ],
-      [
-       "Spara bilens batteri",
-       "Kör frysen några timmar åt gången och ladda småbatterier samtidigt.",
-       "kyl",
-       "bil",
-       "3-1"
-      ],
-      [
-       "Ladda bilen där det finns ström",
-       "Om vägarna är farbara och laddare i området fungerar.",
-       "",
-       "bil",
-       "3-2"
-      ],
-      [
-       "Fyll på ved inomhus så att den hinner torka",
-       "",
-       "varme",
-       "kamin",
-       "3-3"
-      ],
-      [
-       "Håll fast vid rutinerna för mat, sömn och nyheter",
-       "",
-       "ork",
-       "",
-       "3-4"
       ]
      ]
     ]
@@ -669,7 +589,8 @@
    ],
    "calc": "bil",
    "q": "strömavbrott elavbrott strömlöst strömmen borta mörkt el ström",
-   "g": "Avbrott hemma"
+   "g": "Avbrott hemma",
+   "kr": "el"
   },
   {
    "id": "vatten",
@@ -797,32 +718,6 @@
        "2-4"
       ]
      ]
-    ],
-    [
-     "Vecka 2 och framåt",
-     [
-      [
-       "Rena vatten från tanken varje dag",
-       "Filtrera och koka. Märk dunkarna Renat.",
-       "tank",
-       "tank",
-       "3-0"
-      ],
-      [
-       "Spara dricksvattnet till dryck och mat",
-       "Använd annat vatten till spolning och tvätt.",
-       "pool",
-       "",
-       "3-1"
-      ],
-      [
-       "Byt filter eller rengör det enligt tillverkaren",
-       "",
-       "rena",
-       "filter",
-       "3-2"
-      ]
-     ]
     ]
    ],
    "ut": [
@@ -854,7 +749,8 @@
    ],
    "calc": "vatten",
    "q": "vattenavbrott inget vatten kranen torr kokningsrekommendation",
-   "g": "Avbrott hemma"
+   "g": "Avbrott hemma",
+   "kr": "vat"
   },
   {
    "id": "kyla",
@@ -1056,7 +952,8 @@
    ],
    "calc": "ved",
    "q": "kyla köldknäpp vinter fryser kallt hus",
-   "g": "Avbrott hemma"
+   "g": "Avbrott hemma",
+   "kr": "kall"
   },
   {
    "id": "internet",
@@ -1163,18 +1060,6 @@
        "2-2"
       ]
      ]
-    ],
-    [
-     "Vecka 2 och framåt",
-     [
-      [
-       "Dela information med grannarna",
-       "Alla har inte radio.",
-       "",
-       "",
-       "3-0"
-      ]
-     ]
     ]
    ],
    "ut": [
@@ -1197,7 +1082,8 @@
    ],
    "calc": "bat",
    "q": "internet telefoni nätet nere cyberangrepp wifi",
-   "g": "Avbrott hemma"
+   "g": "Avbrott hemma",
+   "kr": "nat"
   },
   {
    "id": "betal",
@@ -1533,7 +1419,8 @@
    ],
    "calc": "bat",
    "q": "storm oväder blåst orkan träd",
-   "g": "Väder och natur"
+   "g": "Väder och natur",
+   "kr": "el"
   },
   {
    "id": "oversv",
@@ -2119,7 +2006,8 @@
    ],
    "q": "krig flyglarm beredskapslarm höjd beredskap skyddsrum attack",
    "calc": "mat",
-   "g": "Krig och hot"
+   "g": "Krig och hot",
+   "kr": "nat"
   },
   {
    "id": "karn",

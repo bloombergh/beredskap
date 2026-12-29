@@ -811,6 +811,7 @@
    "s": "Det ni har och hur det används",
    "q": "plan lång kris översikt vad har vi resurser idéer prioritera",
    "ul": [
+    "Steg för steg finns i <a href=\"#plan\">Vår plan</a>.",
     [
      "bil",
      "El: bilen är er största tillgång. Använd den till kyl, frys, ljus, laddning och matlagning, och spara alltid batteri till en körning."
@@ -830,7 +831,7 @@
     ],
     [
      "pool",
-     "Använd poolen till toalett och tvätt, så räcker dricksvattnet längre."
+     "Använd poolen till tvätt, och till toaletten om avloppet fungerar. Då räcker dricksvattnet längre."
     ],
     [
      "filter",
@@ -2003,7 +2004,14 @@
    "q": "pool poolvatten bad klor tvätta spola hygien dusch",
    "w": "Drick inte poolvatten och laga inte mat med det. Varken filter, kokning eller Micropur tar bort poolkemikalierna.",
    "ul": [
-    "Bra till: toalettspolning, kroppstvätt, kläder och golv.",
+    [
+     "!pump",
+     "Bra till: toalettspolning, kroppstvätt, kläder och golv."
+    ],
+    [
+     "pump",
+     "Bra till: kroppstvätt, kläder och golv. Spola toaletten med det bara när <a href=\"#rad-pump\">avloppspumpen</a> har ström."
+    ],
     "Ta inte poolvatten till sår, tandborstning eller disk.",
     "Svider huden eller ögonen? Skölj med rent vatten och sluta använda det till kroppen.",
     "Är poolen inte skött på länge, grön eller nyss kemikaliebehandlad: använd vattnet bara till spolning.",
@@ -2123,7 +2131,7 @@
    "t": "Laga mat utan el",
    "s": "Säkrast möjliga sätt först",
    "q": "laga mat koka kök gasol spritkök trangia rödsprit induktion grill kamado pizzaugn bröd recept kaffe elavbrott strömavbrott",
-   "w": "Kol- och vedeldade grillar och ugnar används bara utomhus. Använd gasol- och spritkök ute så långt det går.",
+   "w": "Kol- och vedeldade grillar och ugnar används bara utomhus. Använd gasol- och spritkök ute.",
    "ol": [
     [
      "bil",
@@ -2412,6 +2420,10 @@
    "s": "Påse i stolen, strö och lock",
    "q": "toalett spola avlopp bajs kiss hink påse torrtoalett wc",
    "ol": [
+    [
+     "pump",
+     "Egen avloppspump och ingen el? <a href=\"#rad-pump\">Spola så lite som möjligt</a> och gå över till påse tidigt."
+    ],
     "Stiger vattnet i stolen eller golvbrunnen? Sluta spola och använda avloppet helt.",
     "Kissa: använd toaletten som vanligt, men lägg pappret i en hink med tätt lock.",
     "Bajsa: sätt en påse i toalettstolen eller i en hink. Använd helst en nedbrytbar påse.",
@@ -2420,7 +2432,14 @@
     "Följ kommunens besked om var påsarna ska lämnas."
    ],
    "ul": [
-    "Fungerar avloppet kan ni spola med en halv hink vatten, snabbt i stolen. Ta inte av dricksvattnet.",
+    [
+     "!pump",
+     "Fungerar avloppet kan ni spola med en halv hink vatten, snabbt i stolen. Ta inte av dricksvattnet."
+    ],
+    [
+     "pump",
+     "Spola med hink bara när avloppspumpen har ström. Ta inte av dricksvattnet."
+    ],
     "Det blir lätt stopp om många fortsätter använda toaletten utan att spola, särskilt i flerbostadshus.",
     "Utomhus: långt från vattendrag och där folk går. Gräv en grop och täck över ordentligt.",
     "Ha hemma: toalettpapper, våtservetter, handsprit, starka påsar, strö och en hink med tätt lock."
@@ -2442,6 +2461,44 @@
    "rel": [
     "hygien",
     "klader"
+   ]
+  },
+  {
+   "id": "pump",
+   "k": "Hälsa och hygien",
+   "t": "Egen avloppspump",
+   "s": "Står still utan el",
+   "q": "avloppspump avlopp pump pumpbrunn lta villapump stopp larm brunn full stiger",
+   "w": "Stiger vattnet i toalett eller golvbrunn? Sluta använda allt avlopp i huset.",
+   "ol": [
+    "Sluta duscha, tvätta och köra diskmaskin när strömmen går.",
+    "Spola så lite som möjligt. Allt vatten samlas i brunnen tills pumpen får ström.",
+    "Gå över till <a href=\"#rad-toa\">nödtoalett</a> tidigt, inte när det är fullt.",
+    "Diska i balja och slå ut disk- och tvättvatten ute, långt från brunnar och vattendrag.",
+    "När strömmen är tillbaka: kolla att pumpen går och att larmet slocknar innan ni spolar som vanligt."
+   ],
+   "ul": [
+    "Ta reda på i förväg vem som äger pumpen, ni eller kommunen, och vart ni ringer vid fel.",
+    "Fråga hur länge brunnen räcker utan el för ert hushåll.",
+    [
+     "bil",
+     "Kan pumpen gå på bilen? Bara om den har vanlig stickkontakt, effekten räcker och tillverkaren tillåter det. Fast inkoppling är ett jobb för elektriker."
+    ],
+    [
+     "pool",
+     "Poolvatten hjälper inte när pumpen står still. Det fyller brunnen fortare."
+    ],
+    "Öppna aldrig brunnen och gå aldrig ner i den. Gasen kan vara livsfarlig."
+   ],
+   "i": [],
+   "src": "Allmänna råd. Fråga kommunen eller tillverkaren om er pump",
+   "ok": 0,
+   "need": "pump",
+   "g": "Hygien",
+   "rel": [
+    "toa",
+    "hygien",
+    "pool"
    ]
   },
   {

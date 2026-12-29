@@ -77,6 +77,8 @@ nav{position:fixed;inset:auto 0 0;background:light-dark(#121314,#000);color:#eee
 .sk1{display:grid;grid-template-columns:1fr 64px;gap:12px;align-items:center}.sk1 svg{width:64px;height:64px}
 .skm{display:block;width:100%;max-width:520px;margin:12px auto 0;background:var(--card);border-radius:4px}.skm .r{fill:none;stroke:var(--line)}.skm .d{fill:var(--mute)}.skm .n{fill:var(--sig)}.skm text{fill:var(--mute);font-size:11px;font-weight:600;text-anchor:middle}.skm .nt{fill:#111;font-size:12px;font-weight:800}.skm .o{fill:var(--ink)}
 .skl{list-style:none;margin:0;padding:0}.skl li{display:grid;grid-template-columns:28px 1fr auto;gap:0 12px;padding:12px 0;border-bottom:1px solid var(--line)}.skl i{font-style:normal;width:26px;height:26px;border-radius:50%;background:var(--sig);color:#111;font-weight:800;font-size:14px;line-height:26px;text-align:center}.skl b{display:block;line-height:1.3}.skl .av{font-weight:800;text-align:right;white-space:nowrap}.skl .av span{display:block;font-weight:400;font-size:14px;color:var(--mute)}.skl .kn{grid-column:2/-1;display:flex;flex-wrap:wrap;gap:0 18px}.skl .kn>*{min-height:40px;display:inline-flex;align-items:center;font-weight:600;font-size:15px;text-decoration:underline;background:none;border:0;padding:0}
+.krb{display:block;margin:0 0 8px;text-decoration:none;border-left:6px solid var(--sig)}
+.kol{list-style:none;margin:0;padding:0}.kol li{display:grid;grid-template-columns:28px 1fr auto;gap:12px;align-items:center;padding:12px 0 12px 10px;border-bottom:1px solid var(--line);border-left:5px solid var(--line)}.kol .ok{border-left-color:var(--ok)}.kol .mid,.kol .u{border-left-color:var(--mid)}.kol .bad{border-left-color:var(--bad)}.kol input{width:26px;height:26px;min-height:0;margin:0;accent-color:var(--sig)}.kol b,.kol .small{display:block}.kol a{font-weight:800;min-height:44px;display:flex;align-items:center}.kol .bad .small{color:var(--bad);font-weight:700}
 </style>
 <div id="app"></div>
 <div id="toast" role="status" hidden></div>
@@ -88,7 +90,7 @@ const obj=x=>x&&typeof x==='object'&&!Array.isArray(x)?x:{},num=(x,lo,hi,d)=>x!=
 const kw=n=>String(Math.round(n*10)/10).replace('.',',');
 const kcal=n=>(n<1000?Math.round(n):Math.round(n/1000)*1000).toLocaleString('sv-SE');
 const KEY='beredskap-v1',VER='Version 6';
-const EQ=[['kamin','Kamin'],['vp','Frånluftsvärmepump'],['gasol','Gasolkök'],['sprit','Spritkök'],['induk','Lös induktionshäll'],['kamado','Kamado eller kolgrill'],['pizza','Vedeldad pizzaugn'],['filter','Vattenfilter, till exempel Sawyer'],['tabl','Vattenreningstabletter, till exempel Micropur']];
+const EQ=[['kamin','Kamin'],['vp','Frånluftsvärmepump'],['gasol','Gasolkök'],['sprit','Spritkök'],['induk','Lös induktionshäll'],['kamado','Kamado eller kolgrill'],['pizza','Vedeldad pizzaugn'],['filter','Vattenfilter, till exempel Sawyer'],['tabl','Vattenreningstabletter, till exempel Micropur'],['pump','Egen avloppspump'],['box','Frysbox i garaget']];
 const BT=[['wh','Wh',1],['ah18','Ah, 18 V',18],['ah12','Ah, 12 V',12],['mah','mAh, powerbank',.0037]];
 const ST=[['test','Testad'],['ags','Ägs'],['ver','Verifiera'],['plan','Planerad']];
 const KAT=['Energi','Vatten','Värme','Mat','Ljus','Kommunikation','Säkerhet','Verktyg','Mediciner','Övrigt'];
@@ -97,20 +99,24 @@ const MAT=[['pasta','Pasta','kg',3600],['ris','Ris','kg',3500],['havre','Havregr
 const VAT=[['h','Dricksvatten','liter'],['tab','Reningstabletter','tabletter']],TYP=k=>k==='Mat'?MAT:k==='Vatten'?VAT:[];
 const isD=x=>/^\d{4}-\d\d-\d\d$/.test(x),newId=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,8);
 const GOAL={pasta:15,ris:6,havre:12,mjol:20,musli:5,knacke:16,tortilla:6,nudlar:8,tomat:50,arts:16,kotts:16,tonfisk:30,makrill:20,mos:16,kokos:8,olja:8,notter:4,socker:3,nutella:12,choklad:16,kakor:16};
-const base={chk:{},phase:{},calc:{v:2,b:0,k:0,d:7,l:3,h:0,tab:0},car:{soc:80,save:30},hus:{bil:0,bilw:3600,bilnamn:'',tank:0,pool:0,p4:''},kont:[],pers:[],hem:{},inv:[],sol:{w:0,h:2},eff:75,mat:{},ved:{m3:0,sack:0,kg:0,dag:15},bra:{gas:0,gash:1,sprit:0,sprith:.5},rt:'vatten',it:'ut',sim:{d:14,el:true,va:true,bu:true,vin:true},pk:true,pl:[],
+const base={chk:{},phase:{},calc:{v:2,b:0,k:0,d:7,l:3,h:0,tab:0},car:{soc:80,save:30},hus:{bil:0,bilw:3600,bilnamn:'',tank:0,pool:0,p4:''},kont:[],pers:[],hem:{},inv:[],sol:{w:0,h:2},eff:75,mat:{},ved:{m3:0,sack:0,kg:0,dag:15},bra:{gas:0,gash:1,sprit:0,sprith:.5},rt:'vatten',it:'ut',sim:{d:14,el:true,va:true,bu:true,vin:true},pk:true,pl:[],plan:{},kris:{on:false,t:'',el:false,nat:false,vat:false,kall:false,g:0,kwh:1.5,dag:{}},
 dev:[{n:'LED-lampor',w:5,h:5,a:2},{n:'Radio',w:3,h:4,a:1},{n:'Telefon, en laddning',w:15,h:1,a:4},{n:'Lykta, en laddning',w:11,h:1,a:0}],
 cdev:[{n:'Kylskåp',w:40,h:24,a:1},{n:'Frys',w:35,h:24,a:1},{n:'Induktionshäll',w:2000,h:.5,a:1},{n:'Vattenkokare',w:2000,h:.5,a:1},{n:'LED-lampor',w:5,h:5,a:4},{n:'Telefoner och powerbanks',w:15,h:1,a:4},{n:'Router och fiberbox',w:20,h:6,a:0},{n:'Elelement',w:1000,h:10,a:0},{n:'Bilen själv',w:80,h:24,a:1}],
 cons:[{n:'Kattfoder, kg',l:0,v:.5},{n:'Kattsand, säckar',l:0,v:.5},{n:'Toalettpapper, rullar',l:0,v:8},{n:'Hushållspapper, rullar',l:0,v:2},{n:'Tvål och handsprit, flaskor',l:0,v:.5},{n:'Soppåsar',l:0,v:14},{n:'Våtservetter, paket',l:0,v:1},{n:'Diskmedel, flaskor',l:0,v:.3},{n:'Tandkräm, tuber',l:0,v:.25}]};
 const cleanHus=x=>{const o={...S.hus};for(const k of EQ.map(e=>e[0]))if(k in x)o[k]=!!x[k];for(const k of ['bil','bilw','tank','pool'])if(k in x)o[k]=num(x[k],0,k==='bil'?300:1e6,0);if('bilnamn' in x)o.bilnamn=String(x.bilnamn).slice(0,60);if('p4' in x)o.p4=String(x.p4).slice(0,60);return o};
 const LIM={v:[0,12],b:[0,12],k:[0,9],d:[1,120],l:[3,15],h:[0,2000],tab:[0,2000]};
 const cleanCalc=x=>{const o={...S.calc};for(const k in LIM)if(k in x)o[k]=num(x[k],...LIM[k],base.calc[k]);return o};
-const cleanInv=x=>{x=obj(x);let t=BT.some(b=>b[0]===x.t)?x.t:'wh',v=num(x.v,0,1e6,0);if(!('v' in x)&&x.wh)v=num(x.wh,0,1e6,0);const kat=KAT.includes(x.kat)?x.kat:(v?'Energi':'Övrigt');return{id:/^[a-z0-9]{6,24}$/.test(x.id)?x.id:newId(),n:String(x.n??'').slice(0,80),kat,m:TYP(kat).some(y=>y[0]===x.m)?x.m:'',a:num(x.a,0,1e6,1),bf:isD(x.bf)?x.bf:'',s:ST.some(s=>s[0]===x.s)?x.s:'ags',t,v,w:num(x.w,0,1e5,0),pl:String(x.pl??'').slice(0,80),int:num(x.int,0,60,0),sen:isD(x.sen)?x.sen:'',ant:String(x.ant??'').slice(0,300),pris:num(x.pris,0,1e6,0),prio:num(x.prio,1,3,2),ej:!!x.ej}};
+const cleanInv=x=>{x=obj(x);let t=BT.some(b=>b[0]===x.t)?x.t:'wh',v=num(x.v,0,1e6,0);if(!('v' in x)&&x.wh)v=num(x.wh,0,1e6,0);const kat=KAT.includes(x.kat)?x.kat:(v?'Energi':'Övrigt');return{id:typeof x.id==='string'&&/^[a-z0-9]{6,24}$/.test(x.id)?x.id:newId(),n:String(x.n??'').slice(0,80),kat,m:TYP(kat).some(y=>y[0]===x.m)?x.m:'',a:num(x.a,0,1e6,1),bf:isD(x.bf)?x.bf:'',s:ST.some(s=>s[0]===x.s)?x.s:'ags',t,v,w:num(x.w,0,1e5,0),pl:String(x.pl??'').slice(0,80),int:num(x.int,0,60,0),sen:isD(x.sen)?x.sen:'',ant:String(x.ant??'').slice(0,300),pris:num(x.pris,0,1e6,0),prio:num(x.prio,1,3,2),ej:!!x.ej}};
 const cleanRow=(x,k)=>{x=obj(x);const o={n:String(x.n??'').slice(0,60)};if(k==='cons'){o.l=num(x.l,0,1e5,0);o.v=num(x.v,0,1e4,0)}else{o.w=num(x.w,0,1e5,0);o.h=num(x.h,0,24,0);o.a=num(x.a,0,99,1)}return o};
+/* Vår plan: vad som är borta, egna överenskommelser */
+const KR=[['el','Strömmen'],['nat','Mobil eller internet'],['vat','Vattnet i kranen'],['kall','Det är kallt ute']];
+const PF=[['sam','Här samlas vi','Till exempel hemma'],['skola','Barnen: så kommer de hem','Vem hämtar, eller går de själva?'],['granne','Granne att gå till om ingen är hemma',''],['las','Så kommer alla in','Vem har nyckel eller kan koden? Skriv inte själva koden här.'],['slakt','Släkt som kommer till oss','Vem, och när ska de åka?'],['bort','Hit åker vi om huset inte går att bo i',''],['regel','Det här får oss att fylla på förrådet','']];
+const cleanPlan=x=>{x=obj(x);const o={};for(const f of PF)if(x[f[0]])o[f[0]]=String(x[f[0]]).slice(0,300);return o},isT=x=>/^\d{4}-\d\d-\d\dT\d\d:\d\d$/.test(x)&&!isNaN(new Date(x));
 /* sparade platser till skyddsrumskartan, SWEREF 99 TM */
 const cleanPl=l=>(Array.isArray(l)?l:[]).map(obj).filter(p=>p.x>2e5&&p.x<1e6&&p.y>6e6&&p.y<7.8e6).slice(0,20).map(p=>({n:String(p.n??'').slice(0,40)||'Sparad plats',x:Math.round(p.x),y:Math.round(p.y)}));
 let S;try{S=obj(JSON.parse(localStorage.getItem(KEY)||'{}'))}catch{S={}}
 function fix(){const o=S;S={...base,...o};S.calc={...base.calc,...obj(o.calc)};S.car={...base.car,...obj(o.car)};S.hus={...base.hus,...obj(o.hus)};S.sol={...base.sol,...obj(o.sol)};S.ved={...base.ved,...obj(o.ved)};S.bra={...base.bra,...obj(o.bra)};S.mat=obj(o.mat);S.hem=obj(o.hem);S.chk=obj(o.chk);S.phase=obj(o.phase);
-S.pl=cleanPl(o.pl);
+S.pl=cleanPl(o.pl);S.plan=cleanPlan(o.plan);{const k={...base.kris,...obj(o.kris)};for(const x of ['on',...KR.map(x=>x[0])])k[x]=!!k[x];k.t=isT(k.t)?k.t:'';k.on=k.on&&!!k.t;k.g=num(k.g,0,10,0);k.kwh=num(k.kwh,.1,50,1.5);k.dag=obj(k.dag);S.kris=k}
 for(const k of ['kont','pers'])S[k]=Array.isArray(o[k])?o[k].filter(y=>y&&typeof y==='object'):[];
 for(const k of ['dev','cdev','cons'])S[k]=Array.isArray(o[k])?o[k].map(y=>cleanRow(y,k)):base[k].map(y=>({...y}));
 S.inv=Array.isArray(o.inv)?o.inv.map(cleanInv):[];
@@ -137,8 +143,9 @@ const span=d=>!isFinite(d)?'Räcker':d<1?Math.round(d*24)+' timmar':d<10?kw(Math
 /* Finns varan i inventeringen gäller den. Annars gäller siffran i kalkylatorn. Aldrig båda, så att inget räknas dubbelt. */
 const got=k=>{const l=S.inv.filter(i=>i.m===k&&i.s!=='plan');return l.length?Math.round(l.reduce((n,i)=>n+i.a,0)*100)/100:null};
 const have=k=>got(k)??(k==='h'||k==='tab'?S.calc[k]:+S.mat[k]||0);
-const W=()=>{const c={...S.calc,h:have('h')},p=c.v+c.b,day=p*c.l+c.k*.25;return{p,h:c.h,day,days:day?c.h/day:0,need:Math.ceil(day*c.d)}};
-const F=()=>{const kc=MAT.reduce((t,m)=>t+have(m[0])*m[3],0),dk=S.calc.v*2200+S.calc.b*2000;return{kc,dk,days:dk?kc/dk:0}};
+const gx=()=>S.kris.on?S.kris.g:0;
+const W=()=>{const c={...S.calc,h:have('h')},p=c.v+c.b+gx(),day=p*c.l+c.k*.25;return{p,h:c.h,day,days:day?c.h/day:0,need:Math.ceil(day*c.d)}};
+const F=()=>{const kc=MAT.reduce((t,m)=>t+have(m[0])*m[3],0),dk=(S.calc.v+gx())*2200+S.calc.b*2000;return{kc,dk,days:dk?kc/dk:0}};
 const rw=(l,x)=>x.w*x.h*x.a,sumR=l=>S[l].reduce((t,x)=>t+rw(l,x),0);
 const CAR=()=>{const cap=(S.hus.bil||0)*1000*Math.max(0,S.car.soc-S.car.save)/100,use=sumR('cdev');return{cap,use,days:use?cap/use:0}};
 const BATS=()=>S.inv.filter(i=>i.v>0&&i.s!=='plan'&&iwh(i)>=1);
@@ -211,7 +218,7 @@ if(!f.kc)D.push(['Fyll i vad ni har i matförrådet','rakna-mat']);
 S.inv.filter(i=>i.s==='plan'&&i.prio===1).slice(0,3).forEach(i=>D.push([`Köp ${esc(i.n)}`,'inv-kop']));
 if(has('kamin')&&!v.kg)D.push(['Fyll i hur mycket ved ni har','rakna-ved']);
 return head('Översikt','',0,`<div class="brand">Hemberedskap</div><a class="gear" href="#inst">${svg('gear')}Inställningar</a>`)+`</div></header><main class="w">
-<section style="padding-top:4px"><div class="akut">${[['sc-strom','bolt','Strömavbrott'],['sc-brand','fire','Det brinner'],['sc-skadad','aid','Någon är skadad'],['scen','grid','Alla scenarier']].map(x=>`<a href="#${x[0]}">${svg(x[1])}${x[2]}</a>`).join('')}</div></section>
+<section style="padding-top:4px">${S.kris.on?`<a class="res krb" href="#plan"><strong>${krR()}</strong><p>Krisläge: ${krL()||'öppna planen'}. Se vad som gäller nu.</p></a>`:''}<div class="akut">${[['sc-strom','bolt','Strömavbrott'],['sc-brand','fire','Det brinner'],['sc-skadad','aid','Någon är skadad'],['scen','grid','Alla scenarier']].map(x=>`<a href="#${x[0]}">${svg(x[1])}${x[2]}</a>`).join('')}</div>${S.kris.on?'':'<a class="btn" href="#plan" style="width:100%;margin-top:8px">Vår plan och krisläge</a>'}</section>
 <section><h2>Så länge klarar ni er</h2><div class="tiles">${T.join('')}</div><div class="row"><a class="btn" href="#sim">Testa en kris</a></div></section>
 <section><h2>Att göra</h2>${D.length?`<ul class="todo">${D.map(d=>`<li><a class="${d[2]?'bad':''}" href="#${d[1]}">${d[0]}</a></li>`).join('')}</ul>`:'<p>Inget att göra just nu.</p>'}</section>
 <section><h2>Radio och nummer</h2>${radio()}${nums}</section>${install()}<p class="small" id="off" style="padding:8px 0 20px"></p></main>`}
@@ -221,7 +228,7 @@ const CN={vatten:'Vatten',mat:'Mat',bat:'Batterier',bil:'Bilen',ved:'Ved',bransl
 function scen(id){const s=sc(id);if(s.list)return head(s.t,s.p,['scen','Scenarier'])+`</div></header><main class="w">${grp(s.list.map(art).filter(Boolean),li,a=>a.k===OM[0][1]?a.g:'Mer hjälp')}<section>${nums}</section></main>`;
 const n=Math.min(S.phase[id]||0,s.f.length-1),f=s.f[n],ut=use(s.ut);
 return head(s.t,s.p,['scen','Scenarier'])+seg(s.f.map((x,i)=>[i,x[0]]),n,'ph')+`</div></header><main class="w"><section style="padding-top:4px"><ul class="chk">${f[1].map(x=>{if(!has(x[3]))return'';const k=`${id}-${x[4]}`;return`<li><label><input type="checkbox" data-c="${k}"${S.chk[k]?' checked':''}><span><b>${x[0]}</b>${x[1]||''}${S.hus.p4&&/P4/.test(x[0]+x[1])?` <i class="fq">${esc(S.hus.p4)}</i>`:''}</span></label>${lnk(x[2])}</li>`}).join('')}</ul><button class="btn" id="reset">Börja om listan</button></section>
-${ut.length?`<section><h2>Er utrustning</h2><ul class="bul">${ut.map(x=>`<li>${x}</li>`).join('')}</ul></section>`:''}${s.mis.length?`<section><h2>Vanliga misstag</h2><ul class="bul">${s.mis.map(x=>`<li>${x}</li>`).join('')}</ul></section>`:''}${s.calc?`<section><a class="btn p" href="#rakna-${s.calc}">Räkna: ${CN[s.calc]}</a></section>`:''}</main>`}
+${ut.length?`<section><h2>Er utrustning</h2><ul class="bul">${ut.map(x=>`<li>${x}</li>`).join('')}</ul></section>`:''}${s.mis.length?`<section><h2>Vanliga misstag</h2><ul class="bul">${s.mis.map(x=>`<li>${x}</li>`).join('')}</ul></section>`:''}${s.calc?`<section><a class="btn p" href="#rakna-${s.calc}">Räkna: ${CN[s.calc]}</a></section>`:''}${s.kr?`<section><h2>Varar det längre?</h2><p>${S.kris.on?'Krisläget är igång. Fortsätt där.':'Vår plan tar er vidare, steg för steg.'}</p><div class="row">${S.kris.on?'<a class="btn s" href="#plan">Öppna Vår plan</a>':`<button class="btn s" data-krst="${s.kr}">Starta krisläge</button>`}</div></section>`:''}</main>`}
 const grp=(L,f,g=x=>x.g||'')=>[...new Set(L.map(g))].map(k=>`<section>${k?`<h2>${k}</h2>`:''}<ul class="list">${L.filter(x=>g(x)===k).map(f).join('')}</ul></section>`).join('');
 let query='';
 const hb=()=>head('Handbok',`${AA().length} ämnen. Sök eller välj område.`)+`<input id="q" type="search" placeholder="Till exempel koka vatten" aria-label="Sök i handboken" autocomplete="off" value="${esc(query)}" style="margin-top:12px"></div></header><main class="w" id="out"></main>`;
@@ -238,6 +245,37 @@ return head(m?m[1]:'Alla ämnen',`${L.length} ${L.length===1?'ämne':'ämnen'}`,
 /* Se också: artikelns egna länkar (rel) och de scenarier som länkar till den. */
 const mer=a=>{const L=(a.rel||[]).map(art).filter(x=>x&&has(x.need)),C=SC.filter(s=>s.list?s.list.includes(a.id):s.f.some(f=>f[1].some(x=>x[2].split(',').includes(a.id)&&has(x[3])))),m=OM.find(x=>x[1]===a.k);
 return `${L.length?`<section><h2>Se också</h2><ul class="list">${L.map(li).join('')}</ul></section>`:''}${C.length?`<section><h2>Scenarier</h2><ul class="list">${C.map(scLi).join('')}</ul></section>`:''}<section><a class="btn" href="#omr-${m[0]}">Allt om ${m[1].toLowerCase()}</a></section>`};
+/* ---------- vår plan ----------
+PL = skeden från src/plan.json. Skedet följer klockan från S.kris.t. Villkor: utrustning, eller k:el|nat = något av dem är borta.
+Bockar sparas i S.chk som plan-<skede><nr>. De nollställs när krisläget startar, utom skedena Alltid och Vid varning. */
+const vis=c=>!c||c.split(',').every(x=>x.startsWith('k:')?!S.kris.on||x.slice(2).split('|').some(y=>S.kris[y]):has(x));
+const nuT=()=>{const d=new Date();return `${fmt(d)}T${p2(d.getHours())}:${p2(d.getMinutes())}`},krH=()=>Math.max(0,(Date.now()-new Date(S.kris.t))/36e5),krF=()=>{const h=krH();return h<1?2:h<24?3:h<168?4:5};
+let plS=null;const krL=()=>KR.filter(k=>S.kris[k[0]]).map(k=>({el:'el',nat:'mobil eller internet',vat:'vatten',kall:'kallt ute'})[k[0]]).join(', '),krR=()=>{const h=krH();return h<1?`${Math.floor(h*60)} min`:h<24?`${Math.floor(h)} tim`:`Dygn ${Math.floor(h/24)+1}`};
+/* Daglig kontroll: värden ur Beräkna. Gränserna är appens förslag, inte myndighetsråd. */
+function KOLL(){const w=W(),f=F(),v=VED(),R=[],q=(id,n,d,min,href,act,u)=>R.push({id,n,lvl:d===null?'u':d<min?'bad':d<min*2?'mid':'ok',v:d===null?'Fyll i':span(d),href,act:d===null?u:d<min?act:`Agera under ${min} dygn.`});
+q('vat','Dricksvatten',w.p?w.days:null,3,'rakna-vatten','Hämta nödvatten i dag.','Hur många liter har ni?');
+if(has('kamin')&&S.kris.kall)q('ved','Torr ved',v.kg?v.days:null,5,'rakna-ved','Elda i ett rum och ordna annan värme.','Hur mycket ved har ni?');
+q('mat','Mat',f.kc?f.days:null,5,'rakna-mat','Minska, fyll på eller ta hjälp.','Vad finns hemma?');
+if(S.hus.bil){const s=+S.car.soc,m=+S.car.save;R.push({id:'bil',n:'Bilen',v:`${s} %`,lvl:s<=m?'bad':s<=m+15?'mid':'ok',href:'rakna-bil',act:s<=m?'Sluta ta el från bilen. Resten behövs till körning.':`Sluta ta el vid ${m} %.`})}
+R.push({id:'alla',n:'Hur mår alla?',v:'',lvl:'',act:'Sjuk, frusen eller utan medicin? Ring 1177, eller 112 om det är akut.'});return R}
+const kwD=()=>S.hus.bil&&S.kris.kwh?Math.max(0,S.hus.bil*(S.car.soc-S.car.save)/100/S.kris.kwh):0;
+const kwT=()=>`Bilen räcker <b>${span(kwD())}</b>, från ${S.car.soc} ner till ${S.car.save} %.`;
+const pli=(f,x)=>{const k=`plan-${f.id}${x[4]}`;return vis(x[3])?`<li><label><input type="checkbox" data-c="${k}"${S.chk[k]?' checked':''}><span><b>${x[0]}</b>${x[1]||''}${S.hus.p4&&/P4/.test(x[0]+x[1])?` <i class="fq">${esc(S.hus.p4)}</i>`:''}</span></label>${lnk(x[2])}</li>`:''};
+function plan(){const K=S.kris,n=plS??(K.on?krF():0),f=PL[n],box=KR.map(k=>`<label class="ap"><input type="checkbox" id="kr${k[0]}" data-kr="${k[0]}"${K[k[0]]?' checked':''}><span>${k[1]}</span><span></span></label>`).join('');
+const dg=K.dag.d===td()?obj(K.dag.c):{};
+const top=K.on?`<section style="padding-top:4px"><div class="res" style="margin-top:0"><strong>${krR()}</strong><p>${krL()?`Läget: ${krL()}.`:'Kryssa i vad som är borta under Ändra läget.'} Började ${sv(K.t.slice(0,10))} kl. ${K.t.slice(11)}.</p></div>
+<details class="inv" id="krd"${plO?' open':''}><summary><b>Ändra läget</b><span>${gx()?`${W().p} personer`:''}</span></summary><div class="in">${box}<label class="f"><span>När började det?</span><input type="datetime-local" id="krt" value="${K.t}" max="${nuT()}"></label><div class="step"><span>Extra vuxna hos oss</span><button data-krg="-1" aria-label="Minska extra vuxna">−</button><output>${K.g}</output><button data-krg="1" aria-label="Öka extra vuxna">+</button></div><div class="row"><button class="btn" id="krslut">Avsluta krisläget</button></div></div></details></section>`
+:`<section style="padding-top:4px"><h2>Har något hänt?</h2><p>Kryssa i vad som är borta. Då visar appen bara det som gäller nu.</p>${box}<div class="row"><button class="btn s" id="krstart" style="width:100%">Starta krisläge</button></div></section>`;
+const dag=K.on&&krH()>=12?`<section><h2>Daglig kontroll</h2><ul class="kol">${KOLL().map(x=>`<li class="${x.lvl}"><input type="checkbox" id="kd${x.id}" data-kd="${x.id}" aria-label="${x.n}: klar i dag"${dg[x.id]?' checked':''}><div><b>${x.n}</b><span class="small">${x.act}</span></div>${x.href?`<a href="#${x.href}">${x.v}</a>`:'<span></span>'}</li>`).join('')}</ul><p class="small" style="margin-top:8px">Uppdatera siffrorna genom att trycka på dem. Bockarna börjar om varje dygn. Gränserna är förslag.</p></section>`:'';
+return head('Vår plan',K.on?'':'Samma grund för alla händelser. Scenarierna lägger till det som är speciellt.',['hem','Översikt'])+`</div></header><main class="w">${top}${dag}
+<section><h2>Steg för steg</h2>${seg(PL.map((x,i)=>[i,x.t]),n,'pf')}<p class="small" style="margin-top:10px">${f.s}${K.on&&n===krF()?' Ni är här nu.':''}</p><ul class="chk">${f.p.map(x=>pli(f,x)).join('')}</ul></section>
+${S.hus.bil?`<section><h2>Bilpass</h2><p class="warn">Koppla apparaterna direkt till bilens adapter, aldrig till ett vägguttag i huset. Elda aldrig med gasol, sprit, kol eller ved i garaget.</p><div class="art"><ol>${use(BP).map(x=>`<li>${x}</li>`).join('')}</ol></div><p class="small">Högst ${S.hus.bilw.toLocaleString('sv-SE')} W samtidigt. Två pass om dagen räcker för mat och laddning${has('box')?', men inte för frysboxen':''}.</p><label class="f"><span>Bilen lämnar per dygn, kWh</span><input id="krkwh" type="number" inputmode="decimal" min="0.1" step="0.1" value="${K.kwh}"></label><p id="krkw">${kwT()}</p><p class="small">Jämför bilens procent före och efter ett pass, så får ni er egen siffra. <a href="#rakna-bil">Ändra laddning och lägsta nivå</a></p></section>`:''}
+<section><h2>När vi lämnar huset</h2><p>Vi stannar hemma så länge det går. Vi åker om:</p><ul class="bul">${UT.map(x=>`<li>${x}</li>`).join('')}</ul><a class="more" href="#sc-utrym">Scenario: ${sc('utrym').t}</a></section>
+<section><h2>Det har vi bestämt</h2><p class="small">Sparas bara i telefonen och i er säkerhetskopia. Kommer med på utskriften.</p>${PF.map(x=>`<label class="f"><span>${x[1]}</span><textarea id="pf${x[0]}" data-pt="${x[0]}" rows="2" maxlength="300" placeholder="${x[2]}">${esc(S.plan[x[0]])}</textarea></label>`).join('')}</section>
+<section><div class="row"><a class="btn" href="#utskrift">Skriv ut planen</a><a class="btn" href="#sim">Testa en kris</a></div></section></main>`}
+let plO=false;
+function krStart(l){const o=S.kris,c={...S.chk};if(l)S.kris={...o,[l]:true};if(!KR.some(k=>S.kris[k[0]])){toast('Kryssa i minst en sak först.');return}
+S.kris={...S.kris,on:true,t:nuT(),dag:{}};for(const k in S.chk)if(/^plan-[tdel]\d/.test(k))delete S.chk[k];plS=null;plO=false;save();if(location.hash==='#plan'){show();}else{fwd=true;location.hash='plan'}toast('Krisläget är igång.',()=>{S.kris=o;S.chk=c})}
 /* ---------- skyddsrum ----------
 skyddsrum.txt läses först när sidan öppnas. Första raden är JSON (datum, norr, antal, orter), sedan x;y;platser;namn;begränsning;antal.
 Läget räknas i SWEREF 99 TM (meter), så avståndet är vanlig geometri. Positionen lämnar aldrig telefonen. */
@@ -337,22 +375,25 @@ const C1=(id,n)=>{const s=sc(id);return bl(s.t,s.f.slice(0,n).map(f=>`<h3>${f[0]
 const K=S.kont.filter(k=>k.n||k.t).slice(0,10),P=S.hem?HEM.map((h,i)=>[h,S.hem[i]]).filter(x=>x[1]&&x[0]!=='Kontanter'):[];
 const pk=S.pk?(K.length?bl('Våra kontakter',`<ul>${K.map(k=>`<li><b>${esc(k.n)}</b> ${esc(k.t)}${k.o?`, ${esc(k.o)}`:''}</li>`).join('')}</ul>`):'')+(P.length?bl('Var finns det?',`<ul>${P.map(x=>`<li><b>${x[0]}:</b> ${esc(x[1])}</li>`).join('')}</ul>`):''):'';
 const nr=bl('Radio och nummer',`<p class="v">${S.hus.p4?esc(S.hus.p4):'P4, Sveriges Radio: _________ MHz'}</p><ul>${NUM.map(n=>`<li><b>${n[1]}</b> ${n[2]}</li>`).join('')}</ul>`);
-return[['Liv och hälsa',nr+A1('hlr')+A1('hlrb')+A1('sida')+A1('blod')+A1('hals')+A1('brand')],['Avbrott och utrymning',C1('strom',2)+C1('vatten',2)+C1('utrym',3)+pk]].map((x,i)=>`<div class="a4"><h1>${x[0]}</h1><div class="col">${x[1]}</div></div>`)}
-const utskrift=()=>head('Skriv ut','Två A4-sidor att ha på papper när telefonen är urladdad.',['scen','Scenarier'])+`</div></header><main class="w"><section class="np"><label class="ap"><input type="checkbox" id="pk"${S.pk?' checked':''}><span>Ta med kontakter och var saker finns</span><span></span></label><div class="row"><button class="btn p" id="print">Skriv ut</button><button class="btn" id="pfile">Dela som fil</button></div><p class="small" style="margin-top:8px">Öppnas ingen utskrift? Dela sidorna som fil och skriv ut därifrån. Mediciner och var kontanter finns skrivs aldrig ut.</p></section><section id="pp"><style>${PCSS}</style>${pages().map(p=>`<div class="pw">${p}</div>`).join('')}</section></main>`;
+const PV=PF.filter(x=>S.plan[x[0]]),V1=[2,3,4,5].map(i=>bl(PL[i].t,`<ul class="b">${PL[i].p.filter(x=>x[3].split(',').every(c=>!c||c.startsWith('k:')||has(c))).map(x=>`<li><b>${x[0]}${/[?]$/.test(x[0])?'':'.'}</b> ${x[1].replace(' längre ner','')}</li>`).join('')}</ul>`)).join('');
+const GR=(S.hus.bil?bl('Bilpass',`<p class="v">Koppla direkt till bilens adapter, aldrig till ett vägguttag i huset.</p><ol>${use(BP).map(x=>`<li>${x}</li>`).join('')}</ol>`):'')+bl('Kontrollera varje dag',`<ul class="b"><li>Dricksvatten för mindre än 3 dygn: hämta nödvatten.</li>${has('kamin')?'<li>Ved för mindre än 5 dygn: elda i ett rum.</li>':''}<li>Mat för mindre än 5 dygn: minska eller fyll på.</li>${S.hus.bil?`<li>Bilen på ${S.car.save} %: sluta ta el.</li>`:''}<li>Hur mår alla?</li></ul>`)+bl('Vi lämnar huset om',`<ul>${UT.map(x=>`<li>${x}</li>`).join('')}</ul>`)+(S.pk&&PV.length?bl('Det har vi bestämt',`<ul>${PV.map(x=>`<li><b>${x[1]}:</b> ${esc(S.plan[x[0]])}</li>`).join('')}</ul>`):'');
+return[['Vår plan',V1+GR],['Liv och hälsa',nr+A1('hlr')+A1('hlrb')+A1('sida')+A1('blod')+A1('hals')+A1('brand')],['Avbrott och utrymning',C1('strom',2)+C1('vatten',2)+C1('utrym',3)+pk]].map((x,i)=>`<div class="a4"><h1>${x[0]}</h1><div class="col">${x[1]}</div></div>`)}
+const utskrift=()=>head('Skriv ut','Tre A4-sidor att ha på papper när telefonen är urladdad.',['scen','Scenarier'])+`</div></header><main class="w"><section class="np"><label class="ap"><input type="checkbox" id="pk"${S.pk?' checked':''}><span>Ta med kontakter, var saker finns och det ni har bestämt</span><span></span></label><div class="row"><button class="btn p" id="print">Skriv ut</button><button class="btn" id="pfile">Dela som fil</button></div><p class="small" style="margin-top:8px">Öppnas ingen utskrift? Dela sidorna som fil och skriv ut därifrån. Mediciner och var kontanter finns skrivs aldrig ut.</p></section><section id="pp"><style>${PCSS}</style>${pages().map(p=>`<div class="pw">${p}</div>`).join('')}</section></main>`;
 /* mäter i verklig storlek och krymper texten i steg om 0,25 punkter */
 function fit(){const L=[...document.querySelectorAll('.a4')];for(const a of L){const c=a.querySelector('.col');let z=11;do{a.style.fontSize=z+'pt';c.style.height=a.clientHeight-c.offsetTop+a.offsetTop-2+'px';z-=.25}while(c.scrollWidth>c.clientWidth+1&&z>=6);
 const w=a.parentNode,k=Math.min(1,w.clientWidth/a.offsetWidth);a.style.transform=`scale(${k})`;w.style.height=a.offsetHeight*k+'px'}}
 async function give(f,ok,no){if(navigator.canShare?.({files:[f]})){try{await navigator.share({files:[f]});return ok('delad')}catch(e){if(e.name!=='AbortError')toast(no)}}else{const a=document.createElement('a');a.href=URL.createObjectURL(f);a.download=f.name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),9000);ok('nedladdad')}}
 /* inställningar */
-const pack=()=>JSON.stringify({beredskap:1,hus:S.hus,calc:S.calc,car:S.car,kont:S.kont,pers:S.pers,hem:S.hem,inv:S.inv,sol:S.sol,eff:S.eff,dev:S.dev,cdev:S.cdev,mat:S.mat,ved:S.ved,bra:S.bra,cons:S.cons,chk:S.chk,phase:S.phase,pl:S.pl});
+const pack=()=>JSON.stringify({beredskap:1,hus:S.hus,calc:S.calc,car:S.car,kont:S.kont,pers:S.pers,hem:S.hem,inv:S.inv,sol:S.sol,eff:S.eff,dev:S.dev,cdev:S.cdev,mat:S.mat,ved:S.ved,bra:S.bra,cons:S.cons,chk:S.chk,phase:S.phase,pl:S.pl,plan:S.plan});
 /* Samma sak = samma id, annars samma namn och datum, annars samma namn om den ena saknar datum. Fält som saknas i kopian behålls. */
 function mergeInv(old,inn){const cur=old.map(i=>({...i})),used=new Set(),raw=inn.map(obj);
 const nm=z=>String(z.n??'').slice(0,80).toLowerCase(),ids=new Set(cur.map(i=>i.id)),pick=new Map();
-const T=[(c,z)=>c.id===z.id,(c,z)=>c.n.toLowerCase()===nm(z)&&c.bf===(z.bf||''),(c,z)=>c.n.toLowerCase()===nm(z)&&(!c.bf||!z.bf)];
+const T=[(c,z)=>!!z.id&&c.id===z.id,(c,z)=>c.n.toLowerCase()===nm(z)&&c.bf===(z.bf||''),(c,z)=>c.n.toLowerCase()===nm(z)&&(!c.bf||!z.bf)];
 T.forEach((f,k)=>raw.forEach((z,q)=>{if(pick.has(q)||(k&&ids.has(z.id)))return;const j=cur.findIndex((c,j)=>!used.has(j)&&f(c,z));if(j>=0){used.add(j);pick.set(q,j)}}));
 raw.forEach((z,q)=>{const y={...z};if(y.wh&&!('v' in y)){y.v=y.wh;y.t='wh'}if(pick.has(q))cur[pick.get(q)]=cleanInv({...cur[pick.get(q)],...y});else cur.push(cleanInv(y))});return cur}
 function load(txt){try{const x=obj(JSON.parse(txt.trim().replace(/[\u201c\u201d]/g,'"')));if(!x.beredskap)throw 0;const old=JSON.stringify(S),o=JSON.parse(old);
 if(x.hus)S.hus=cleanHus(obj(x.hus));if(x.calc)S.calc=cleanCalc(obj(x.calc));const n={...S};for(const k of ['car','kont','pers','hem','sol','eff','dev','cdev','mat','ved','bra','cons','chk','phase','bat'])if(k in x)n[k]=k==='hem'||k==='mat'||k==='car'||k==='sol'||k==='ved'||k==='bra'||k==='chk'||k==='phase'?{...obj(S[k]),...obj(x[k])}:x[k];
+if(x.plan)n.plan={...S.plan,...cleanPlan(x.plan)};
 if(Array.isArray(x.pl)){const p=cleanPl(x.pl);n.pl=[...S.pl.filter(q=>!p.some(z=>z.n===q.n)),...p]}
 if(Array.isArray(x.inv))n.inv=mergeInv(S.inv,x.inv);const ny=!hasData();
 S=n;fix();if(ny)S.bak=td();save();show(1);toast('Uppgifterna är inlästa.',()=>{S=o;fix()})}catch{toast('Det här är ingen kopia från appen. Välj rätt fil eller kopiera hela texten.')}}
@@ -368,12 +409,14 @@ if(h.startsWith('sc-')&&sc(h.slice(3))){html=scen(h.slice(3));tab='scen';via=fro
 else if(h.startsWith('rad-')&&(a=art(h.slice(4)))){html=head(a.t,a.s,from)+`</div></header><main class="w"><section>${body(a)}</section>${mer(a)}</main>`;tab=from[0].startsWith('sc-')?'scen':'hb';via=[h,a.t]}
 else if(h==='omr-alla'||h.startsWith('omr-')&&OM.some(m=>m[0]===h.slice(4))){html=omrade(h.slice(4));tab='hb';from=[h,OM.find(m=>m[0]===h.slice(4))?.[1]||'Alla ämnen']}
 else if(h==='skydd'){html=skydd();tab=via[0].startsWith('sc-')?'scen':'hb'}
-else{const V={hem:oversikt,scen:scenList,hb,inv,rakna,inst,sim,utskrift};if(!V[h])h='hem';html=V[h]();tab={inst:'hem',sim:'rakna',utskrift:'scen'}[h]||h;if(h==='sim')from=['sim','Testa en kris'];if(h==='hb')from=['hb','Handbok'];if(h==='hem'||h==='inst')from=['hem','Översikt']}
+else{const V={hem:oversikt,scen:scenList,hb,inv,rakna,inst,sim,utskrift,plan};if(!V[h])h='hem';html=V[h]();tab={inst:'hem',sim:'rakna',utskrift:'scen',plan:'hem'}[h]||h;if(h==='plan')via=from=['plan','Vår plan'];if(h==='sim')from=['sim','Testa en kris'];if(h==='hb')from=['hb','Handbok'];if(h==='hem'||h==='inst')from=['hem','Översikt']}
 $('#app').innerHTML=html;offText();if(h==='hb')results();if(h==='skydd')skRun();if(h==='utskrift')fit();calc();
 $('#nav').innerHTML=[['hem','home','Översikt'],['scen','bolt','Scenarier'],['hb','book','Handbok'],['inv','box','Inventering'],['rakna','calc','Beräkna']].map(n=>`<a href="#${n[0]}"${tab===n[0]?' aria-current="page"':''}>${svg(n[1])}<span>${n[2]}</span>${n[0]==='inv'&&attN()?`<b class="dot">${attN()}</b>`:''}</a>`).join('');document.querySelectorAll('.seg').forEach(s=>{const c=s.querySelector('[aria-pressed=true]');if(c)s.scrollLeft=c.offsetLeft-s.offsetLeft-16});if(!keep)scrollTo(0,0);else scrollTo(0,y)}
 /* Bakåt i appen eller telefonen tar tillbaka till samma plats i listan. Länkar framåt börjar högst upp. */
 const pos={};let fwd=false;
 document.addEventListener('click',e=>{if(e.target.closest('a[href^="#"]:not(.back),[data-om]')){pos[location.hash]=scrollY;fwd=true}},true);
+/* tiden går medan appen ligger i bakgrunden */
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&S.kris.on&&['','#hem','#plan'].includes(location.hash)&&!/INPUT|TEXTAREA/.test(document.activeElement?.tagName))show(1)});
 addEventListener('hashchange',()=>{const y=fwd?0:pos[location.hash]||0;fwd=false;show();if(y)scrollTo(0,y)});addEventListener('resize',()=>{if(location.hash==='#utskrift')fit()});
 document.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
 if(d.ph!==undefined){S.phase[location.hash.slice(4)]=+d.ph;save();show(1)}
@@ -381,6 +424,11 @@ else if(d.simd){S.sim.d=+d.simd;save();show(1)}
 else if(d.simbuy){const x=SIM().R.find(y=>y.id===d.simbuy)?.buy;if(!x)return;const it=S.inv.find(i=>i.s==='plan'&&i.n===x.n);if(it){const o=it.a;it.a=x.a||1;save();show(1);toast('Finns redan i inköpslistan. Mängden är uppdaterad.',()=>it.a=o)}else{const y=cleanInv({...x,s:'plan',prio:1});S.inv.push(y);save();show(1);toast('Tillagt i inköpslistan.',()=>S.inv.splice(S.inv.indexOf(y),1))}}
 else if(b.id==='print')print()
 else if(b.id==='pfile'){const h=[...document.querySelectorAll('.a4')].map(a=>{const c=a.cloneNode(true);c.style.transform='';return c.outerHTML}).join('');give(new File([`<!DOCTYPE html><html lang="sv"><meta charset="utf-8"><title>Hemberedskap</title><style>@page{size:A4;margin:15mm}body{margin:0}*{box-sizing:border-box}.a4+.a4{break-before:page}${PCSS}</style>${h}</html>`],'hemberedskap-utskrift.html',{type:'text/html'}),x=>toast(`Filen är ${x}.`),'Filen kunde inte delas.')}
+else if(d.pf){plS=S.kris.on&&+d.pf===krF()?null:+d.pf;show(1)}
+else if(b.id==='krstart')krStart()
+else if(d.krst)krStart(d.krst)
+else if(d.krg){S.kris.g=num(S.kris.g+ +d.krg,0,10,0);save();show(1);$(`[data-krg="${d.krg}"]`)?.focus({preventScroll:true})}
+else if(b.id==='krslut'){const o=S.kris;S.kris={...base.kris,kwh:o.kwh};plS=null;plO=false;save();show();toast('Krisläget är avslutat.',()=>{S.kris=o})}
 else if(b.id==='skgps')skGps()
 else if(d.sko){const o=SK.orter[+d.sko];skSet({n:o[0],x:o[1],y:o[2]})}
 else if(d.skp){const p=S.pl[+d.skp];if(p)skSet({...p,i:+d.skp})}
@@ -413,8 +461,11 @@ else if(b.id==='matclear'){const o={...S.mat};S.mat={};save();show(1);toast('Lis
 else if(b.id==='copy'){try{await navigator.clipboard.writeText(pack());S.bak=td();save();show(1);toast('Kopierat. Klistra in texten där den sparas, till exempel i en anteckning.')}catch{toast('Kopieringen stoppades av telefonen. Försök igen.')}}
 else if(b.id==='file')give(new File([pack()],`beredskap-${td()}.txt`,{type:'text/plain'}),x=>{S.bak=td();save();show(1);toast(`Kopian är ${x}.`)},'Kopian kunde inte delas. Använd Kopiera som text.')
 else if(b.id==='imp')load($('#paste').value)});
-document.addEventListener('toggle',e=>{const t=e.target;if(t.matches?.('details.inv'))openInv=t.open?+t.dataset.i:openInv===+t.dataset.i?-1:openInv},true);
+document.addEventListener('toggle',e=>{const t=e.target;if(t.id==='krd')plO=t.open;else if(t.matches?.('details.inv'))openInv=t.open?+t.dataset.i:openInv===+t.dataset.i?-1:openInv},true);
 document.addEventListener('change',async e=>{const t=e.target;if(t.id==='pick'&&t.files[0])load(await t.files[0].text());else if(t.dataset.sim){S.sim[t.dataset.sim]=t.checked;const id=t.id;save();show(1);document.getElementById(id)?.focus({preventScroll:true})}
+else if(t.dataset.kr){S.kris[t.dataset.kr]=t.checked;const id=t.id;save();if(S.kris.on){show(1);document.getElementById(id)?.focus({preventScroll:true})}}
+else if(t.dataset.kd){const c=S.kris.dag.d===td()?obj(S.kris.dag.c):{};c[t.dataset.kd]=t.checked;S.kris.dag={d:td(),c};save()}
+else if(t.id==='krt'){if(isT(t.value)&&new Date(t.value)<=new Date()){S.kris.t=t.value;plS=null;save()}else toast('Välj en tid som redan har varit.');show(1)}
 else if(t.id==='pk'){S.pk=t.checked;save();show(1)}
 else if(t.dataset.inv!==undefined){openInv=+t.dataset.inv;
 if(t.tagName==='SELECT'){const id=t.id;show(1);document.getElementById(id)?.focus({preventScroll:true})}
@@ -431,6 +482,8 @@ if(d.mat){S.mat[d.mat]=num(t.value,0,1e5,0);save();calc();return}
 if(d.ved){S.ved[d.ved]=num(t.value,0,1e5,0);save();calc();return}
 if(d.bra){S.bra[d.bra]=num(t.value,0,1e4,0);save();calc();return}
 if(d.hus){S.hus=cleanHus({[d.hus]:t.type==='checkbox'?t.checked:t.type==='number'?+t.value:t.value});save();calc();return}
+if(d.pt){S.plan[d.pt]=t.value.slice(0,300);save();return}
+if(t.id==='krkwh'){S.kris.kwh=num(t.value,.1,50,S.kris.kwh);save();$('#krkw').innerHTML=kwT();return}
 if(d.c){S.chk[d.c]=t.checked;save();return}
 if(d.g){S[d.g][d.i][d.k]=t.value;save();return}
 if(d.h){S.hem[d.h]=t.value;save();return}

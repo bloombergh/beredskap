@@ -1,0 +1,470 @@
+{
+ "PL": [
+  {
+   "t": "Alltid",
+   "s": "Gör det här nu, medan allt fungerar.",
+   "id": "a",
+   "p": [
+    [
+     "Fyll vattendunkarna och håll dem fyllda",
+     "Räkna med minst 3 liter per person och dygn. Strömmen går oftast utan förvarning.",
+     "lagra",
+     "",
+     "1"
+    ],
+    [
+     "Kom överens om var ni samlas och vem barnen går till",
+     "Skriv in det längre ner på sidan.",
+     "",
+     "",
+     "2"
+    ],
+    [
+     "Se till att alla kommer in utan mobil och internet",
+     "Vanlig nyckel eller kod. Har låset batteri: byt det varje år och kolla om det går att nödmata utifrån.",
+     "",
+     "",
+     "3"
+    ],
+    [
+     "Ha medicin för en månad hemma",
+     "Hämta ut i god tid, om receptet tillåter det.",
+     "med",
+     "",
+     "4"
+    ],
+    [
+     "Ha mat för minst två veckor",
+     "Sådant ni redan äter. Använd det äldsta först.",
+     "forrad",
+     "",
+     "5"
+    ],
+    [
+     "Ha torr ved inomhus eller under tak",
+     "",
+     "eldstad",
+     "kamin",
+     "6"
+    ],
+    [
+     "Ladda bilen innan den når er lägsta nivå",
+     "",
+     "",
+     "bil",
+     "7"
+    ],
+    [
+     "Ta reda på hur avloppspumpen är ansluten",
+     "Vem äger den, och hur länge räcker brunnen utan el?",
+     "pump",
+     "pump",
+     "8"
+    ],
+    [
+     "Öva på att öppna garageporten för hand",
+     "",
+     "",
+     "",
+     "9"
+    ],
+    [
+     "Ha kontanter, nummer och planen på papper",
+     "",
+     "kontant",
+     "",
+     "10"
+    ]
+   ]
+  },
+  {
+   "t": "Vid varning",
+   "s": "Oväder på väg, eller myndigheter som skärper sina råd.",
+   "id": "v",
+   "p": [
+    [
+     "Ladda telefoner, powerbanks, lampor och verktygsbatterier",
+     "",
+     "ljus",
+     "",
+     "1"
+    ],
+    [
+     "Ladda bilen fullt",
+     "",
+     "",
+     "bil",
+     "2"
+    ],
+    [
+     "Fyll alla dunkar och extra kärl med kranvatten",
+     "Badkarsvatten räcker till hygien, inte till dryck.",
+     "lagra",
+     "",
+     "3"
+    ],
+    [
+     "Ta in ved för flera dagar",
+     "",
+     "",
+     "kamin",
+     "4"
+    ],
+    [
+     "Kontrollera medicin, mat och kattmat",
+     "",
+     "med",
+     "katt",
+     "5"
+    ],
+    [
+     "Kontrollera medicin och mat",
+     "",
+     "med",
+     "!katt",
+     "6"
+    ],
+    [
+     "Fyll på till fyra veckor om det är lugnt att handla",
+     "Köp mer av det ni redan äter. Stanna hemma om det är oroligt.",
+     "",
+     "",
+     "7"
+    ],
+    [
+     "Hör av er till släkt som ska komma till er",
+     "Den som ska resa bör åka tidigt.",
+     "",
+     "",
+     "8"
+    ]
+   ]
+  },
+  {
+   "t": "Första timmen",
+   "s": "Säkra vatten, folk och information.",
+   "id": "t",
+   "p": [
+    [
+     "Är någon i fara? Ring 112",
+     "",
+     "tele",
+     "",
+     "1"
+    ],
+    [
+     "Fyll dunkar och kärl med dricksvatten",
+     "Medan det finns tryck kvar i kranen.",
+     "lagra",
+     "k:el|vat",
+     "2"
+    ],
+    [
+     "Sms:a familjen: Hem nu",
+     "Mobilnätet kan sluta fungera inom några timmar.",
+     "mobil",
+     "",
+     "3"
+    ],
+    [
+     "Lyssna på Sveriges Radio P4",
+     "Batteriradio eller bilradion.",
+     "vma",
+     "",
+     "4"
+    ],
+    [
+     "Kolla om det bara är hos er",
+     "Säkringar, router och hos grannen.",
+     "",
+     "k:el|nat",
+     "5"
+    ],
+    [
+     "Stäng av spis, plattor och strykjärn",
+     "",
+     "",
+     "k:el",
+     "6"
+    ],
+    [
+     "Håll kyl och frys stängda",
+     "Skriv upp när strömmen gick.",
+     "kyl",
+     "k:el",
+     "7"
+    ],
+    [
+     "Spola så lite som möjligt",
+     "Avloppspumpen står still. När brunnen är full kan avloppet stiga i huset.",
+     "pump",
+     "pump,k:el",
+     "8"
+    ],
+    [
+     "Sätt telefonerna i lågströmsläge",
+     "",
+     "",
+     "k:el|nat",
+     "9"
+    ],
+    [
+     "Tänd kaminen och stäng dörrarna till kalla rum",
+     "",
+     "eldstad",
+     "kamin,k:kall",
+     "10"
+    ]
+   ]
+  },
+  {
+   "t": "Första dygnet",
+   "s": "Ställ om hemma. Ta det lugnt.",
+   "id": "d",
+   "p": [
+    [
+     "Samlas i ett rum",
+     "Filtar för fönstren, varma kläder och sovplatser på golvet eller i soffan.",
+     "sova",
+     "k:kall",
+     "1"
+    ],
+    [
+     "Ät från kylen först, sedan frysen",
+     "",
+     "kyl",
+     "k:el",
+     "2"
+    ],
+    [
+     "Gör i ordning nödtoaletten",
+     "Påse, strö och en hink med lock.",
+     "toa",
+     "k:el|vat",
+     "3"
+    ],
+    [
+     "Ställ fram lampor och powerbanks",
+     "",
+     "ljus",
+     "k:el",
+     "4"
+    ],
+    [
+     "Använd bilen bara till matlagning och laddning",
+     "Se Bilpass längre ner.",
+     "",
+     "bil,k:el",
+     "5"
+    ],
+    [
+     "Laga mat på gasol- eller spritkök",
+     "Bara utomhus.",
+     "laga",
+     "!bil,k:el",
+     "6"
+    ],
+    [
+     "Bestäm tider då telefonerna är på",
+     "Till exempel varje hel timme.",
+     "",
+     "k:nat",
+     "7"
+    ],
+    [
+     "Ta fram kontanterna",
+     "",
+     "kontant",
+     "k:el|nat",
+     "8"
+    ],
+    [
+     "Titta till grannarna",
+     "",
+     "granne",
+     "",
+     "9"
+    ],
+    [
+     "Släck levande ljus innan ni somnar",
+     "",
+     "brandkoll",
+     "k:el",
+     "10"
+    ]
+   ]
+  },
+  {
+   "t": "Dygn 2–7",
+   "s": "Fasta rutiner sparar både kraft och förråd.",
+   "id": "e",
+   "p": [
+    [
+     "Kör två bilpass om dagen",
+     "Morgon och kväll. Stäng av bilens eluttag däremellan.",
+     "",
+     "bil,k:el",
+     "1"
+    ],
+    [
+     "Hämta vatten där kommunen delar ut det",
+     "P4, anslagstavlor eller 113 13 säger var.",
+     "",
+     "k:vat|el",
+     "2"
+    ],
+    [
+     "Rena vatten från tanken om ni inte får annat",
+     "Sila, filtrera och koka. Rening tar inte bort kemikalier.",
+     "tank",
+     "tank,k:vat|el",
+     "3"
+    ],
+    [
+     "Diska i balja och slå ut så lite som möjligt i avloppet",
+     "",
+     "hygien",
+     "pump,k:el",
+     "4"
+    ],
+    [
+     "Håll rutin för händer, disk och toalett",
+     "",
+     "hygien",
+     "",
+     "5"
+    ],
+    [
+     "Kontrollera rum där det går vattenrör",
+     "Rören kan frysa när det närmar sig noll grader.",
+     "frys",
+     "k:kall",
+     "6"
+    ],
+    [
+     "Ta in vatten och burkar från kalla utrymmen",
+     "",
+     "",
+     "k:kall",
+     "7"
+    ],
+    [
+     "Gå igenom mediciner",
+     "Hur många dagar räcker de?",
+     "med",
+     "",
+     "8"
+    ],
+    [
+     "Ge alla en uppgift, även barnen",
+     "",
+     "ork",
+     "",
+     "9"
+    ],
+    [
+     "Lyssna på P4 några gånger om dagen",
+     "Inte hela tiden.",
+     "kall",
+     "",
+     "10"
+    ]
+   ]
+  },
+  {
+   "t": "Efter en vecka",
+   "s": "Hushålla och fyll på det som går.",
+   "id": "l",
+   "p": [
+    [
+     "Laga mat på ved, gasol och kol före el",
+     "Bara utomhus. Kaminen är undantaget, om den tål kokkärl.",
+     "laga",
+     "k:el",
+     "1"
+    ],
+    [
+     "Spara bilens batteri",
+     "Ladda där det finns ström, om vägarna är farbara.",
+     "",
+     "bil,k:el",
+     "2"
+    ],
+    [
+     "Räkna om vatten, mat och ved",
+     "Planera för lika många dagar till.",
+     "",
+     "",
+     "3"
+    ],
+    [
+     "Rengör eller byt vattenfilter",
+     "",
+     "rena",
+     "filter",
+     "4"
+    ],
+    [
+     "Ta in ved så att den hinner torka",
+     "",
+     "eldstad",
+     "kamin,k:kall",
+     "5"
+    ],
+    [
+     "Dela arbete, varor och information med grannarna",
+     "",
+     "granne",
+     "",
+     "6"
+    ],
+    [
+     "Håll fast vid mat, sömn och vanliga tider",
+     "",
+     "ork",
+     "",
+     "7"
+    ],
+    [
+     "Bestäm en gång i veckan: stanna eller åka?",
+     "Se När vi lämnar huset.",
+     "utrymma",
+     "",
+     "8"
+    ]
+   ]
+  }
+ ],
+ "BP": [
+  [
+   "",
+   "Ställ in bilens lägsta batterinivå innan ni tar ut ström."
+  ],
+  [
+   "",
+   "Rulla ut hela sladden. Använd en jordad sladd som tål lasten."
+  ],
+  [
+   "",
+   "Laga mat och koka vatten till termosar."
+  ],
+  [
+   "",
+   "Ladda powerbanks, telefoner, lampor och verktygsbatterier samtidigt."
+  ],
+  [
+   "box",
+   "Kör frysboxen hela passet. Den behöver tid, inte effekt: räkna med flera timmar per dygn och följ temperaturen."
+  ],
+  [
+   "",
+   "Stäng av eluttaget, koppla ur och skriv upp bilens procent."
+  ]
+ ],
+ "UT": [
+  "Det brinner eller myndigheter säger åt er att åka.",
+  "Någon behöver vård som ni inte kan ge hemma.",
+  "Huset går inte att hålla varmt, eller avloppet stiger.",
+  "Dricksvattnet tar slut och ni inte kan hämta mer."
+ ]
+}
