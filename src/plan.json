@@ -34,8 +34,8 @@
      "4"
     ],
     [
-     "Ha mat för minst två veckor",
-     "Sådant ni redan äter. Använd det äldsta först.",
+     "Ha ett matförråd ni hinner äta av",
+     "Sådant ni redan äter. <a href=\"#inv-mat\">Öppna matförrådet</a>",
      "forrad",
      "",
      "5"
@@ -74,6 +74,20 @@
      "kontant",
      "",
      "10"
+    ],
+    [
+     "Håll frysklampar och vattenflaskor frysta",
+     "Hälften av frysboxen är is.",
+     "kylkedja",
+     "box",
+     "11"
+    ],
+    [
+     "Håll 4 grader i kylen och ha en termometer där",
+     "Samla det som ska gå åt i en låda märkt Ät först.",
+     "kylkedja",
+     "",
+     "12"
     ]
    ]
   },
@@ -125,8 +139,8 @@
      "6"
     ],
     [
-     "Fyll på till fyra veckor om det är lugnt att handla",
-     "Köp mer av det ni redan äter. Stanna hemma om det är oroligt.",
+     "Fyll på matförrådet om det är lugnt att handla",
+     "Köp mer av det ni redan äter. Stanna hemma om det är oroligt. <a href=\"#inv-mat\">Öppna matförrådet</a>",
      "",
      "",
      "7"
@@ -189,8 +203,8 @@
     ],
     [
      "Håll kyl och frys stängda",
-     "Skriv upp när strömmen gick.",
-     "kyl",
+     "Skriv upp när strömmen gick. Lägg frysta klampar i kylen.",
+     "kylkedja",
      "k:el",
      "7"
     ],
@@ -230,11 +244,25 @@
      "1"
     ],
     [
-     "Ät från kylen först, sedan frysen",
-     "",
-     "kyl",
+     "Ät ur kylen först, sedan frysen",
+     "Börja med rester, fisk, färs, kyckling och öppnat pålägg.",
+     "kylkedja",
      "k:el",
      "2"
+    ],
+    [
+     "Koppla kylen till bilen inom 6 timmar",
+     "Två pass om 2–3 timmar per dygn. Följ termometern.",
+     "kylkedja",
+     "bil,k:el",
+     "12"
+    ],
+    [
+     "Gör i ordning kylväskan",
+     "Till mjölk, pålägg och annat känsligt när kylen inte räcker.",
+     "kylkedja",
+     "k:el",
+     "11"
     ],
     [
      "Gör i ordning nödtoaletten",
@@ -305,6 +333,20 @@
      "",
      "bil,k:el",
      "1"
+    ],
+    [
+     "Stäng av kylen när den är halvtom",
+     "Flytta resten till kylväskan. Till dess: fyll tomrum med frysta flaskor.",
+     "kylkedja",
+     "k:el",
+     "12"
+    ],
+    [
+     "Byt klampar i kylväskan varje dygn",
+     "Töm frysen inne först och flytta resten till frysboxen.",
+     "kylkedja",
+     "box,k:el",
+     "11"
     ],
     [
      "Hämta vatten där kommunen delar ut det",
@@ -391,6 +433,13 @@
      "2"
     ],
     [
+     "Använd frysboxen främst till is",
+     "Fyll med vattenflaskor när maten tar slut. Driv bara en frys.",
+     "kylkedja",
+     "box,k:el",
+     "9"
+    ],
+    [
      "Räkna om vatten, mat och ved",
      "Planera för lika många dagar till.",
      "",
@@ -453,8 +502,12 @@
    "Ladda powerbanks, telefoner, lampor och verktygsbatterier samtidigt."
   ],
   [
+   "",
+   "Kör kylen hela passet så länge den har mat, ungefär 2–3 timmar per pass."
+  ],
+  [
    "box",
-   "Kör frysboxen hela passet. Den behöver tid, inte effekt: räkna med flera timmar per dygn och följ temperaturen."
+   "Kör frysboxen. Räkna med ungefär 6 timmar per dygn, och 8–10 om den ska frysa om klampar. Följ temperaturen."
   ],
   [
    "",
