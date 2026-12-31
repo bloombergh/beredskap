@@ -1,0 +1,697 @@
+{
+ "HF": [
+  [
+   "Kolla säkringar och grannar",
+   "Skriv upp när strömmen gick.",
+   "",
+   "",
+   "1"
+  ],
+  [
+   "Fyll alla dunkar med dricksvatten",
+   "Medan det finns tryck i kranen.",
+   "lagra",
+   "",
+   "2"
+  ],
+  [
+   "Sluta spola, duscha och köra maskiner",
+   "Avloppspumpen står still och brunnen fylls av allt ni häller ut.",
+   "pump",
+   "pump",
+   "3"
+  ],
+  [
+   "Håll kyl och frys stängda",
+   "",
+   "kylkedja",
+   "",
+   "4"
+  ],
+  [
+   "Stäng av spis, plattor och strykjärn",
+   "",
+   "",
+   "",
+   "5"
+  ],
+  [
+   "Sms:a familjen",
+   "Mobilnätet kan sluta fungera inom några timmar.",
+   "mobil",
+   "",
+   "6"
+  ],
+  [
+   "Lyssna på Sveriges Radio P4",
+   "Batteriradio eller bilradion. 113 13 ger information.",
+   "vma",
+   "",
+   "7"
+  ]
+ ],
+ "HK": [
+  {
+   "id": "k",
+   "t": "Inom 6 timmar",
+   "s": "Rädda maten och gör det bekvämt.",
+   "p": [
+    [
+     "Ta reda på hur länge det väntas vara",
+     "Elbolagets avbrottskarta, sms eller P4.",
+     "",
+     "",
+     "1"
+    ],
+    [
+     "Koppla kylen till bilen",
+     "Om stickproppen går att nå. Annars: lägg det känsligaste i kylbox eller kylväska.",
+     "kylkedja",
+     "bil",
+     "2"
+    ],
+    [
+     "Lägg frysta flaskor eller klampar i kylen",
+     "",
+     "kylkedja",
+     "!bil",
+     "3"
+    ],
+    [
+     "Låt frysarna vara stängda",
+     "En full frys klarar sig ofta ett dygn eller mer.",
+     "kylkedja",
+     "",
+     "4"
+    ],
+    [
+     "Ställ i ordning laddstationen",
+     "Lampor, telefoner och powerbanks på ett ställe.",
+     "ljus",
+     "",
+     "5"
+    ]
+   ]
+  },
+  {
+   "id": "m",
+   "t": "Så länge det varar",
+   "s": "Leva nästan som vanligt.",
+   "p": [
+    [
+     "Kör kylen 2–3 timmar morgon och kväll",
+     "Laga mat och ladda samtidigt.",
+     "bil",
+     "bil",
+     "1"
+    ],
+    [
+     "Koppla in frysarna efter ett dygn",
+     "Titta på termometern först.",
+     "kylkedja",
+     "bil",
+     "2"
+    ],
+    [
+     "Spola så lite som möjligt",
+     "Diska i balja och slå ut vattnet ute, långt från brunnar.",
+     "pump",
+     "pump",
+     "3"
+    ],
+    [
+     "Tänd kaminen om det blir kallt",
+     "",
+     "eldstad",
+     "kamin",
+     "4"
+    ],
+    [
+     "Titta till grannarna",
+     "",
+     "granne",
+     "",
+     "5"
+    ],
+    [
+     "Inget besked efter ett dygn? Byt till Lång kris",
+     "",
+     "",
+     "",
+     "6"
+    ],
+    [
+     "Släck levande ljus innan ni somnar",
+     "",
+     "brandkoll",
+     "",
+     "7"
+    ]
+   ]
+  }
+ ],
+ "HL": [
+  {
+   "id": "l",
+   "t": "Inom 6 timmar",
+   "s": "Samla alla och sortera maten.",
+   "p": [
+    [
+     "Samla alla hemma",
+     "Släkt som ska komma åker tidigt, om vägen är säker.",
+     "",
+     "",
+     "1"
+    ],
+    [
+     "Räkna vatten, mat, ved och medicin",
+     "Skriv in det i appen, så ser ni hur länge det räcker.",
+     "",
+     "",
+     "2"
+    ],
+    [
+     "Lägg det känsligaste i kylboxen",
+     "Mjölk, pålägg, matrester och det kött ni äter i morgon. Två frysta flaskor eller 2 kg klampar.",
+     "kylkedja",
+     "kylb",
+     "3"
+    ],
+    [
+     "Laga resten av köttet, färsen, kycklingen och fisken",
+     "Grilla eller stek. Alltid utomhus om det är gasol, sprit, kol eller ved.",
+     "laga",
+     "",
+     "4"
+    ],
+    [
+     "Lämna ost, smör, ägg, såser och grönsaker i kylen",
+     "Med frysta flaskor, om ni har. De tål mest.",
+     "kylkedja",
+     "",
+     "5"
+    ],
+    [
+     "Gör i ordning nödtoaletten",
+     "Påse, strö och hink med tätt lock. Använd den från början.",
+     "toa",
+     "pump",
+     "6"
+    ]
+   ]
+  },
+  {
+   "id": "o",
+   "t": "Första dygnet",
+   "s": "Töm kyl och frys i huset. Ställ om till två platser.",
+   "p": [
+    [
+     "Flytta det viktigaste till frysboxen",
+     "Medan det är hårdfruset. Flaskorna ni tar ut till kylen och kylboxen ger plats.",
+     "kylkedja",
+     "box",
+     "1"
+    ],
+    [
+     "Håll frysboxen stängd",
+     "De första 1–2 dygnen behöver den oftast ingen ström.",
+     "",
+     "box",
+     "2"
+    ],
+    [
+     "Ställ i ordning laddstation och matlagning i köket",
+     "Rulla ut hela kabeln från bilen.",
+     "bil",
+     "bil",
+     "3"
+    ],
+    [
+     "Dra ur husets kyl och frys när de är tomma",
+     "",
+     "",
+     "",
+     "4"
+    ],
+    [
+     "Samlas i ett rum om det är kallt",
+     "Tänd kaminen, häng filtar för fönstren och stäng dörrar.",
+     "eldstad",
+     "kamin",
+     "5"
+    ],
+    [
+     "Bestäm tider för mobil och radio",
+     "",
+     "mobil",
+     "",
+     "6"
+    ],
+    [
+     "Titta till grannarna",
+     "",
+     "granne",
+     "",
+     "7"
+    ]
+   ]
+  },
+  {
+   "id": "q",
+   "t": "Dygn 2–7",
+   "s": "Två pass om dagen. Resten av tiden är bilen av.",
+   "p": [
+    [
+     "Kör två bilpass",
+     "Morgon cirka 1 timme, kväll 2–4 timmar. Se En vanlig dag.",
+     "bil",
+     "bil",
+     "1"
+    ],
+    [
+     "Låt frysboxen gå under hela passen",
+     "Varmare än −12 grader? Kör längre samma kväll.",
+     "kylkedja",
+     "box,bil",
+     "2"
+    ],
+    [
+     "Byt två flaskor i kylboxen varje kväll",
+     "De smälta blir dricksvatten eller fryses om.",
+     "kylkedja",
+     "kylb",
+     "3"
+    ],
+    [
+     "Laga för två dagar åt gången",
+     "Kyl resterna snabbt och lägg dem i kylboxen.",
+     "kylkedja",
+     "kylb",
+     "4"
+    ],
+    [
+     "Knyt ihop toalettpåsen och ställ ut den",
+     "",
+     "toa",
+     "pump",
+     "5"
+    ],
+    [
+     "Tvätta er med lapp och varmt vatten",
+     "Händerna är viktigast: tvål och rinnande vatten.",
+     "hygien",
+     "",
+     "6"
+    ],
+    [
+     "Hämta nödvatten om det delas ut",
+     "",
+     "",
+     "",
+     "7"
+    ]
+   ]
+  },
+  {
+   "id": "r",
+   "t": "Efter en vecka",
+   "s": "Hushålla. Kyl bara det som måste vara kallt.",
+   "p": [
+    [
+     "Gå över till torrvaror, burkar och soppor",
+     "Ät upp det sista ur frysboxen.",
+     "",
+     "",
+     "1"
+    ],
+    [
+     "Använd frysboxen främst till is",
+     "Så länge kylboxen behövs till rester. Ute i minusgrader fryser flaskorna gratis.",
+     "kylkedja",
+     "box",
+     "2"
+    ],
+    [
+     "Gör om frysboxen till kyl när den frysta maten är slut",
+     "Låt flaskorna smälta i boxen. Håll 2–6 grader. Se Frysboxen som kyl.",
+     "kylkedja",
+     "box",
+     "7"
+    ],
+    [
+     "Stäng av frysboxen när inget behöver kylas",
+     "Då räcker bilen till laddning och varmvatten.",
+     "",
+     "box",
+     "3"
+    ],
+    [
+     "Laga mer på ved och kol utomhus",
+     "Då räcker bilen längre.",
+     "laga",
+     "",
+     "4"
+    ],
+    [
+     "Räkna om vatten, mat, ved och bil",
+     "",
+     "",
+     "",
+     "5"
+    ],
+    [
+     "Bestäm om ni ska stanna eller åka",
+     "",
+     "utrymma",
+     "",
+     "6"
+    ]
+   ]
+  }
+ ],
+ "HT": [
+  [
+   "Kontrollera frysarna",
+   "Hårdfruset är bra. Tinat men kylskåpskallt går att laga och äta.",
+   "kyl",
+   "",
+   "1"
+  ],
+  [
+   "Kolla att avloppspumpen går och att larmet är släckt",
+   "Vänta med att spola som vanligt tills dess.",
+   "pump",
+   "pump",
+   "2"
+  ],
+  [
+   "Ladda bilen, powerbanks och lampor",
+   "",
+   "",
+   "",
+   "3"
+  ],
+  [
+   "Frys in flaskor och klampar igen",
+   "",
+   "kylkedja",
+   "",
+   "4"
+  ],
+  [
+   "Fyll på det ni har använt",
+   "",
+   "forrad",
+   "",
+   "5"
+  ]
+ ],
+ "HV": [
+  [
+   "Storm, grävskada eller lokalt fel",
+   "Stora delar av landet är drabbade"
+  ],
+  [
+   "Elbolaget ger en tid inom ett dygn eller två",
+   "Ingen vet när strömmen kommer tillbaka"
+  ],
+  [
+   "Mobil och betalningar fungerar någorlunda",
+   "El, mobil och betalningar är borta samtidigt"
+  ],
+  [
+   "",
+   "Myndigheterna varnar för angrepp eller krig"
+  ]
+ ],
+ "HB": [
+  {
+   "t": "En vanlig dag",
+   "tab": [
+    [
+     "Morgon, 1 timme",
+     [
+      [
+       "bil",
+       "Bilen på: frukost, termos och laddning."
+      ],
+      [
+       "box,bil",
+       "Frysboxen går."
+      ],
+      [
+       "!bil",
+       "Frukost på kök utomhus. Fyll termosen."
+      ]
+     ]
+    ],
+    [
+     "Dag",
+     [
+      [
+       "bil",
+       "Bilen av."
+      ],
+      "Hämta vatten och ved. Vila. Titta till grannar.",
+      [
+       "pump",
+       "Töm toalettpåsen."
+      ]
+     ]
+    ],
+    [
+     "Kväll, 2–4 timmar",
+     [
+      [
+       "bil",
+       "Bilen på: middag, varmt vatten till tvätt och disk, laddning. Värmefilt efter maten."
+      ],
+      [
+       "box,bil",
+       "Frysboxen går."
+      ],
+      [
+       "kylb",
+       "Byt flaskor i kylboxen."
+      ],
+      [
+       "!bil",
+       "Middag och varmvatten på kök utomhus."
+      ]
+     ]
+    ],
+    [
+     "Natt",
+     [
+      "Allt av. Släck ljusen. Kolmonoxidvarnaren ska fungera."
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "Frysbox och kylbox",
+   "need": "box",
+   "warn": "",
+   "ul": [
+    "Frysboxen lagrar kyla, kylboxen använder den. Varje kväll går två frysta flaskor till kylboxen.",
+    "12–14 flaskor på 1,5 liter räcker ungefär en vecka, även om ingen fryses om.",
+    [
+     "bil",
+     "Några timmars ström per dygn bromsar uppvärmningen. Då räcker kylan uppskattningsvis en till två veckor, längst i ett svalt garage."
+    ],
+    [
+     "bil",
+     "Ska isen räcka längre: frys om högst två flaskor per dygn och låt boxen gå 6–10 timmar. Själva frysen drar lite, men bilen drar också ström så länge uttaget är på."
+    ],
+    "Lägg de smälta flaskorna mot väggarna, inte mot maten.",
+    "Öppna boxen en gång om dagen, när ni byter flaskor.",
+    "Allt eftersom maten äts upp: fyll tomrummet med fler vattenflaskor.",
+    "Är det minusgrader ute: frys flaskorna där och spara bilen."
+   ],
+   "l": "kylkedja"
+  },
+  {
+   "t": "Frysboxen som kyl",
+   "need": "box",
+   "ul": [
+    "Gör det först när den frysta maten är uppäten. Det som tinar ska lagas och ätas direkt.",
+    "Lämna de frysta flaskorna i botten och ställ maten i korgen. Isen håller kylan i några dygn utan ström.",
+    [
+     "bil",
+     "Kör sedan ungefär en timme per dygn och dra ur vid 2–3 grader. Boxen vet inte att den är kyl: lämnas den på fryser maten."
+    ],
+    "Ha termometern vid maten. Målet är 2–6 grader. Över 8 grader: ät eller laga det känsligaste direkt.",
+    "Torka ur smältvatten och fukt varje dag.",
+    "Då behövs inte kylboxen, och inga flaskor behöver frysas om.",
+    [
+     "bil",
+     "Kylan drar lite. Störst skillnad gör det att laga maten på ved, kol eller gasol utomhus."
+    ]
+   ],
+   "l": "kylkedja"
+  },
+  {
+   "t": "Laga för två dagar",
+   "ul": [
+    "Ett storkok sparar ström, ved och disk. Exempel: baka sex pizzor, ät tre på kvällen och tre dagen efter.",
+    "Låt maten svalna snabbt: skär upp, sprid ut och ställ svalt eller ute i skugga.",
+    [
+     "kylb",
+     "Lägg aldrig in varm mat i kylboxen. Den smälter isen."
+    ],
+    [
+     "kylb",
+     "Packa rester platt i påsar eller låga burkar: pizzaslices, ris, gryta, grillat kött. Is underst och överst."
+    ],
+    "Ät resterna inom två dygn, de äldsta först. Kontrollera att boxen håller högst 8 grader, helst 4.",
+    "Värm så att maten är rykande het. Pizza blir bra i stekpanna.",
+    [
+     "!kylb",
+     "Ingen kylbox? Laga bara det ni äter upp samma dag."
+    ]
+   ],
+   "l": "laga",
+   "h": "laga"
+  },
+  {
+   "t": "Det här äter ni",
+   "tab": [
+    [
+     "Dygn 1–2",
+     [
+      "Kylen och det kött ni lagade första dagen."
+     ]
+    ],
+    [
+     "Dygn 2–4",
+     [
+      "Det som var kvar i husets frys."
+     ]
+    ],
+    [
+     "Dygn 4–10",
+     [
+      [
+       "box",
+       "Frysboxen, blandat med pasta och ris."
+      ],
+      [
+       "!box",
+       "Bröd, pasta, ris och burkar."
+      ]
+     ]
+    ],
+    [
+     "Därefter",
+     [
+      "Burkar, soppor, gröt och torrvaror. Kylboxen bara till rester och öppnade burkar."
+     ]
+    ]
+   ],
+   "h": "laga"
+  },
+  {
+   "t": "Laddstation och bil",
+   "need": "bil",
+   "warn": "Koppla apparaterna direkt till bilens adapter eller en jordad sladd, aldrig till ett vägguttag i huset.",
+   "ul": [
+    "Rulla ut hela sladden. Ha skarven under tak och kläm den inte i dörren.",
+    "Kör induktionshäll eller vattenkokare, aldrig båda. Värmefilt och laddare samtidigt går bra.",
+    [
+     "box",
+     "Frysboxen behöver ett eget uttag vid bilen, till exempel ett jordat grenuttag för utomhusbruk. Kontrollera att adaptern tillåter det."
+    ],
+    "Ordning: mat och varmvatten först, sedan powerbanks, telefoner och lampor, sist värmefilt."
+   ],
+   "car": 1,
+   "l": "bil"
+  },
+  {
+   "t": "Avlopp och hygien",
+   "ul": [
+    [
+     "pump",
+     "Pumpen står still utan el. Toalett, disk, dusch och tvätt fyller brunnen. Poolvatten hjälper inte."
+    ],
+    [
+     "pump",
+     "Toalett: påse i stolen, strö och hink med tätt lock."
+    ],
+    [
+     "!pump",
+     "Fungerar avloppet kan ni spola med en halv hink vatten. Ta inte av dricksvattnet."
+    ],
+    [
+     "pump",
+     "Kan pumpen gå på bilen? Då kan ni spola sparsamt under passen. Fråga pumpens ägare eller en elektriker innan."
+    ],
+    "Disk: torka av med papper, diska i balja.",
+    [
+     "pump",
+     "Slå ut diskvattnet ute, långt från brunnar och vattendrag."
+    ],
+    "Kropp: tvättlapp och varmt vatten från kvällen.",
+    "Händer: tvål före mat och efter toaletten."
+   ],
+   "l": "hygien"
+  }
+ ],
+ "HU": [
+  [
+   "Se om kylens och frysens stickproppar går att nå",
+   "",
+   "",
+   "",
+   "1"
+  ],
+  [
+   "Ha 12–14 frysta vattenflaskor i frysboxen",
+   "Fyllda till fyra femtedelar.",
+   "kylkedja",
+   "box",
+   "2"
+  ],
+  [
+   "Packa en låda märkt Laddstation",
+   "Sladdar, laddare, powerbanks och lampa.",
+   "",
+   "",
+   "3"
+  ],
+  [
+   "Packa en låda märkt Toalett",
+   "Påsar, strö, papper, handsprit och våtservetter.",
+   "toa",
+   "",
+   "4"
+  ],
+  [
+   "Ta reda på hur avloppspumpen är ansluten",
+   "Stickpropp eller fast? Vem äger den? Hur länge räcker brunnen?",
+   "pump",
+   "pump",
+   "5"
+  ],
+  [
+   "Prova bilen hela vägen till köket",
+   "Laga en middag. Skriv upp bilens procent före och efter.",
+   "bil",
+   "bil",
+   "6"
+  ],
+  [
+   "Prova frysboxen ett dygn utan ström",
+   "Läs av temperaturen morgon och kväll.",
+   "",
+   "box",
+   "7"
+  ],
+  [
+   "Prova hur länge kylboxen håller under 8 grader",
+   "Med vattenflaskor i stället för mat.",
+   "",
+   "kylb",
+   "8"
+  ]
+ ]
+}

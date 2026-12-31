@@ -15,6 +15,14 @@ for f in PL['PL']:
     pid = [x[4] for x in f['p']]
     assert len(pid) == len(set(pid)), f"Punkter i {f['t']} har samma id"
     for x in f['p']: assert not x[2] or x[2] in ids, f'Okänd länk {x[2]}'
+HP = json.load(open('src/strom.json', encoding='utf-8'))  # huvudplanen vid strömavbrott
+for n, L in [(k, HP[k]) for k in ('HF', 'HT', 'HU')] + [(f['t'], f['p']) for f in HP['HK'] + HP['HL']]:
+    pid = [x[4] for x in L]
+    assert len(pid) == len(set(pid)), f'Punkter i {n} har samma id'
+    for x in L: assert not x[2] or x[2] in ids, f'Okänd länk {x[2]}'
+for x in HP['HB']: assert x.get('l', ids[0]) in ids, f"Okänd länk i {x['t']}"
+PL.update(HP)
+PL.update(json.load(open('src/laga.json', encoding='utf-8')))  # matlagningsplanen
 t = t.replace('/*DATA*/', ''.join(f'const {k}=' + json.dumps(v, ensure_ascii=False) + ';\n' for k, v in PL.items()) + 'const SC=' + json.dumps(SC, ensure_ascii=False) + ';\nconst A=' + json.dumps(A, ensure_ascii=False) + ';')
 t = t.replace('/*FIND*/', open('src/find.js', encoding='utf-8').read())
 if v:

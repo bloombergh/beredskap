@@ -1,0 +1,220 @@
+{
+ "LC": [
+  [
+   "Storkoksdag",
+   "Tänd vedugn, kamado eller eld. Laga middag för två dagar, bröd och något till frukost.",
+   "Elda en gång, använd all värme."
+  ],
+  [
+   "Restdag",
+   "Värm resterna i stekpanna. Gröt, bröd och termos i övrigt.",
+   "Lite bränsle, lite disk."
+  ],
+  [
+   "Snabbdag",
+   "Pasta, ris eller soppa på häll, kök eller eld.",
+   "20 minuter räcker."
+  ]
+ ],
+ "LW": [
+  [
+   "Dygn 1",
+   [
+    "Laga allt kött som inte ryms kallt. Grillat till middag, resten blir gryta."
+   ]
+  ],
+  [
+   "Dygn 2",
+   [
+    "Gryta med ris. Frukost och lunch ur kylen."
+   ]
+  ],
+  [
+   "Dygn 3",
+   [
+    "Pasta med tomat, eller soppa. Sätt pizzadegen på kvällen. Den jäser ett dygn."
+   ]
+  ],
+  [
+   "Dygn 4",
+   [
+    [
+     "pizza",
+     "Vedugn: sex pizzor, två limpor och smulpaj."
+    ],
+    [
+     "!pizza",
+     "Pizza eller bröd på grill eller i stekpanna."
+    ]
+   ]
+  ],
+  [
+   "Dygn 5",
+   [
+    "Pizza från i går, stekt i panna. Soppa och bröd till lunch."
+   ]
+  ],
+  [
+   "Dygn 6",
+   [
+    "Ris eller tortilla med tonfisk och majs."
+   ]
+  ],
+  [
+   "Dygn 7",
+   [
+    [
+     "kamado",
+     "Kamado: långkok ur frysen, matpaj och tunnbröd."
+    ],
+    [
+     "!kamado",
+     "Gryta ur frysen över eld eller på häll."
+    ]
+   ]
+  ],
+  [
+   "Sedan",
+   [
+    "Börja om: storkok, rester, snabbmat. Byt kött mot burkfisk och soppa när frysen är tom."
+   ]
+  ]
+ ],
+ "LT": [
+  {
+   "id": "pizza",
+   "need": "pizza",
+   "t": "Vedugn",
+   "s": "Börja hett. Använd sedan eftervärmen i flera timmar.",
+   "pass": [
+    [
+     "Mycket hett, 300–400 grader",
+     "Pizza, några minuter styck. Vänd ofta."
+    ],
+    [
+     "250–300 grader",
+     "Pitabröd och tunnbröd."
+    ],
+    [
+     "220–230 grader",
+     "Raka ut glöden. Två limpor, cirka 30 minuter."
+    ],
+    [
+     "180–200 grader",
+     "Matpaj eller smulpaj, 25–40 minuter."
+    ],
+    [
+     "120–150 grader",
+     "Gryta under lock, flera timmar. Koka upp den först."
+    ],
+    [
+     "Under 100 grader",
+     "Torka skivat bröd till skorpor. Värm vatten till disk och tvätt."
+    ]
+   ],
+   "ul": [
+    "Ha allt klart innan ni tänder: degar jästa, paj i form, gryta påfylld.",
+    "Stäng luckan mellan omgångarna, så håller värmen längre.",
+    "Torr ved i små bitar ger jämnast värme."
+   ]
+  },
+  {
+   "id": "kamado",
+   "need": "kamado",
+   "t": "Kamado",
+   "s": "Börja lågt och höj. Den är svår att kyla ner.",
+   "pass": [
+    [
+     "110–140 grader",
+     "Långkok: högrev, karré eller gryta i gjutjärn, 3–6 timmar."
+    ],
+    [
+     "180–200 grader",
+     "Paj eller bröd på sten, indirekt värme."
+    ],
+    [
+     "220–250 grader",
+     "Kyckling, färs, korv och kött på galler."
+    ],
+    [
+     "Högsta värmen",
+     "Tunnbröd, tortilla eller pizza på sten."
+    ],
+    [
+     "Efteråt",
+     "Vattenkittel på gallret medan den svalnar."
+    ]
+   ],
+   "ul": [
+    "En full korg kol räcker ofta till hela passet.",
+    "Stäng spjällen helt när ni är klara. Då slocknar den och kolen som är kvar kan användas nästa gång.",
+    "Öppna locket långsamt på glipa först. Det kan slå upp lågor."
+   ]
+  },
+  {
+   "id": "eld",
+   "t": "Öppen eld eller grill",
+   "s": "Lågor kokar, glöd steker.",
+   "pass": [
+    [
+     "Lågor",
+     "Koka vatten, pasta, ris och soppa i gryta."
+    ],
+    [
+     "Jämn glöd",
+     "Stekpanna: pizzabitar, tunnbröd, kött och rester."
+    ],
+    [
+     "Falnande glöd",
+     "Gryta under lock i kanten. Rotfrukter i folie."
+    ]
+   ],
+   "ul": [
+    "Stekpanna i kolstål eller gjutjärn är bäst. Handtag helt i metall, och grillhandskar.",
+    "Koka inte tomatsås länge i kolstål. Ta en rostfri gryta.",
+    "Kolla eldningsförbud. Ha vatten intill och släck helt efteråt."
+   ]
+  },
+  {
+   "id": "induk",
+   "need": "induk",
+   "t": "Induktionshäll",
+   "s": "Snabbast och säkrast inomhus. Använd under bilpassen.",
+   "pass": [
+    [
+     "Först",
+     "Koka vatten till termosen."
+    ],
+    [
+     "Sedan",
+     "Gröt, pasta, ris eller soppa."
+    ],
+    [
+     "Sist",
+     "Koka upp morgondagens gröt eller ris, slå av och linda in grytan."
+    ]
+   ],
+   "ul": [
+    "Lock på, och bara så mycket vatten som behövs.",
+    "Ris och gröt blir klara utan ström i en inlindad gryta.",
+    "Spara el till dagar då ni måste stanna inne."
+   ]
+  },
+  {
+   "id": "kok",
+   "need": "",
+   "t": "Gasol- eller spritkök",
+   "s": "Reserven. Bara utomhus.",
+   "pass": [
+    [
+     "Snabbt",
+     "Kaffe, gröt, soppa och pasta."
+    ]
+   ],
+   "ul": [
+    "Spara bränslet till dåligt väder, eldningsförbud eller om ni måste åka.",
+    "Fyll aldrig på ett varmt spritkök."
+   ]
+  }
+ ]
+}

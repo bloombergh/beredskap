@@ -77,7 +77,7 @@
     ],
     [
      "Håll frysklampar och vattenflaskor frysta",
-     "Hälften av frysboxen är is.",
+     "En tredjedel av frysboxen är is.",
      "kylkedja",
      "box",
      "11"
@@ -251,8 +251,8 @@
      "2"
     ],
     [
-     "Koppla kylen till bilen inom 6 timmar",
-     "Två pass om 2–3 timmar per dygn. Följ termometern.",
+     "Välj vad kylen ska få",
+     "Vanligt avbrott: bilen inom 6 timmar. Lång kris: det känsligaste i kylboxen.",
      "kylkedja",
      "bil,k:el",
      "12"
@@ -335,15 +335,15 @@
      "1"
     ],
     [
-     "Stäng av kylen när den är halvtom",
-     "Flytta resten till kylväskan. Till dess: fyll tomrum med frysta flaskor.",
+     "Dra ur husets kyl och frys när de är tomma",
+     "",
      "kylkedja",
      "k:el",
      "12"
     ],
     [
-     "Byt klampar i kylväskan varje dygn",
-     "Töm frysen inne först och flytta resten till frysboxen.",
+     "Byt frysta flaskor i kylboxen varje kväll",
+     "Låt frysboxen gå under bilpassen.",
      "kylkedja",
      "box,k:el",
      "11"
@@ -420,7 +420,7 @@
    "p": [
     [
      "Laga mat på ved, gasol och kol före el",
-     "Bara utomhus. Kaminen är undantaget, om den tål kokkärl.",
+     "Bara utomhus.",
      "laga",
      "k:el",
      "1"
@@ -434,7 +434,7 @@
     ],
     [
      "Använd frysboxen främst till is",
-     "Fyll med vattenflaskor när maten tar slut. Driv bara en frys.",
+     "Stäng av den när inget behöver kylas.",
      "kylkedja",
      "box,k:el",
      "9"
@@ -503,11 +503,11 @@
   ],
   [
    "",
-   "Kör kylen hela passet så länge den har mat, ungefär 2–3 timmar per pass."
+   "Vid vanligt avbrott: kör kylen hela passet, ungefär 2–3 timmar."
   ],
   [
    "box",
-   "Kör frysboxen. Räkna med ungefär 6 timmar per dygn, och 8–10 om den ska frysa om klampar. Följ temperaturen."
+   "Låt frysboxen gå hela passet. Är den varmare än −12 grader: kör längre samma kväll."
   ],
   [
    "",

@@ -2107,27 +2107,26 @@
    "k": "Mat",
    "t": "Full kyl, frysar och kylväska",
    "s": "Vad som äts först och vad bilen ska driva",
-   "q": "frysbox garage frysklamp kylklamp kylväska kylbox is isfabrik mejeri mjölk ost smör sås bil v2l strömavbrott rotera klampar kylskåp full välfylld ordning ät först termometer pålägg rester",
+   "q": "frysbox garage frysklamp kylklamp kylväska kylbox is isfabrik mejeri mjölk ost smör sås bil v2l strömavbrott rotera klampar kylskåp full välfylld ordning ät först termometer pålägg rester pizza rester matlåda storkok petflaskor",
    "ol": [
-    "Direkt: skriv upp tiden och håll kylen och frysarna stängda. Lägg klampar från frysen i kylen, helst på en gång.",
+    "Direkt: skriv upp tiden och håll kyl och frys stängda.",
     [
      "bil",
-     "Inom 6 timmar: koppla kylen till bilens adapter. Kör den i två pass om 2–3 timmar per dygn och följ termometern."
+     "Vanligt avbrott: koppla kylen till bilens adapter inom 6 timmar, två pass om 2–3 timmar per dygn."
     ],
-    [
-     "!bil",
-     "Inom 6 timmar: flytta det känsligaste till kylväskan med mycket is."
-    ],
-    "Första dygnet: ät matrester, färsk fisk, köttfärs, kyckling och öppnat pålägg. Laga allt rått kött ni inte hinner äta och ät det först.",
-    "Dygn 2–3: ät mjölk, fil, yoghurt och grönsaker. Fyll tomrummen i kylen med frysta vattenflaskor.",
-    "När kylen är halvtom: flytta resten till kylväskan och stäng av kylen. Ost, smör och såser tål mest.",
+    "Lång kris: lägg mjölk, pålägg, rester och morgondagens kött i kylbox eller kylväska med is. Laga resten av köttet och fisken.",
+    "Lämna ost, smör, ägg, såser och grönsaker i kylen med frysta flaskor.",
     [
      "box",
-     "Töm sedan frysen inne och flytta det sista till frysboxen. Byt klampar i väskan varje dygn."
+     "Flytta det viktigaste från frysen inne till frysboxen, medan det är hårdfruset. Ät resten."
     ],
     [
      "box",
-     "Lång kris: driv bara frysboxen och använd den främst till is."
+     "Byt två flaskor i kylboxen varje kväll. Låt frysboxen gå under bilpassen."
+    ],
+    [
+     "box",
+     "Efter en vecka: använd frysboxen främst till is, så länge något behöver kylas."
     ]
    ],
    "ul": [
@@ -2140,7 +2139,7 @@
     "Lägg inte in ofryst mat i en frys som står utan ström. Den värmer det som redan är fruset.",
     [
      "box",
-     "Frysboxen: hälften is, hälften mat. Två omgångar klampar, A och B: en i väskan medan den andra fryser. Lägg de tinade mot väggarna."
+     "Frysboxen: ungefär en tredjedel is, resten mat. 12–14 frysta flaskor på 1,5 liter räcker ungefär en vecka i en bra kylbox."
     ],
     "Bra att frysa: smör, riven ost, bröd, tomatsås och köttfärssås i portioner. Majonnäs, crème fraiche, fil och yoghurt skär sig.",
     [
@@ -2151,7 +2150,7 @@
    "i": [
     [
      "box",
-     "Ungefär 6 timmar per dygn räcker troligen för att hålla en liten box fryst. Ska den även frysa om 2–3 kg klampar behövs snarare 8–10 timmar. Prova er egen."
+     "Några timmars ström per dygn bromsar uppvärmningen. Ska boxen även frysa om flaskor behövs 6–10 timmar, mindre i ett svalt garage. Termometern avgör: håll den kallare än −12 grader."
     ],
     "Räkna med ungefär 2–3 kg is per dygn till en bra kylbox på 30 liter, och mer till en mjuk väska.",
     "Ha en termometer i varje frys och en i väskan.",
