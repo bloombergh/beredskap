@@ -1,0 +1,75 @@
+{
+ "SD": [
+  "Regeringen skärper beredskapen, eller myndigheterna ber hushållen att förbereda sig.",
+  "Långa strömavbrott eller IT-störningar drabbar flera länder eller regioner.",
+  "Betalningar, leveranser eller drivmedel krånglar flera gånger på kort tid.",
+  "De vuxna i hemmet är överens om att det är dags. Bestäm gränsen nu, i lugn och ro."
+ ],
+ "SL": [
+  [
+   "Det som är svårast att ersätta",
+   [
+    [
+     "Recept och receptfri medicin",
+     "Hämta ut det ni har rätt till. Ta även plåster, febernedsättande och glasögon.",
+     "1"
+    ],
+    [
+     "Vatten i alla dunkar",
+     "Märk med datum.",
+     "2"
+    ],
+    [
+     "Mat och strö till djuren",
+     "",
+     "3"
+    ],
+    [
+     "Toalettpapper, tvål, mensskydd, påsar och handsprit",
+     "",
+     "4"
+    ]
+   ]
+  ],
+  [
+   "Energi",
+   [
+    [
+     "Bil, powerbanks och batterier fulladdade",
+     "",
+     "5"
+    ],
+    [
+     "Bränsle till kök och grill",
+     "Gasol, sprit och kol. Håll er inom tillåten mängd och förvara det rätt.",
+     "6"
+    ],
+    [
+     "Ved, batterier, tändstickor och ljus",
+     "",
+     "7"
+    ]
+   ]
+  ],
+  [
+   "Pengar och kontakt",
+   [
+    [
+     "Kontanter i små valörer",
+     "Kort och Swish kan sluta fungera.",
+     "8"
+    ],
+    [
+     "Skriv ut planerna i appen",
+     "",
+     "9"
+    ],
+    [
+     "Prata med familj och grannar",
+     "Vem behöver hjälp, och var samlas ni?",
+     "10"
+    ]
+   ]
+  ]
+ ]
+}

@@ -23,6 +23,7 @@ for n, L in [(k, HP[k]) for k in ('HF', 'HT', 'HU')] + [(f['t'], f['p']) for f i
 for x in HP['HB']: assert x.get('l', ids[0]) in ids, f"Okänd länk i {x['t']}"
 PL.update(HP)
 PL.update(json.load(open('src/laga.json', encoding='utf-8')))  # matlagningsplanen
+PL.update(json.load(open('src/storhandla.json', encoding='utf-8')))  # storhandling inför kris
 t = t.replace('/*DATA*/', ''.join(f'const {k}=' + json.dumps(v, ensure_ascii=False) + ';\n' for k, v in PL.items()) + 'const SC=' + json.dumps(SC, ensure_ascii=False) + ';\nconst A=' + json.dumps(A, ensure_ascii=False) + ';')
 t = t.replace('/*FIND*/', open('src/find.js', encoding='utf-8').read())
 if v:
