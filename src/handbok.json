@@ -2336,9 +2336,74 @@
    "src": "Myndigheten för civilt försvar, Alingsås kommun, Brandskyddsföreningen och Folksam",
    "ok": 1,
    "rel": [
+    "varmrum",
     "sova",
     "eldstad",
     "frys"
+   ]
+  },
+  {
+   "id": "varmrum",
+   "need": "kamin",
+   "k": "Värme och ljus",
+   "t": "Värma rummet med kaminen",
+   "s": "Ventiler, fönster och högt i tak",
+   "q": "kamin ventil ventilation tilluft uteluft friskluft fönster filt draperi gardin täljsten takhöjd högt i tak sträng kyla kallras drag kondens vardagsrum",
+   "w": "Täta aldrig alla ventiler när det brinner eller glöder. Elden behöver luft, och röken måste ut.",
+   "ol": [
+    "Ha kolmonoxidvarnaren i rummet och prova den.",
+    "Låt minst en ventil stå öppen, helst nära kaminen. De andra kan ni strypa när det är riktigt kallt.",
+    "Svårt att tända eller ryker det in? Öppna ett fönster på glänt tills elden drar.",
+    "Stäng dörrar och häng en filt för öppningen mot kalla rum, långt från kaminen.",
+    "Täck fönstren när det blir mörkt. Ta ner skyddet när solen skiner in.",
+    "Släck och låt glöden slockna innan ni somnar. Först när kaminen är helt utan glöd får spjället stängas och de sista ventilerna strypas."
+   ],
+   "ul": [
+    [
+     "vp",
+     "Frånluftsvärmepumpen suger luft ur huset när den har ström, och ventilerna släpper in ny. Utan ström står fläkten still, så mindre kall luft dras in och kaminen får oftast lättare att dra."
+    ],
+    [
+     "vp",
+     "När strömmen är tillbaka: öppna alla ventiler igen. Stängda ventiler och en fläkt som går kan suga in rök."
+    ],
+    "Kör inte köksfläkten medan ni eldar.",
+    "VMA som säger att ni ska stänga ventilationen: tänd inte kaminen. Brinner det redan, låt elden slockna, och följ sedan råden i radion.",
+    "Inga filtar, gardiner, möbler eller fällar nära kaminen. Avståndet står i manualen, och är störst framför glaset. Vet ni inte: håll minst en meter åt sidorna och två meter framför.",
+    [
+     "talj",
+     "Täljsten tar tid att värma men ger värme länge efteråt. Elda några omgångar på eftermiddagen och kvällen, så värmer stenen in på natten."
+    ],
+    [
+     "talj",
+     "Elda inte hårdare för att få upp värmen fort. Följ manualens största vedmängd."
+    ],
+    [
+     "htak",
+     "Värmen samlas under taket. Bygg ett lågt rum i rummet: ett tält eller en koja av filtar på behörigt avstånd från kaminen. Där sover och sitter ni."
+    ],
+    [
+     "htak",
+     "En liten fläkt på låg fart, riktad uppåt, blandar ner den varma luften. Rikta den inte mot kaminen."
+    ],
+    [
+     "htak",
+     "Ta de största fönstren och dem närmast soffan först. De närmast kaminen täcker ni bara om avståndet räcker."
+    ]
+   ],
+   "i": [
+    "Filt eller täcke på spännstång eller krokar fungerar. Låt det nå golvet och sluta tätt mot sidorna, så stoppas kallraset.",
+    "Bubbelplast direkt på rutan släpper in ljus. Ha den inte på rutor nära kaminen.",
+    "Fukt på rutan bakom filten är vanligt. Torka av på morgonen och vädra kort.",
+    "Mattor på golvet och madrasser mot kalla ytterväggar gör stor skillnad.",
+    "Prova en kall kväll: stäng av värmen, elda som i en kris och skriv upp temperaturen varje timme."
+   ],
+   "src": "Alingsås kommun och Brandskyddsföreningen, övrigt allmänna råd. Kaminens manual gäller före allt här",
+   "ok": 0,
+   "rel": [
+    "varme",
+    "eldstad",
+    "co"
    ]
   },
   {

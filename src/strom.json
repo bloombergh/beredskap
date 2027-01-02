@@ -236,7 +236,7 @@
     [
      "Samlas i ett rum om det är kallt",
      "Tänd kaminen, häng filtar för fönstren och stäng dörrar.",
-     "eldstad",
+     "varmrum",
      "kamin",
      "5"
     ],
@@ -489,6 +489,49 @@
    ]
   },
   {
+   "t": "Hålla rummet varmt",
+   "need": "kamin",
+   "warn": "Låt minst en ventil stå öppen så länge det brinner eller glöder.",
+   "tab": [
+    [
+     "Dag",
+     [
+      "Ta ner fönsterskydden där solen ligger på. Torka rutorna och vädra kort.",
+      "Hämta in ved."
+     ]
+    ],
+    [
+     "Eftermiddag och kväll",
+     [
+      [
+       "talj",
+       "Tänd i god tid. Täljstenen behöver värmas upp."
+      ],
+      [
+       "!talj",
+       "Tänd och elda lagom stora omgångar."
+      ],
+      "Täck fönstren när det mörknar."
+     ]
+    ],
+    [
+     "Natt",
+     [
+      "Låt glöden slockna innan ni somnar.",
+      [
+       "htak",
+       "Sov lågt i tält eller koja, bort från kaminen."
+      ],
+      [
+       "!htak",
+       "Sov samlade i samma rum."
+      ]
+     ]
+    ]
+   ],
+   "l": "varmrum"
+  },
+  {
    "t": "Frysbox och kylbox",
    "need": "box",
    "warn": "",
@@ -692,6 +735,13 @@
    "",
    "kylb",
    "8"
+  ],
+  [
+   "Prova att hålla vardagsrummet varmt en kall kväll",
+   "Värmen av, kaminen på. Mät temperaturen varje timme och hur mycket ved som går åt.",
+   "varmrum",
+   "kamin",
+   "9"
   ]
  ]
 }
