@@ -2601,14 +2601,16 @@
    "w": "Stiger vattnet i toalett eller golvbrunn? Sluta använda allt avlopp i huset.",
    "ol": [
     "Sluta duscha, tvätta och köra diskmaskin när strömmen går.",
-    "Spola så lite som möjligt. Allt vatten samlas i brunnen tills pumpen får ström.",
-    "Gå över till <a href=\"#rad-toa\">nödtoalett</a> tidigt, inte när det är fullt.",
+    "Spola bara efter avföring. Allt vatten samlas i brunnen tills pumpen får ström.",
+    "Gå över till <a href=\"#rad-toa\">nödtoalett</a> innan brunnen är full. Vet ni inte hur mycket den rymmer: gör det första dygnet.",
     "Diska i balja och slå ut disk- och tvättvatten ute, långt från brunnar och vattendrag.",
     "När strömmen är tillbaka: kolla att pumpen går och att larmet slocknar innan ni spolar som vanligt."
    ],
    "ul": [
+    "Så fungerar den: avloppet rinner ner i brunnen, och pumpen trycker ut det till ledningen när nivån når en viss höjd. Brunnen innehåller avloppsvatten även om den ser nästan tom ut.",
+    "Det är dusch, tvätt och disk som fyller den fortast. En dusch på 60 liter motsvarar 15 spolningar.",
     "Ta reda på i förväg vem som äger pumpen, ni eller kommunen, och vart ni ringer vid fel.",
-    "Fråga hur länge brunnen räcker utan el för ert hushåll.",
+    "Fråga installatören hur många liter som ryms från normal startnivå till inloppet, och fyll i siffran under Inställningar. Då räknar appen ut hur länge den räcker. Larmlampan kan vara släckt utan ström.",
     [
      "bil",
      "Kan pumpen gå på bilen? Läs märkskylten eller fråga elektrikern. Står det 3~ och 400 V går det inte. Står det 1~ och 230 V kan startströmmen ändå vara flera gånger högre än vad bilen klarar. Fast inkopplad pump: koppla aldrig om själva."

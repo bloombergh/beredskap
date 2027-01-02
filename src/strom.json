@@ -16,7 +16,7 @@
   ],
   [
    "Sluta spola, duscha och köra maskiner",
-   "Avloppspumpen står still och brunnen fylls av allt ni häller ut.",
+   "Avloppspumpen står still. En dusch tar lika mycket plats i brunnen som 15 spolningar.",
    "pump",
    "pump",
    "3"
@@ -193,7 +193,7 @@
     ],
     [
      "Gör i ordning nödtoaletten",
-     "Påse, strö och hink med tätt lock. Använd den från början.",
+     "Påse, strö och hink med tätt lock. Spola sparsamt så länge brunnen har plats, byt sedan till påse. Vet ni inte hur mycket den rymmer: använd påse från början.",
      "toa",
      "pump",
      "6"
@@ -658,7 +658,7 @@
     ],
     [
      "pump",
-     "Toalett: påse i stolen, strö och hink med tätt lock."
+     "Spola bara efter avföring. Byt sedan till påse i stolen, strö och hink med tätt lock."
     ],
     [
      "!pump",
@@ -666,7 +666,11 @@
     ],
     [
      "pump",
-     "Kan pumpen gå på bilen? Då kan ni spola sparsamt under passen. Fråga pumpens ägare eller en elektriker innan."
+     "Bubblar eller stiger det i toalett eller golvbrunn: sluta använda allt avlopp direkt."
+    ],
+    [
+     "pump",
+     "Pumpar på 400 volt kan inte gå på bilen. Ett reservaggregat måste kopplas in av elektriker."
     ],
     "Disk: torka av med papper, diska i balja.",
     [
@@ -676,7 +680,8 @@
     "Kropp: tvättlapp och varmt vatten från kvällen.",
     "Händer: tvål före mat och efter toaletten."
    ],
-   "l": "hygien"
+   "l": "hygien",
+   "pu": 1
   }
  ],
  "HU": [
